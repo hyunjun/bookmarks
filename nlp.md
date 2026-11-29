@@ -5655,6 +5655,10 @@ NLP
   * [법률 업무에 특화된 AI 플랫폼, Gemini Enterprise for Legal | digitalbourgeois](https://digitalbourgeois.tistory.com/3583)
   * 법률 산업 특화 AI 솔루션. 계약 검토·규제 모니터링·DSAR 대응·문서 작성 자동화를 위해 법률 전문가와 함께 개발한 스킬, 시스템 연동, AI 에이전트, 파트너 생태계 4가지로 구성
   * iManage·NetDocuments·Docusign·Everlaw 등 주요 법률 소프트웨어와 연동하며 기존 사용자 권한·데이터 격리를 유지한 엔터프라이즈급 거버넌스와 기밀성 보장
+* [GLM-Legal: Advancing Agentic Legal Intelligence | Z.ai](https://z.ai/blog/glm-legal)
+  * [⚖️ GLM-Legal: 법률 에이전트는 어디까지 검증됐나 | fornewchallenge](https://fornewchallenge.tistory.com/1908)
+    * 발표문의 '프론티어 모델과 대등' 주장을 수치별로 대조. Harvey LAB과 LegalBench는 Vals 독립 평가로 확인되지만 PLawBench는 자체 공개 수치이고, API는 신청제이며 AutoClaw 연동은 아직 예정 단계라고 정리
+  * GLM-5.3-Flash 위에 법률 말뭉치 중간 학습과 후학습을 더한 법률 에이전트 모델. 문서를 읽고 논증을 세워 지정 형식의 산출물까지 내는 업무를 겨냥하며, Z.ai 발표로는 Harvey LAB all-pass 19.2%(베이스 대비 12.5%p 향상)
 * [딴짓하는 류주임(chrisryugj) — Public AX FDE · GitHub](https://github.com/chrisryugj)
   * [광진구청 행정 8급 바이브코더, 딴짓하는 류주임입니다 | LinkedIn](https://www.linkedin.com/posts/chrisryugj_%EC%95%88%EB%85%95%ED%95%98%EC%84%B8%EC%9A%94-%EC%8A%A4%EB%A0%88%EB%93%9Cthread%EC%97%90%EC%84%9C-%EC%A3%BC%EB%A1%9C-%ED%99%9C%EB%8F%99%ED%95%98%EB%8A%94-%EA%B4%91%EC%A7%84%EA%B5%AC%EC%B2%AD-%ED%96%89%EC%A0%95-8%EA%B8%89-%EB%B0%94%EC%9D%B4%EB%B8%8C%EC%BD%94%EB%8D%94-share-7471391088772059136-abJG/)
     * "낮에는 구정소식지 만들고 밤에는 공공 데이터를 만집니다"—AI가 없는 조문을 지어내서 법령·판례 175,064건을 통째로 물린 국가법령정보 MCP, HWP 파싱의 한을 풀고 3.0부터 AI가 고친 내용을 서식·도장 그대로 HWP로 되돌리는 KorDoc, 윈도우 검색이 못 하는 본문 검색을 1초에 하는 Anything—광진구청 공무원이 만든 도구들 자기소개
