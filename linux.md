@@ -256,6 +256,13 @@ Linux
     setxkbmap -option ctrl:nocaps       # Make Caps Lock a Control key
     ```
 
+## 배포판 Cutefish
+* [Cutefish - A beautiful, effortless Linux distribution](https://cutefish.org/)
+  * [cutefish: A Linux distribution designed with Mac users in mind. Desktop written from scratch in C++ and Skia](https://github.com/cutefishos/cutefish)
+  * [macOS Is Too Heavy! Here's the Perfect Replacement? | Spec Tech - YouTube](https://www.youtube.com/watch?v=-f-znb9G-UQ)
+    * 2014년형 Dell OptiPlex(i5-4590, RAM 4GB)에 설치해 Linux Mint XFCE와 설치 용량·메모리·부팅 시간·기본 앱·설정을 비교한 사용기
+  * Mac 사용자를 겨냥한 Debian 기반 배포판. Wayland 컴포지터부터 메뉴 바·Dock·내장 앱까지 C++·Skia 자체 툴킷으로 작성, MCP 에이전트가 허락을 받고 화면을 조작하는 기능 내장
+
 ## 배포판 Debian
 * [AutomaticPackagingTools](https://wiki.debian.org/AutomaticPackagingTools)
 * [How to use a WiFi interface](https://wiki.debian.org/WiFi/HowToUse#wpa_supplicant)
