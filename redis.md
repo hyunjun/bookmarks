@@ -273,6 +273,9 @@ Redis
     * [Dragonflydb – A modern replacement for Redis and Memcached | Hacker News](https://news.ycombinator.com/item?id=31560547)
 * [findstival: Redis Hackathon on DEV Project](https://github.com/Quadricular/findstival)
   * [Findstival: Python + Redis Festival Tracker - DEV Community 👩💻👨💻](https://dev.to/danielmgzzg/findstival-python-redis-festival-tracker-29p5)
+* [FyroDB: Blazing fast Redis-compatible in-memory KV store and PostgreSQL caching proxy written in Rust. Sub-microsecond query cache, vector search, and drop-in Redis replacement](https://github.com/Rana718/FyroDB)
+  * Redis 와이어 프로토콜(RESP2·RESP3)과 호환되어 기존 Redis 클라이언트를 그대로 쓰는 인메모리 멀티모델 데이터베이스 겸 캐시. 단일 스레드 대신 thread-per-core 구조에 샤딩된 lock-free 해시 테이블, seqlock 기반 zero-copy 읽기, epoch 기반 메모리 회수를 사용. 문자열·리스트·해시·셋·정렬 셋·스트림·HyperLogLog·지리 정보·Pub/Sub·트랜잭션에 더해 HNSW 벡터 검색(코사인·유클리드·내적, 스칼라 양자화, 하이브리드 필터링)과 JSON 문서 저장을 내장
+  * PostgreSQL 와이어 프로토콜로 말하는 캐시 프록시 모드—read-through/write-through 방식으로 쿼리 결과를 캐시하고 테이블 단위로 자동 무효화. 핵심 동시성 불변식과 메모리 경계는 Verus로 형식 검증
 * [Garnet is a remote cache-store from Microsoft Research that offers strong performance (throughput and latency), scalability, storage, recovery, cluster sharding, key migration, and replication features. Garnet can work with existing Redis clients](https://github.com/microsoft/garnet)
   * [Introducing Garnet – an open-source, next-generation, faster cache-store for accelerating applications and services - Microsoft Research](https://www.microsoft.com/en-us/research/blog/introducing-garnet-an-open-source-next-generation-faster-cache-store-for-accelerating-applications-and-services)
     * 레디스 호환 프로토콜 사용, 레디스보다 더 높은 처리량 제공
