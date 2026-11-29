@@ -3069,6 +3069,9 @@ Artificial Intelligence
   * 장기 과제에서 작은 국소 실패가 누적돼 전체 실패로 이어지는 문제—수작업·고비용이던 하네스 설계를 에이전트 실행 트레이스로부터 자동 최적화하고 개선을 durable하게 유지
 * [2608.25512 A Programming Paradigm for Spatiotemporal Composability](https://arxiv.org/abs/2608.25512)
   * DeepSeek Harness의 기반 패러다임 Cordis 논문—플러그인 시스템·자기진화 하네스가 요구하는 동적 조합의 형식적 토대. 시간적 조합성(완전 되돌리기)과 공간적 조합성 두 직교 차원으로 정리
+* [2609.00006 Harness Engineering: Anatomy, Architecture, and Evolution of Coding Agents -- A Source-Code Study of Eleven Systems](https://arxiv.org/html/2609.00006)
+  * "에이전트 = 모델 + 하네스"라는 정의 아래 프로덕션 코딩 하네스 11종(Claude Code·Codex CLI·Gemini CLI·Mistral Vibe·OpenHands·Aider·Mini-SWE-Agent·Hermes·Pi·OpenCode·OpenClaw)의 소스 코드를 해부하고, 최초의 메타 하네스 Omnigent를 대조군으로 분석. 하네스의 7개 표준 하위 시스템(루프·도구·컨텍스트 관리·안전 통제·오케스트레이션·확장 지점 등)마다 최소·최대 구현을 정리해 교차 관찰 13개와 반복 설계 패턴 29개를 도출
+  * 약 400만 줄에 걸쳐 확인된 두 가지 부재—범용 에이전트 프레임워크를 import하는 런타임이 하나도 없고, 벡터 임베딩으로 코드를 검색하는 곳도 없음(직접 짠 비동기 루프와 결정적 검색으로 동작). 스킬이 MCP보다 채택이 앞서고(9/11 대 8/11) ACP는 6개 시스템에 탑재. 같은 하네스를 한 분기 간격으로 소스 비교해 수렴이 모방으로 바뀌고 행동 정책이 프롬프트 문장에서 설정으로 옮겨 감을 보이며, 2026년 상반기에 코딩 하네스가 도구에서 플랫폼으로 전환했다는 것이 논지. 설계 권고 18개와 90줄짜리 최소 하네스 골격 수록
 * [2609.14858 Dream-RSI: Recursive Self-Improvement through Evolving Worlds](https://arxiv.org/html/2609.14858v1)
   * [2/ AI에게 더 빠른 프로그램을 만들라고 하면, 코드를 쓰고 실행한 뒤 결과를 보며 수정하는 과정이 반복됩니다. 이때 성능이 좋아진 후보를 더 고칠지, 다른 방향을 열어볼지 결정해야 하는데, 그 선택이 좋은지 알아보려면 실험을 여러 번 진행해야 하므로, 탐색 방법을 비교하는 데도 비용이 듭니다. Dream-RSI는 여기서 이미 끝낸 탐색 기록을 활용합니다. 어떤 코드에서 출발했고, 무엇을 수정했으며, 어디서 실패하고 얼마나 개선됐는지를 나뭇가지처럼 연결해 저장합니다. 연구진이 'Discovery Tree'라고 부르는 이 기록이 다음 전략을 시험할 환경이 됩니다. | CHOI @choi.openai | Threads](https://www.threads.com/@choi.openai/post/DdZbHUsj7Cf)
   * RSI의 병목을 탐색(exploration) 전략의 관리·개선으로 규정—고정 전략은 검색 공간이 커지면 적응하지 못하고, 온라인 정책 최적화는 지연되고 값비싼 피드백 아래 거대한 메타 검색 공간을 장기 롤아웃으로 헤매야 하는 딜레마. Dream-RSI는 기저 코딩 에이전트는 그대로 둔 채 경량 오케스트레이션 레이어만 얹어 탐색을 명시적·프로그래머블하게 만든다
