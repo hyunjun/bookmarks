@@ -2928,6 +2928,9 @@ NLP
 * [Transformer와 Context Parallelism | Jongsu Liam Kim](https://blog.liam.kim/posts/2026/11/Transformer-and-Context-Parallelism/)
   * Kimi K3를 vLLM으로 띄우다 TP·PP·EP 조합으로는 성능이 안 나온 경험에서 출발해 context parallelism(CP)을 정리한 글. Transformer layer에서 attention은 토큰끼리 context를 주고받는 연산, FFN은 토큰별로 따로 하는 연산이라 맞는 병렬화 축이 다르고, TP는 head를 나누지만 KV cache는 GPU마다 통째로 복제된다는 점이 핵심(TP8이면 GPU마다 MLA query head 12개씩 맡지만 압축 KV 이력은 전부 저장)
   * vLLM이 CP를 둘로 나눈 이유—PCP(Prefill CP)는 한 프롬프트의 토큰을 GPU들에 나눠 prefill 계산을 병렬화하고, DCP(Decode CP)는 그 프롬프트의 KV cache 저장을 GPU들에 나눔. 둘 다 head나 weight가 아니라 sequence 축을 따라 분할. prefill·decode의 텐서 형태와 agentic 워크로드의 부하 분포, PD disaggregation, pass-KV와 pass-Q 선택, 각각의 비용과 적용 조건, GLM-5.3·DeepSeek-V4.1-Flash·Kimi K3에 필요한지까지 검토
+* [vLLM MNNVL all-reduce 버그 디버깅 | Jongsu Liam Kim](https://blog.liam.kim/posts/2026/11/vLLM-MNNVL-AllReduce-Debugging/)
+  * [8월에 올린 vLLM PR이 석 달 만에 merge되었다 | Jongsu Kim](https://www.linkedin.com/posts/jongsu-kim-63458347_8%EC%9B%94%EC%97%90-%EC%98%AC%EB%A6%B0-vllm-pr%EC%9D%B4-%EC%84%9D-%EB%8B%AC-%EB%A7%8C%EC%97%90-merge%EB%90%98%EC%97%88%EB%8B%A4-%EA%B7%B8-%EA%B8%B0%EB%85%90%EC%9C%BC%EB%A1%9C-%EB%8B%B9%EC%8B%9C%EC%9D%98-share-7531536023617605632-lD5B/)
+  * InfiniBand로 묶은 node 2대에 TP로 모델을 띄우면 vLLM이 30초씩 멈추다 OOM으로 죽던 버그의 추적기. node가 여럿이면 workspace backend를 무조건 mnnvl로 정해 NVLink 검사가 건너뛰어졌고, 수정은 rank마다 NVLink fabric을 확인해 투표한 뒤 만드는 것
 * [Optimizing LLM Serving Efficiency: Moving Beyond KV Cache Reuse to Token-Load Awareness with Ray Serve LLM | Anyscale](https://www.anyscale.com/blog/llm-kv-token-aware-routing)
   * [Balancing KV Cache Reuse and Token Load in Ray Serve LLM | Jeffrey (Yu-Che) Wang | LinkedIn](https://www.linkedin.com/posts/jeffrey-yu-che-wang_optimizing-llm-serving-efficiency-moving-share-7498057959357374464-sHdv/)
   * Jeffrey Wang·Seiji Eicher·Kourosh Hakhamaneshi(Anyscale)·Rudy Pei(NVIDIA), 2026-08-25. vLLM 레플리카 플릿에서 라우터의 "다음 요청을 누가 받나"가 TTFT·TPOT·처리량을 좌우—LLM 서빙은 KV 캐시 재사용(상태성)·요청 이질성·예측 불가한 실행 비용 때문에 전통 마이크로서비스 라우팅(consistent hashing 등)과 근본적으로 다름. KV 캐시 적중률만 높인다고 지연이 줄거나 처리량이 늘지 않는다는 오해를 짚음
@@ -5005,6 +5008,8 @@ NLP
 * [Survival LLM: 인터넷 없이 작동하는 AI 어시스턴트](https://www.brangus.io/survival-llm)
   * [survival-llm: A free AI assistant and survival library that runs on your own computer, with no internet needed. Shows the source of every answer](https://github.com/anonnerdfrenzy/survival-llm)
   * 내 컴퓨터에서 완전히 오프라인으로 돌아가는 무료 오픈소스 재난·응급용 AI(Mac Apple Silicon·Windows, 엔진 Ollama). 정전 시 식품 보관·화상 처치·정수 같은 질문에 Wikipedia 다독 93만 건·WikiMed·MedlinePlus·WikEM·Ready.gov·CDC·FEMA/미군 생존·응급처치 매뉴얼·USDA 통조림 가이드 등 약 150만 건(Essentials 50만 건) 오프라인 라이브러리를 검색해 답하고, 답마다 인용 구절·라이선스를 하이라이트해 보여줌. 컴퓨터 메모리에 맞는 모델 자동 추천(최대 80GB), 추론 과정 표시·추론 예산 조절, 시스템 지시문 편집, 내 PDF·Word·EPUB(발전기 매뉴얼·약 목록·가족 비상 계획) 추가 검색, 메모리 노트, 자체 업데이트
+* [Switchyard: route LLM traffic across models and providers while preserving native OpenAI and Anthropic API compatibility | NVIDIA-NeMo](https://github.com/NVIDIA-NeMo/Switchyard)
+  * 에이전트 요청마다 어느 모델이 처리할지 고르는 라우팅 라이브러리. Rust 코어 libsy를 게이트웨이나 하네스에 임베드하고, 모델 클라이언트·자격 증명은 사용자가 보유. 단일 모델 기준선과 비교 평가하도록 안내
 * [synthid-text](https://github.com/google-deepmind/synthid-text)
   * [구글 딥마인드, LLM이 생성한 텍스트를 워터마킹하고 감지하는 SynthID를 오픈소스로 | GeekNews](https://news.hada.io/topic?id=17508)
 * [🆓 Ternary Bonsai 2 27B 설치·사용 가이드: 5.9GB 로컬 구동과 브라우저 데모 총정리 | fornewchallenge](https://fornewchallenge.tistory.com/entry/%F0%9F%86%93-Ternary-Bonsai-2-27B-%EC%84%A4%EC%B9%98%C2%B7%EC%82%AC%EC%9A%A9-%EA%B0%80%EC%9D%B4%EB%93%9C-59GB-%EB%A1%9C%EC%BB%AC-%EA%B5%AC%EB%8F%99%EA%B3%BC-%EB%B8%8C%EB%9D%BC%EC%9A%B0%EC%A0%80-%EB%8D%B0%EB%AA%A8-%EC%B4%9D%EC%A0%95%EB%A6%AC)
