@@ -68,6 +68,10 @@ Robot
 * [신동형 인사이트 보고서 「The Bible of 임바디드AI(Embodied AI;EAI)」, 공신력 있는 기관 및 전문가는 피지컬AI가 아니라 임바디드AI, EAI 입니다 | 신동형 | 네이버 블로그](https://blog.naver.com/jack0604/224276289942)
   * 국내에선 '피지컬AI(PAI)'가 주류지만 CTA·NVIDIA·일부 컨설팅은 PAI를, NIST·ITU·IEEE 등 표준 기관과 학술 쪽은 'Embodied AI(EAI)'를 공식 용어로 쓴다는 관찰에서 출발한 보고서(PDF 본문·1페이지 브리프 첨부, 2026-05-07). 3대 메시지: ①공식 용어는 EAI라 PAI 중심의 정부 정책·R&D·산업 분류는 글로벌 표준과 어긋날 수 있음 ②시장 용어 PAI는 Nature의 정의처럼 SW 지능 EAI(인식·인지·행동)+HW 지능 MAI(Morphological AI, 감지·구동·소재/구조—보고서가 새로 제안한 용어)의 결합으로 재정의 ③EAI 6단계 진화: 규칙 기반→LLM→VLM→VLA E2E→VLM+VLA→WLM+VLA→W(L)M-W(L)(A) 통합 모델
   * 그 밖에 월드 모델, 최대 병목인 데이터 확보 전략(인터넷 영상·시뮬레이션·인간 중심·로봇 중심 데이터 4계층 결합), 로봇·휴머노이드, 2025년 글로벌 휴머노이드 출하량 86.9%를 점유한 중국과 풀스택이 강한 미국의 패권 경쟁 구도까지 다룸
+* [AI 101: Embodied Harness: What Does It Take to Build a Robot Agent? | Turing Post](https://www.turingpost.com/p/embodied-harness-what-does-it-take-to-build-a-robot-agent)
+  * [로봇 AI 에이전트의 자율성을 높이는 핵심 기술, Embodied Harness의 구조와 역할 | digitalbourgeois](https://digitalbourgeois.tistory.com/4639)
+  * Grid Robotics의 연구 "Envisioning Agentic Robotics: A New Era of Robotic Systems"를 풀어 쓴 글. Embodied Harness는 모델의 판단을 로봇의 행동으로 잇는 소프트웨어—센서 데이터를 골라 모델에 주고, 작업 상태를 유지하며, 스킬을 호출하고, 실제로 무슨 일이 일어났는지 확인. VLA·WAM은 일반화가 약점이지만 대체 대상이 아니라 더 큰 시스템의 부품이며, 지속적 책임(워크플로·반복 역할)을 지려면 여러 행동을 조율하고 결과를 검증하는 에이전트 구조가 필요하다는 논지
+  * 3계층: System 2(파운데이션 모델+Embodied Harness—목표 해석, 제약 고려, 스킬·도구 선택, 결과 확인), System 1(호출 가능한 스킬·도구—VLA·WAM 정책, 객체 탐지, 모션 플래닝, 내비게이션), System 0(실시간 신체·로컬 제어—관절·균형·궤적 추적). 모델이 생각하는 동안에도 세계는 멈추지 않으므로 로컬 제어기가 모델을 기다리지 않고 로봇을 움직이거나 멈춤
 * [2607.10350 ABot-AgentOS: A General Robotic Agent OS with Lifelong Multi-modal Memory](https://arxiv.org/html/2607.10350v3)
   * [ABot-AgentOS: Operating System for Robotic Agents | AI Research Roundup - YouTube](https://www.youtube.com/watch?v=zqQMfPXjp28)
   * VLM·VLA가 인지·행동 예측을 개선했어도 장기 과제 수행 에이전트에는 추론·기억·도구 사용·검증·크로스 임바디먼트 실행을 관장하는 **범용 런타임 계층**이 필요하다는 문제의식—평생 멀티모달 메모리를 갖춘 로봇 에이전트 OS 제안(해설 영상 4분)
