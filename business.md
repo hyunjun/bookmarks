@@ -3094,6 +3094,8 @@ Business
 * [Revised rules of engineering leadership | Will Larson](https://lethain.com/revised-rules-of-engineering-leadership/)
   * [개정된 엔지니어링 리더십 규칙 | GeekNews](https://news.hada.io/topic?id=30994)
   * AI 시대 엔지니어링 리더십 5원칙. 개별 기여자가 복잡한 마이그레이션을 더 빨리 수행할 수 있게 됨, 견고한 개발 인프라의 중요성, 의사결정 품질을 유지하며 반복 작업 자동화, 깊은 도메인 전문성을 가진 지속적 팀이 조직 성공의 토대
+* [왜 다시 엔지니어링 리더인가 | Joo Hyung Lee](https://www.linkedin.com/posts/joohyunglee1_%EC%99%9C-%EB%8B%A4%EC%8B%9C-%EC%97%94%EC%A7%80%EB%8B%88%EC%96%B4%EB%A7%81-%EB%A6%AC%EB%8D%94%EC%9D%B8%EA%B0%80-ai%EA%B0%80-%EC%9D%BC-%EA%B9%8A%EC%88%99%EC%9D%B4-%ED%8C%8C%EA%B3%A0%EB%93%A4%EB%A9%B4%EC%84%9C-%EA%B0%9C%EB%B0%9C%EC%9E%90-%EC%B1%84%EC%9A%A9%EC%9D%80-share-7530505533817016320-IJIl/)
+  * AI에게 일을 맡기는 것은 목적·맥락·분해·평가를 설명하는 매니징이고, 팀 단위에서는 목표·맥락·판단 기준·권한 경계를 구조로 남겨야 함. 사람과 AI를 한 시스템으로 설계하는 일이 곧 엔지니어링 리더가 해 온 일이라는 주장
 
 # Manager Management
 * [Preventing burnout: A manager's toolkit | GitLab](https://about.gitlab.com/blog/2022/05/03/preventing-burnout-a-managers-toolkit/)
