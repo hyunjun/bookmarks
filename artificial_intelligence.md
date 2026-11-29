@@ -7809,6 +7809,8 @@ Artificial Intelligence
     * 모델이 좋아지면서 지난 1년간 Claude Code 설정에 덧붙여 온 것들이 오히려 발목을 잡는다는 발표(한국어 해설 영상 기준 정리). CLAUDE.md는 확 줄일 것—대문자 IMPORTANT·NEVER 강조는 지금 모델을 엉뚱한 쪽으로 몰고, 코드에서 알 수 있는 내용은 지우고 코드만 봐서는 모르는 사정만 남김(`/doctor prompt-audit`로 불필요한 지시 점검)
     * 자동 모드는 위험한 명령을 사람(14%)보다 훨씬 잘 막지만(89%) 일부는 통과하므로, 절대 금지 사항은 거부 규칙에(.env 등) 적고 샌드박스를 함께 켜 테스트 중 도는 서드파티 코드까지 OS 수준에서 차단. 오래 걸리는 일은 저장소만 받아 도는 클라우드 세션에 맡김
     * 결과 확인도 자동화—훅으로 파일 수정 시 검사·종료 시 테스트를 강제하고 실패 시 종료 코드 2를 반환해 Claude가 다시 고치게 함, 리뷰는 코드를 쓰지 않은 새 Claude에게, 변경 위험도에 따라 사람 검토 인원 차등. 지휘 세션(Fable 5.2)이 일을 나눠 작업 스레드(Opus 5.5)를 띄우고 결과를 검증하는 구조에서는 완료 기준을 명확히 하고 작게 나눠 각각 테스트 가능하게 맡길 것
+  * [앤트로픽 엔지니어들은 이제 에이전트를 만들지 않습니다 (대신 이걸 만듭니다) | Jay Choi | 인디해커 라이프 - YouTube](https://www.youtube.com/watch?v=VhLr9oRzmmw)
+    * 분야별 에이전트 대신 배경 지식을 담는 스킬을 만들고, 지시는 할 일·금지·완료 기준만 주며, 결과를 스스로 확인할 방법을 줌. 설정은 주기적으로 지우고 막히는 곳만 다시 채우라는 정리
   * [3dviz-pro-max: Agent skill for creative 3D visualization: turn an idea into a Three.js/Blender scene worth exploring](https://github.com/viettranx/3dviz-pro-max)
     * [3Dviz Pro Max — Turn an idea into a 3D scene worth exploring](https://3dviz.dev)
     * 한 문장의 아이디어를 탐색할 수 있는 3D 장면으로 만드는 에이전트 스킬—세계의 형태와 규칙을 잡고 상호작용을 넣은 뒤 실제 화면에 나온 결과를 확인하는 10단계 작업 흐름. 검색 가능한 레시피·지식 카탈로그, 실행 가능한 Three.js 템플릿·키트, 에이전트가 렌더링한 프레임을 직접 살펴보게 하는 캡처 도구 포함. 렌더러 선택이나 명세 작성 없이 기존 프로젝트 스택에 맞춰 시작
