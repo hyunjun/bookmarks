@@ -849,6 +849,10 @@ AWS
   * 평가→실험→운영 라이프사이클 중심으로 Bedrock 콘솔 전면 개편—OpenAI Responses·Chat Completions API와 Anthropic Messages API를 쓰던 앱이 Bedrock Mantle 엔드포인트로 쉽게 이전하도록 최적화. Claude·GPT·오픈 웨이트 통합 모델 카탈로그, capability·멀티모달·컨텍스트 윈도·서비스 쿼터 비교, 프로젝트 단위 모델 선택·평가·Usage Insights, 모델 ID·리전·Mantle 엔드포인트 URL·API 키를 자동 반영하는 project-aware 문서·코드 생성
 * [정진호 - 팁 클로드 앱에서 AWS MCP 사용하기 | Facebook](https://www.facebook.com/jinho.jung/posts/pfbid03ekQa1G7x5Wj8Lf8We6qKHR2Xj7R8uuzWiL3xXyaQv61kG9YQ8zRXW55E3CexWfJl)
   * AWS MCP를 Claude 앱 커넥터로 붙이면 콘솔에서 하던 작업을 Claude 앱에서 실행 가능. 설정: 커넥터 메뉴→"aws" 검색→AWS MCP 선택·"+"→계정 호스팅 리전(us-east-1) 선택→Claude 접근 승인→커넥터 목록에서 확인. 테스트 프롬프트 예: "Lightsail 인스턴스 보여줘", "자동 스냅샷 정보 상세하게", "최근 6개월 사용 요금 보여줘", "그래프로 보여줘"
+* [Amazon Bedrock Runtime과 Mantle의 차이와 선택 기준 | whchoi98.github.io](https://whchoi98.github.io/docs/techblog/aiml/bedrock-runtime-vs-mantle/)
+  * [Amazon Bedrock Runtime과 Mantle의 차이와 선택 기준 | Woo Hyung Choi](https://www.linkedin.com/posts/woohyungchoi_amazonbedrock-projectmantle-responsesapi-share-7529935888848519168-lzHy/)
+  * bedrock-runtime과 bedrock-mantle은 같은 추론 엔진·같은 토큰 단가이고, 받는 API와 한쪽에만 있는 기능(Guardrails·배치는 runtime, 서버 측 도구·비동기 추론은 mantle), IAM 액션·할당량·지표, 모델과 리전이 다름
+  * AWS 문서는 새 애플리케이션을 bedrock-runtime에서 시작하고 그곳에 없는 기능·모델이 필요할 때 bedrock-mantle을 쓰라고 권고
 * [Amazon Bedrock AgentCore (Preview) - AWS](https://aws.amazon.com/ko/bedrock/agentcore/)
   * [Introducing Amazon Bedrock AgentCore: Securely deploy and operate AI agents at any scale (preview) | AWS News Blog](https://aws.amazon.com/ko/blogs/aws/introducing-amazon-bedrock-agentcore-securely-deploy-and-operate-ai-agents-at-any-scale/)
     * [Amazon Bedrock AgentCore 상세 분석 및 요약](https://www.facebook.com/groups/189675924467773/?multi_permalinks=9613723528729585&hoisted_section_header_type=recently_seen)
@@ -2640,6 +2644,8 @@ AWS
 * [AWS 로드 밸런서(Load Balancer) 적용하기](https://blog.naver.com/gi_balja/223039039664)
 * [A deeper look at Ingress Sharing and Target Group Binding in AWS Load Balancer Controller | Containers](https://aws.amazon.com/ko/blogs/containers/a-deeper-look-at-ingress-sharing-and-target-group-binding-in-aws-load-balancer-controller/)
   * [AWS 로드 밸런스 컨트롤러의 Ingress 공유 및 대상 그룹 바인딩 자세히 살펴보기 | AWS 기술 블로그](https://aws.amazon.com/ko/blogs/tech/a-deeper-look-at-ingress-sharing-and-target-group-binding-in-aws-load-balancer-controller/)
+* [ELB for Envoy가 Istio Ingress Gateway를 대체할 수 있을까? | a. Atom](https://blog.atomai.click/elb-envoy-istio-gateway/)
+  * AWS가 Envoy 프록시의 패치·확장을 맡는 ELB for Envoy로 인입 게이트웨이 역할을 어디까지 옮길 수 있는지 실측. Istio 리소스를 직접 읽지는 않아 Gateway API·Envoy Gateway로 변환하고, 온프레미스와 EKS Pod 사이 분배는 STRICT_DNS 클러스터 또는 가중치로 구성
 
 # Logging
 * [Centralized Container Logging with Fluent Bit](https://aws.amazon.com/ko/blogs/opensource/centralized-container-logging-fluent-bit)
@@ -3518,6 +3524,8 @@ AWS
   * State 파일에 저장되는 평문 시크릿(DB 비밀번호, IAM 자격증명, SSH 키) 보안 위험. S3 설정 오류, CI/CD 로그 등 노출 경로와 KMS 암호화, OIDC 페더레이션 대응
 * [Application-Driven Infrastructure Deployment • Kief Morris • GOTO 2025 - YouTube](https://www.youtube.com/watch?v=r06NY-heh-E)
   * "Infrastructure as Code" 저자, Thoughtworks Distinguished Engineer. 클라우드·IaC가 소프트웨어 딜리버리 장벽 제거라는 약속을 못 지키는 이유—상향식 모놀리식 환경 배포에서 벗어나 pre-poured 인프라, 애플리케이션 주도 인프라, 조합 가능한(composable) 인프라로 가는 방법과 과제
+* [Terraform and OpenTofu: A Continuous Integration Checklist for AI-Generated Infrastructure | Masterpoint Consulting](https://masterpoint.io/blog/terraform-opentofu-ci-checklist/)
+  * AI로 인프라 코드가 빨리 만들어질수록 검증이 중요하다며 5가지 자동 검사(포맷·validate, TFLint, 테스트, 보안 스캔, 문서화)를 로컬과 CI에서 돌리는 방법과 각 검사가 보장하지 못하는 것을 설명
 * Atlantis [Terraform Pull Request Automation | Atlantis](https://www.runatlantis.io/)
   * [Atlantis Hardening and Review Fatigue - DoorDash Engineering Blog](https://doordash.engineering/2023/12/05/atlantis-hardening-and-review-fatigue/)
     * DoorDash에서 Terraform 코드를 관리하기 위해서 Atlantis를 사용해서 자동화한 과정
