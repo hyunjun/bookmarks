@@ -158,6 +158,8 @@
 * [제주도여행 숨겨진 명소 여행지 10 | 제주도민이 꼽은 아름다운 제주 힐링 여행 코스 - YouTube](https://www.youtube.com/watch?v=VHejfuoCfh8)
   * 한수리방파제 관음사 돌문화공원 오조포구 노루생태공원 닭머르 군산오름 안덕계곡 공회당 고사리커피 서귀다원
 * [조선시대 표해록의 저자 ‘장한철’ 선생의 생가](https://www.facebook.com/jejuofficial/posts/pfbid02JFpsNokg4g9J6rREzB79SvuUqpTG6rVByMDwEQkQ9LvmfUdVWMSfB7knV2SCeZAbl)
+* [제주도 서귀포에 이런 곳이 있었어? 제주 서귀포 서남쪽 여행 코스 7곳 | 봄비 - Facebook Reel](https://www.facebook.com/reel/1012443775276150)
+  * 바다기찻길(노을 바다기차역)→송악산 둘레길·고결(고등어 숯불 반상)→황우치해안 숨은 해변→트로피카나 야자수 농장→별돈별 중문귤밭본점→군산오름
 
 ## Sightseeing 오름
 * [제주 오름 트레킹 가이드](https://github.com/hyunjun/bookmarks/blob/master/books/jeju_orm.md)
