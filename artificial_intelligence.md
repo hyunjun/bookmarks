@@ -8014,6 +8014,9 @@ Artificial Intelligence
     * 클로드 코드 기반 인프라의 예시: 스킬 자동 활성화, 후크, 에이전트
     * [Claude Code는 괴물이다 – 6개월 하드코어 사용에서 얻은 팁들 - RosettaLens 번역](https://rosettalens.com/s/ko/claude-code-is-a-beast-tips-from-6-months-of-hardcore-use)
     * [claude-code-infrastructure-showcase: Production-tested 기반의 Claude Code 인프라 저장소 (자동 스킬 활성화, 훅, 에이전트 포함). 한국어 번역 및 국내 개발 환경에 맞춘 가이드 제공.](https://github.com/serithemage/claude-code-infrastructure-showcase)
+  * [claude-code-local: Hit your Claude Code usage limit? Keep going free and offline on a local model](https://github.com/nicedreamzapp/claude-code-local)
+    * [Run Claude Code locally on a Mac with MLX | Claude Code Local](https://nicedreamzapp.github.io/claude-code-local/)
+    * Claude Code 사용 한도에 걸리면 `exit` 후 `keep going`으로 같은 대화를 로컬 모델(Apple Silicon은 MLX, Linux·Windows는 llama.cpp)이나 OpenRouter 무료 모델에서 이어 감. 기존 `claude` 명령은 바꾸지 않음
   * [claude-code-lsp-enforcement-kit: Hooks that force Claude Code to use LSP instead of Grep for code navigation](https://github.com/nesaminua/claude-code-lsp-enforcement-kit)
     * 약 80% 토큰 절약
   * [claude-code-macos-scheduler: Native macOS app to schedule and automate Claude Code CLI tasks](https://github.com/joonlab/claude-code-macos-scheduler)
