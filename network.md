@@ -141,6 +141,10 @@ Network
 * [컴퓨터네트워크 - YouTube](https://www.youtube.com/playlist?list=PLOml5j0-AMQkHM6SFAP3YIRXHKu2glLVc)
 * [데이터통신 - YouTube](https://www.youtube.com/playlist?list=PLOml5j0-AMQkNRvJlRjd4TAiIyFyWn0st)
 * [네트워크설계 - YouTube](https://www.youtube.com/playlist?list=PLOml5j0-AMQk6QPagJqhEOcHX-AaIw82x)
+* [네트워크 학습 지도](https://read.stdy.blog/)
+  * [AI 비서가 커스텀해준 교과서로 공부해보세요 (feat. 크롬 내장 무료 Gemini) | 배휘동](https://www.facebook.com/hwidong.bae/posts/pfbid0wnuVqDuiFprBNNynLTEQyn9RRxJCoqhCn3uMY5YopdMXH68vmMSq1znJbCNbZBrgl)
+    * Cloudflare Learning 글 500여 편을 주제별로 묶고 글마다 퀴즈를 붙인 과정, 영어 원문은 크롬 내장 Gemini로 읽는 법, AI 시대에도 공부하는 이유
+  * Cloudflare Learning과 네트워크 책을 여정 지도로 탐색하고 퀴즈로 확인하는 무료 학습 사이트. 읽기는 원문 링크에서, 진도는 브라우저에만 저장
 
 # DNS
 * [how DNS works](https://howdns.works/)
