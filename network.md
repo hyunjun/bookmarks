@@ -123,6 +123,10 @@ Network
 * [누군가 staging에서 “임시 NAT”를 설정할 때마다 어딘가에선 SRE가 눈물을 흘린다](https://www.linkedin.com/posts/victor-maltsev_devops-kubernetes-incidentresponse-activity-7354819741246451713-jVQB/)
 * [Network 모니터링과 마이크로버스트 | minseong](https://blog.minseong.xyz/2026/07/12/aidc-network-monitoring-microburst/)
   * AI 데이터센터(AIDC) 네트워크에서 평균 지표에 안 잡히는 **마이크로버스트**(밀리초 단위 순간 폭주)와 그 모니터링을 다룬 글
+* [2312.10172 Load is not what you should balance: Introducing Prequal](https://arxiv.org/abs/2312.10172)
+  * [Prequal 유튜브 로드밸런서 원리 - Google NSDI 2024 | 쵸오비 - YouTube](https://www.youtube.com/shorts/e95DvjaPXYI)
+    * 가상화 환경에서 CPU 사용률 기준 분산이 실패하는 이유와 Prequal의 동작(프로브, RIF, 예상 지연), 실험 결과를 3분에 정리
+  * YouTube에서 쓰는 Google의 로드 밸런서. CPU 부하 대신 서버 몇 대에 프로브를 보내 처리 중인 요청 수(RIF)와 예상 지연을 받아, RIF가 높은 서버를 거른 뒤 지연이 가장 짧은 곳으로 보냄
 
 # Asynchronous
 * [동기 I/O 와 비동기 I/O 의 성능 차이 (부록: Node.js 는 좋을게 없다.)](http://hamait.tistory.com/839)
