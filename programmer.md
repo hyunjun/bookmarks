@@ -502,6 +502,8 @@ Programmer
   * [AI 에이전트가 코드를 작성해도 개발자는 무엇을 알아야 할까? | GeekNews](https://news.hada.io/topic?id=36162)
   * "에이전트가 다 한다"는 낙관론과 "위임하면 유지보수 불가능한 코드가 나온다"는 회의론을 모두 거부—오늘의 시니어가 손으로 코드를 쓰며 배운 길은 회사가 수년의 수동 학습을 후원하지 않는 지금의 주니어에게 더는 유효하지 않고, 시스템 소유권은 모든 줄을 아는 것이 아니라 어느 입도(granularity)에서 이해하고 "괴물이 사는 곳"을 알아 뛰어들 수 있는지의 문제(레거시를 맡은 CTO처럼). 생성된 모든 줄을 읽는 것은 규모상 불가능하고 구현을 무시하는 것은 무책임—사례로 로직은 맞지만 복잡도 검사에 걸린 AI 생성 React 컴포넌트를 에이전트가 파일 분할로 고쳤을 때 유지보수자가 자기가 쓰지 않은 코드의 문제를 잡아낸 일
   * 미래의 시스템 관리자를 받치는 세 기둥: ①기초(자료구조·알고리즘·네트워킹·동시성·분산 시스템)—점진적 성능 저하·간헐적 오류 같은 "조용한 실패"를 알아보는 도구 ②폭(breadth)—가르칠 수 없고 호기심과 경험으로 흡수하는 횡단 지식, 어느 도메인에 문제가 있을지·무엇을 조사할지 가늠 ③적시 깊이(just-in-time depth)—압박 속에서 어떤 문제든 파고들어 알아내는 의지와 능력, 그리고 언제 도움을 구하고 멈출지 아는 겸손. 스페셜리스트·제너럴리스트·T자형과 대비한 새 "오너" 유형. GeekNews 댓글: 내부 세부보다 경계·입출력(시퀀스·아키텍처 다이어그램)이 중요, LLM은 DB 정규화 결정을 자주 잘못하니 스키마 설계는 직접, 법적 책임은 사람에게 있으니 영속 포맷·API·프로토콜 같은 고영향 영역은 선별 심층 리뷰, 손으로 일하지 않으면서 어떻게 전문성을 유지하느냐가 근본 질문
+* [빛바랜 자격증의 시대, 엔지니어는 이제 어떤 문제를 풀어야 할까 | Daniel | KeyFlow](https://www.keyflow.me/ko/@daniel/post/2026-10-21-%EB%B9%9B%EB%B0%94%EB%9E%9C-%EC%9E%90%EA%B2%A9%EC%A6%9D%EC%9D%98-%EC%8B%9C%EB%8C%80-%EC%97%94%EC%A7%80%EB%8B%88%EC%96%B4%EB%8A%94-%EC%9D%B4%EC%A0%9C-%EC%96%B4%EB%96%A4-%EB%AC%B8%EC%A0%9C%EB%A5%BC-%ED%92%80%EC%96%B4%EC%95%BC-%ED%95%A0%EA%B9%8C)
+  * AI가 구현을 대신하면서 자격증과 기술 암기의 의미가 옅어졌지만 엔지니어의 본질은 문제 해결이라는 에세이. 풀 문제를 찾고 비용·보안·정확성을 판단하는 역량을 강조하고, AI 지식을 점검하는 도구 AIDAN을 만든 배경을 소개
 
 # Book
 * [소프트웨어 장인 CHAPTER 4 소프트웨어 장인의 태도](https://github.com/hyunjun/bookmarks/blob/master/programming_books/the_software_craftsman.md#chapter-4-%EC%86%8C%ED%94%84%ED%8A%B8%EC%9B%A8%EC%96%B4-%EC%9E%A5%EC%9D%B8%EC%9D%98-%ED%83%9C%EB%8F%84)
@@ -589,6 +591,8 @@ Programmer
   * [36분 영상 83만 뷰, Dan Koe — 직업은 250년짜리 발명품, AI 시대에 남는 스킬 스택 3층 - YouTube](https://www.youtube.com/watch?v=fsZ_7WGEego)
   * 구독자 142만 작가 Dan Koe의 영상. AI를 거부하지도 전부 맡기지도 않는 세 번째 길—여러 관심사를 하나의 브랜드로 결합하는 전략과 AI 시대에 남는 스킬 스택(AgentOS 한국어 정리 영상 포함)
 * [career-ladders](https://career-ladders.dev/)
+* [forward-deployed-engineer-roadmap: A step-by-step roadmap to become a Forward Deployed Engineer (FDE) in AI, with a blog for every topic](https://github.com/amitshekhariitbhu/forward-deployed-engineer-roadmap)
+  * 고객 현장에서 AI 제품을 데모에서 프로덕션까지 끌고 가는 FDE가 되기 위한 단계별 로드맵. LLM 원리, 모델 선택, RAG, 에이전트, 평가·관측, 보안, 비용, 인터뷰 준비까지 주제마다 블로그 글을 연결
 
 # Consult
 * [The Prosperous Software Consultant](https://medium.com/@dabit3/the-prosperous-software-consultant-5dc8d705c5dd)
