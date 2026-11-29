@@ -231,6 +231,9 @@ iOS
   * [Appium 사용기 – IOS swift app UI 테스트](https://domich.wordpress.com/2017/04/19/appium-%EC%82%AC%EC%9A%A9%EA%B8%B0-ios-swift-app-ui-%ED%85%8C%EC%8A%A4%ED%8A%B8/)
   * [테스트 자동화 프레임워크 - appium 도입](https://jybaek.tistory.com/873)
 * [AppStarterbeta - Build native iOS prototypes online](https://appstarter.io/)
+* [app-store-compliance: Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard](https://github.com/mjmirza/app-store-compliance)
+  * [App Store and Google Play rejection playbook | App Store Compliance Playbook](https://mjmirza.github.io/app-store-compliance/)
+  * iOS·Android 앱 제출 전에 반려 사유를 찾는 참고서 겸 검사 스크립트. 프로젝트 폴더를 스캔해 위험 항목과 고칠 방법을 파일·줄과 함께 출력하고, AI 코딩 도구용 스킬과 반려 후 이의 제기 안내 포함. 승인을 보장하지는 않음
 * [CocoaPods.org](https://cocoapods.org/)
   * [CocoaPods 설치 및 Pod 설치](http://blog.yagom.net/534)
   * [cocoapods-binary-cache](https://github.com/grab/cocoapods-binary-cache)
