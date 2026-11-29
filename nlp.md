@@ -7186,6 +7186,11 @@ NLP
   * [ten-framework](https://github.com/TEN-framework/ten-framework)
   * 실시간 멀티모달 음성 AI 에이전트 프레임워크. RTC/WebSocket 연결, Agora+Deepgram+OpenAI+ElevenLabs 통합. 화자 분리, 립싱크 아바타, SIP 통화, TMAN 비주얼 디자이너. Docker 기반 배포
   * [딥러닝 음성합성 multi-speaker-tacotron(tacotron+deepvoice)설치 및 사용법](http://nblog.syszone.co.kr/archives/9416)
+* [tiny-voca: A 4.5M-parameter two-voice English text-to-speech model, trained from scratch](https://github.com/n4ze3m/tiny-voca)
+  * [tiny-voca](https://tiny-voca.n4ze3m.com)
+  * [🗣️ tiny-voca: 거대 TTS 대신 18MB 모델을 CPU에서 돌리는 법 | fornewchallenge](https://fornewchallenge.tistory.com/1921)
+    * 기존 TTS를 줄인 것이 아니라 처음부터 작게 학습한 모델이라는 점을 짚고, 설치→WAV 생성→ONNX 내보내기→한계 확인 순서의 에이전트용 지시문을 제공
+  * 파형 생성기까지 18MB인 영어 TTS. 미국 영어 두 목소리(F2·M2)를 CPU·브라우저(PyTorch, ONNX Runtime, ONNX Runtime Web)에서 실행하고 README 기준 CPU 4스레드에서 실시간의 약 70배. 영어 전용이며 음성 복제 없음
 * [Toolkits for robust speech processing](https://www.slideshare.net/ChangGiMoon/toolkits-for-robust-speech-processing)
 * [tts-bench: Speed and samples benchmark for all types of TTS models on Windows/Linux/Mac](https://github.com/5uck1ess/tts-bench)
   * [tts-bench - 로컬에서 TTS 모델 비교를 위한 벤치마크 | GeekNews](https://news.hada.io/topic?id=31283)
