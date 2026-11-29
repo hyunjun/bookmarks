@@ -6990,6 +6990,12 @@ NLP
   * [Handy: A free, open source, and extensible speech-to-text application that works completely offline](https://github.com/cjpais/Handy)
   * [음성 입력(Speech to Text) 앱에 돈 쓰지 마세요 | Ryan JS Han](https://www.linkedin.com/posts/ryan-js-han_%EC%9D%8C%EC%84%B1-%EC%9E%85%EB%A0%A5speech-to-text-%EC%95%B1%EC%97%90-%EB%8F%88-%EC%93%B0%EC%A7%80-%EB%A7%88%EC%84%B8%EC%9A%94-%EC%9A%94%EC%A6%98-%EB%8C%80%ED%98%95-ugcPost-7491847981533384704-ZdSc/)
     * 여러 프로젝트를 동시에 진행하며 타자 속도가 병목이 되어 찾은 최적 조합—무료 오픈소스 Handy + Qwen3-ASR 1.7B 모델. 한국어 인식 성능이 우수해 해당 글의 90%를 Handy로 작성하고 줄바꿈·특수문자만 손으로 후처리
+* [Haru: a low-latency, multilingual, full-duplex spoken dialogue model | higurashi-ai](https://github.com/higurashi-ai/Haru)
+  * [Haru-4B: A Low-Latency and Multilingual Full-Duplex Continuous Spoken Dialogue Foundation Model | higurashi Tech Blog](https://blog.higurashi.ai/melte/haru4b/)
+  * [higurashi-ai/Haru-4B · Hugging Face](https://huggingface.co/higurashi-ai/Haru-4B)
+  * [HARU-4B - Live Voice AI You Can Run Locally | Sam Witteveen - YouTube](https://www.youtube.com/watch?v=rOOG2O3GrpE)
+    * 기존 음성 에이전트가 무전기처럼 느껴지는 이유, full duplex의 의미, Moshi와의 차이 세 가지, 실행 방법과 시연
+  * 듣기와 말하기를 동시에 하는 음성 대화 모델(Qwen3.5-4B 기반). 133ms마다 사용자 음성·모델 음성·모델 텍스트를 한 위치에 합쳐 처리하고, 연속 음성 잠재값을 MLP 한 단계로 생성. 텍스트 카드로 캐릭터, 참조 음성으로 목소리 지정, 한국어 포함 9개 언어
 * [Hound Internal Demo](https://www.youtube.com/watch?v=M1ONXea0mXg)
   * [숨쉬기 힘들 때까지 말해도…놀라운 음성인식엔진](http://techholic.co.kr/archives/35360)
 * [icefall](https://github.com/k2-fsa/icefall)
