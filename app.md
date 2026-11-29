@@ -2993,6 +2993,8 @@ App
   * 영상 파일을 GIF로 변환하는 Windows 무료 앱. ffmpeg 2-pass 파이프라인 내장, 드래그앤드롭 + 필름스트립 트리밍, 4가지 웹 최적화 프리셋 제공
 * [mplayerx.org](http://mplayerx.org) 설치할 때 yahoo 관련 설치가 먼저 나오는데 skip할 것
 * [MuseScore 4. Moving from notation software to composition software. | MuseScore](https://musescore.org/en/MuseScore4)
+* [my-yt: A clean and minimal youtube frontend, without all the ads and whistles](https://github.com/christian-fei/my-yt)
+  * yt-dlp 기반의 셀프호스팅 YouTube 프런트엔드. 구독 채널의 새 영상을 API 키 없이 모아 보여 주고 내려받아 오프라인 재생, SponsorBlock으로 광고 구간 제거, 로컬·호스팅 AI 모델로 영상 요약
 * [Natron: Open-source video compositing software. Node-graph based. Similar in functionalities to Adobe After Effects and Nuke by The Foundry](https://github.com/NatronGitHub/Natron)
   * [Natron - Adobe After Effects의 오픈소스 대체제 | GeekNews](https://news.hada.io/topic?id=13724)
 * [NewPipe - a free YouTube client](https://newpipe.net/)
