@@ -4246,6 +4246,11 @@ Artificial Intelligence
   * [Spotify Deleted Its AI Platform and Nobody Noticed | Agentic AI Foundation - YouTube](https://www.youtube.com/watch?v=vYYmZtEZQFg)
     * Spotify 엔지니어 2명의 발표. 해커톤에서 너도나도 만든 MCP 서버의 인증·기술이 제각각이라 주말에 만든 자체 MCP 게이트웨이에서 출발—사내 표준인 gRPC 서비스를 JSON-RPC 트랜스코딩으로 그대로 MCP 서버로 노출, Backstage를 MCP 서버 디렉터리로 사용. 지금은 약 150개 MCP 서버, 하루 16만+ 도구 호출(월 수백만 건), 전 직원 100% 사용
     * 교훈: 커스텀 코드에 기능 요구가 계속 붙자 Envoy의 네이티브 MCP 필터 기반 표준 구성으로 갈아탐(트랜스코딩은 라이브러리로 분리, 사용자는 눈치채지 못함). 인증은 SSO 한 번 로그인, 하위 자격증명은 LLM 컨텍스트에 절대 넣지 않음, 최소 권한—Kubernetes 리소스 스타일의 작은 YAML로 서버별 필요 스코프 선언, 게이트웨이가 RFC 8693 토큰 교환으로 단기 토큰 발급, 사람 없는 헤드리스 에이전트는 자체 principal 부여
+  * [MCP servers can now ship skills, run tasks, and more with Claude | Claude](https://claude.com/ko/resources/articles/skills-over-mcp-tasks-and-more)
+    * [슈퍼 MCP의 등장, 이제 AI가 일하는 방식이 달라집니다 | MINDUNG - YouTube](https://www.youtube.com/watch?v=eg3ohtbYmtA)
+      * 2026-11-24 발표를 한국어로 풀이—MCP 서버가 도구에 더해 쓰는 법(스킬)까지 주고, 오래 걸리는 업무를 통째로 맡으며, 위험한 작업 전에는 사람에게 확인받게 된 변화와 토큰 부담, 조심할 점, 사용자 입장에서 달라지는 것을 정리
+    * Skills over MCP(공개 베타): 도구 이름·설명은 서버가 무엇을 할 수 있는지만 알려 주므로, 서버가 도구와 함께 스킬(모범 사례·단계별 워크플로·계정별 플레이북)을 게시. Claude는 필요할 때만 스킬을 불러 컨텍스트를 아끼고, 스킬은 서버와 함께 갱신돼 사용자가 따로 설치할 것이 없음(Shopify·HubSpot·Atlassian 사례)
+    * Tasks(정식): 도구 호출이 끝나길 기다리지 않고 서버가 오래 걸리는 작업이나 에이전트 루프를 백그라운드로 돌리며 Claude는 결과가 준비되면 가져감. Elicitation(정식): 결제·삭제처럼 승인이 필요한 작업에서 서버가 멈추고 양식·링크로 사용자 입력을 받은 뒤 이어서 진행(Supabase·Railway·GitHub 사례). File Uploads(출시 예정): PDF·스프레드시트·이미지를 컨텍스트 창을 거치지 않고 서버로 전달. 모두 공개 MCP 스펙·확장이라 호환 클라이언트 어디서나 동작
   * [2508.14704 MCP-Universe: Benchmarking Large Language Models with Real-World Model Context   Protocol Servers](https://arxiv.org/abs/2508.14704)
     * [MCP-Universe: Benchmarking Large Language Models with Real-World Model Context Protocol Servers | Andrei Lopatenko 🇺🇦](https://www.linkedin.com/posts/lopatenko_mcp-universe-benchmarking-large-language-activity-7365180977863716866-XVH-/)
   * [2511.21686 Matrix: Peer-to-Peer Multi-Agent Synthetic Data Generation Framework](https://arxiv.org/abs/2511.21686)
@@ -6906,6 +6911,9 @@ Artificial Intelligence
 * [Stitch - Design with AI](https://stitch.withgoogle.com/)
   * [GitHub - gemini-cli-extensions/stitch: The Stitch extension for Gemini CLI enables you to interact with the Stitch MCP server using natural language commands. | SangRok Jung](https://www.linkedin.com/posts/sangrok-jung-9ab787311_github-gemini-cli-extensionsstitch-the-activity-7419563139156992000-YbdF)
   * [stitch-mcp: Universal MCP Server for Google Stitch. Connect AI agents to your UI designs](https://github.com/Kargatharaakash/stitch-mcp)
+  * [stitch-skills: A library of Agent Skills designed to work with the Stitch MCP server | google-labs-code](https://github.com/google-labs-code/stitch-skills)
+    * [Claude Code에 구글 Stitch 스킬 넣어 봄: 스킬 없이도 거의 다 되고, 챙길 건 2개 | Solostack - YouTube](https://www.youtube.com/shorts/d0tW87eSr-8)
+      * Stitch를 쓸 때 코딩 에이전트가 꺼내 읽는 작업 지침서 16개 묶음을 Claude Code에서 스킬 없이 한 번, 켜고 한 번씩 비교(새 화면 만들기, 화면 늘리기, 기존 React 앱에 맞춘 화면, React 코드 변환). Stitch MCP만 연결해도 요청문·디자인 시스템을 스스로 챙겨 대부분 됨. 설치만 해서 자동으로 켜진 건 `generate-design`뿐이고 `extract-design-md`는 이름을 불러야 사용. 확실히 달랐던 건 두 개—규칙을 DESIGN.md에 먼저 쓰고 그리는 `taste-design`(톤이 달라짐)과 TypeScript 컴포넌트·훅으로 나누는 `react-components`(시간은 2배 넘게 걸림). Claude Code 기본 모델에서 한 번씩 돌린 결과라는 단서가 붙음
   * [말로만 앱 만들기?! Stitch + Gemini로 진짜 폰에 앱 설치까지 GO! - YouTube](https://www.youtube.com/watch?v=8nnZXhxW0XQ)
     * [상세 가이드 | Easy Coding 네이버 블로그](https://blog.naver.com/goldensignal_/224394106209)
     * 코드 한 줄 없이 바이브 코딩으로 안드로이드 앱 만들어 폰에 설치하는 3단계—① Stitch로 말로 앱 디자인 ② AI Studio로 보내 코틀린 앱 빌드 ③ 내 폰에 직접 설치
@@ -8166,6 +8174,8 @@ Artificial Intelligence
   * [Dembrandt — Extract any website's design system into tokens](https://www.dembrandt.com/)
     * [dembrandt: Extract any website's design system into tokens in seconds: logo, colors, typography, borders & more. One command](https://github.com/dembrandt/dembrandt)
     * 웹사이트에서 색상·타이포그래피·간격·radius·그림자 등 디자인 토큰을 자동 추출하는 CLI. DTCG(W3C)/JSON/DESIGN.md/PDF 출력, 기준선 대비 드리프트 감지, Claude Code·Cursor 연동(32개 UX 스킬), 멀티 페이지 크롤링·일관성 검사. 로컬 실행. TypeScript
+  * [demolab: Skills, prompts, and scripts used to build and reproduce Gemini model demos | google-gemini](https://github.com/google-gemini/demolab)
+    * Gemini 팀이 앱·웹 인터페이스·인터랙티브 데모를 만들며 쓰고 검증한 에이전트 스킬 모음. `deep-research`는 병렬 서브에이전트가 각자 검색하고 1차 출처를 검증한 뒤 인용이 달린 보고서로 종합, `gemini-frontend-design`은 첫 화면 구성·레이아웃·색·타이포그래피·이미지·문구·모션까지 다루며 Gemini 모델의 디자인 버릇에 맞춰 작성. 스킬 CLI(`npx skills add google-gemini/demolab`)나 Antigravity·Claude Code·Cursor·Codex 플러그인으로 설치하고, Gemini API·SDK용 스킬은 별도 저장소 gemini-skills에 있음
   * [design.md: Format specification for describing visual identity to coding agents](https://github.com/google-labs-code/design.md)
     * [DESIGN.md 포맷 완전정복 — 28챕터 딥다이브](https://rubric.im/curriculum/design-md)
       * [DESIGN.md — AI 코딩 도구를 위한 디자인 시스템 단일 파일 포맷 (한국어 정리) | GeekNews](https://news.hada.io/topic?id=28861)
@@ -9724,6 +9734,8 @@ Artificial Intelligence
   * [Skill Recorder로 작업 과정을 AI 자동화로 만드는 방법 | digitalbourgeois](https://digitalbourgeois.tistory.com/3467)
   * 화면 녹화에 그치지 않고 실제 작업 과정을 기록한 뒤 GitHub Copilot CLI로 의도와 순서를 분석해 재사용 가능한 절차로 일반화. Microsoft Scout·Copilot Cowork·Copilot Studio용 Skill/Automation 생성. 기록되는 정보와 보안 주의사항 포함
 * [skills: Agent Skills for Google products and technologies | Google](https://github.com/google/skills)
+  * [migrate-to-rust: Migrate Legacy Codebases to Safe Rust | google/skills](https://github.com/google/skills/tree/main/skills/developers/migrate-to-rust)
+    * GitHub URL이나 로컬 디렉터리의 레거시 코드(C++·Fortran·Java·Python·C·Shell)를 분석·계획해 100% Safe Rust(`#![forbid(unsafe_code)]`)로 옮기는 스킬. Stage 0에서 저장소를 받아 기존 빌드·실행 명령을 사용자에게 확인받고 기준 성능을 측정 → Stage 1에서 레거시 코드를 감사해 아키텍처 청사진 작성 → Stage 2에서 Rust 워크스페이스 구현, SoA·SIMD 커널, 테스트·clippy 실패 시 최대 5회 자가 수정, 여러 시드에 대한 A/B 출력 일치 검증, LLVM PGO 최적화까지 진행. 단계마다 텔레메트리를 `migration_telemetry.json`에 기록하고 벤치마크 4단계와 과정을 담은 보고서·인터랙티브 HTML 인포그래픽을 생성
   * Google 제품·기술용 에이전트 스킬 모음. 코딩 에이전트가 Google 도구·서비스를 잘 다루도록 하는 SKILL.md 큐레이션
 * [skills](https://github.com/huggingface/skills) Agent Context Protocol (ACP) definitions for AI/ML tasks like dataset creation, model training, and evaluation
   * [We Got Claude to Fine-Tune an Open Source LLM](https://huggingface.co/blog/hf-skills-training)
