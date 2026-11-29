@@ -961,6 +961,9 @@ App
   * [⏱️ Excalidraw in Seconds: Meet the CLI 🚀 | Excalidraw - YouTube](https://www.youtube.com/watch?v=AzODN_qw53k)
     * [cli: Official Excalidraw CLI for humans and agents](https://github.com/excalidraw/cli)
     * 40초 공식 소개—Excalidraw+ 계정이나 로컬 파일로 다이어그램을 렌더링해 코딩 에이전트에게 더 나은 시각적 피드백을 주는 CLI. `npm install -g @excalidraw/cli`(Node 22+, `npx`로 설치 없이 시험): 로컬 `.excalidraw` 파일을 계정 없이 PNG로 렌더(`excalidraw render drawing.excalidraw --out drawing.png`, stdin/stdout 파이프 가능, 설치된 Chrome·Edge·Chromium·Firefox 사용), Excalidraw+ API 키로 로그인하면 컬렉션·씬 생성·내용 가져오기·패치·프레임 단위 렌더까지 워크스페이스 관리. 출력이 기본 JSON이라 jq·셸 스크립트·AI 에이전트와 바로 연결
+* [InteraOne — Your AI support department](https://www.interaone.app)
+  * [InteraOne: Open source, agentic alternative to Intercom & Zendesk](https://github.com/InteraOne/InteraOne)
+  * 셀프호스팅하는 AI 고객 지원 플랫폼. 채널 API 게이트웨이, 관리 콘솔(받은편지함·연락처), LLM 에이전트, 백그라운드 워커, 사이트 임베드 위젯으로 구성되며 해결 건당 과금이 없음
 * Jami [The Jami conferencing system](https://jami.net/the-jami-conferencing-system/)
 * [LiveKit - Open source infrastructure for real time audio and video.](https://livekit.io/)
   * [LiveKit - 실시간 커뮤니케이션 플랫폼 오픈소스 | GeekNews](https://news.hada.io/topic?id=4642)
