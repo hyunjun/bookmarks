@@ -1162,6 +1162,8 @@ Artificial Intelligence
   * [LLM 에이전트는 사용자가 아니라 제공 회사를 위해 일한다 | GeekNews](https://news.hada.io/topic?id=37778)
   * Instagram 릴스에서 들은 곡의 아티스트를 찾아 Bandcamp 구매 링크를 주는 Claude Code 스킬을 쓰던 저자의 경험. Bandcamp 검색 페이지에 챌린지가 생기자 에이전트가 우회를 돕지 않겠다고 먼저 밝혔는데, 같은 스킬의 다른 갈래인 YouTube 곡 내려받기는 그대로 수행—음악가에게 돈을 내려는 쪽은 막히고 한 푼도 안 가는 쪽은 되는 모순. 문제는 특정 거절이 아니라 비싼 값을 내는 "내 로봇"이 제공사가 허용하는 한도에서만 나를 위해 일한다는 점이라고 지적
   * Google이 걸어간 길처럼 답변이 광고비에 따라 가중될 수 있고, 챌린지 우회를 막을 수 있다면 정부 요구도 따르게 할 수 있다는 우려. 그래서 홈랩에서 도는 로컬 모델을 원하며, "오픈 모델"은 학습 방식이 관건이라 FOSS와 그대로 대응되지 않는다는 점(중국 모델의 대만 관련 답변 거부 등)도 짚음. AI를 도구로 보는 입장에서 도구에 걸린 인위적 제한을 싫어한다는 결론
+* [21. OpenAI Agents SDK로 Deep Research 만들기 - 가드레일·샌드박스·호스티드 툴까지](https://doobeom-coding.tistory.com/99)
+  * 구조화 출력, 가드레일, 샌드박스, 호스티드 웹 검색을 익힌 뒤 계획·검색·보고서·메일 발송 네 에이전트를 코드로 엮어 Deep Research를 만드는 강의 정리
 * [2506.02153 Small Language Models are the Future of Agentic AI](https://arxiv.org/abs/2506.02153)
   * [NVIDIA의 Peter Belcak가 소개하는 소형 언어 모델(SLM)이 에이전트 AI의 미래인 이유](https://www.arizekorea.com/insights/post/nvidias-small-language-models-are-the-future-of-agentic-ai-paper-jNrUOzqlulGhemG)
   * [Demystifying Agentic AI Using Small Language Models - YouTube](https://www.youtube.com/watch?v=nk5BNz8v_9E)
@@ -3454,6 +3456,9 @@ Artificial Intelligence
 * [alina.ai/courses/practical_dl_for_coders](http://alina.ai/courses/practical_dl_for_coders/) 코더들을 위한 실전 딥러닝 강의
 * [Anthropic Courses](https://anthropic.skilljar.com/)
   * [Claude 101](https://anthropic.skilljar.com/claude-101)
+  * [Claude Forward Deployed Engineer](https://anthropic-partners.skilljar.com/path/claude-fde)
+    * [앤트로픽에서 FDE를 위한 교육 자료를 공개했습니다 | Jeongmin Lee](https://www.linkedin.com/posts/jyoung105_%EC%95%A4%ED%8A%B8%EB%A1%9C%ED%94%BD%EC%97%90%EC%84%9C-fde-%EB%A5%BC-%EC%9C%84%ED%95%9C-%EA%B5%90%EC%9C%A1-%EC%9E%90%EB%A3%8C%EB%A5%BC-%EA%B3%B5%EA%B0%9C%ED%96%88%EC%8A%B5%EB%8B%88%EB%8B%A4-%EC%B5%9C%EA%B7%BC-%EB%82%98%EC%8A%A4%EB%8B%A5-share-7529806128189292544-uCUJ/)
+      * 약 10시간 11개 강의로 된 Claude FDE 과정을 5가지로 정리. 목표는 현장에서 도는 파일럿이고, Core 4개·Building 5개는 Developer 과정과 겹치며, FDE 전용은 Delivery Methodology와 엔터프라이즈 도입 2개. 이후 Claude 인증으로 이어짐
   * [이상선 - Anthropic이 무료 AI 교육 과정과 공식 수료증을 제공하는 온라인 코스를 공개 | Facebook](https://www.facebook.com/lsszz1/posts/34127032743610492/)
 * [Artificial Intelligence Lecture Series](https://www.youtube.com/playlist?list=PLdPz9_rcdD97b3iExKYmla8vjlsc_k1ee)
 * [blog.alina.ai/courses/ai-pm](http://blog.alina.ai/courses/ai-pm/)
@@ -3608,6 +3613,8 @@ Artificial Intelligence
     * [agents-cli](https://github.com/google/agents-cli)
     * [Agents CLI in Agent Platform: create to production in one CLI | Google Developers](https://developers.googleblog.com/agents-cli-in-agent-platform-create-to-production-in-one-cli/)
     * [구글 Agents CLI — 코딩 에이전트를 에이전트 빌더로 바꾸는 메타 도구 | GeekNews](https://news.hada.io/topic?id=28817)
+    * [LangChain and LangGraph teams now get Google’s full agent lifecycle too | Rakesh Gohel](https://www.linkedin.com/posts/rakeshgohel01_aiagents-agenticai-generativeai-share-7530249266221547520-OdUS/)
+      * Agents CLI 확장으로 LangChain·LangGraph 에이전트도 ADK로 다시 쓰지 않고 스캐폴드→평가→Cloud Run 배포를 같은 경로로 진행. 평가 데이터셋 형식과 배포·모니터링을 프레임워크 간에 공유
     * Google Cloud 에이전트 스택용 통합 CLI. 코딩 어시스턴트(Claude Code/Gemini CLI/Antigravity/Codex)가 Google Cloud 에이전트 스택에 직접 연결. 7개 핵심 스킬(워크플로우 설계·ADK 코드 생성·스캐폴딩·평가·배포·엔터프라이즈 퍼블리싱·관측성), `uvx google-agents-cli setup` 원커맨드, discovery-first 설계. Pre-GA
   * [구글, 엔터프라이즈 에이전트 플랫폼 출시...빌드부터 최적화까지 지원 | AI타임스](https://www.aitimes.com/news/articleView.html?idxno=209640)
     * Google Cloud Next에서 Gemini Enterprise Agent Platform 공개. AWS Bedrock AgentCore·MS Foundry 경쟁. Build/Scale/Govern/Optimize 4축, Gemini+Claude 등 모델 중립, ADK+비즈니스 도구 이중 접근. $750M 엔터프라이즈 AI 도입 지원
@@ -6955,6 +6962,11 @@ Artificial Intelligence
   * [Interfaces — design engineering magazine](https://interfaces.dev/)
   * 디자인 엔지니어링 매거진 Interfaces의 Jakub Krehel이 자기 글을 스킬로 옮긴 모음. better-interface(접근성·레이아웃·카피·타이포그래피·색·UI 폴리시를 한 번에 검토해 순위별 보고서), better-ui(border radius·광학 정렬·그림자·아이콘 상태·애니메이션 수치), better-typography, better-colors(팔레트 생성·시맨틱 토큰·포맷 변환·대비 측정), better-accessibility(WCAG 2.2 기준 키보드·ARIA·폼·스크린리더), better-layout(번역·미러링·리사이즈에도 버티는 구조), better-writing(라벨·오류·빈 상태 카피)
   * 사용자 호출형 스킬도 포함: interface-review(브랜치·PR이 들여온 UI 회귀 검토), explain-interface(URL·스크린샷으로 구현 방식 설명), break(컴포넌트를 가능한 모든 시나리오로 스트레스 테스트), state-machine(모든 상태를 임시 페이지에 렌더), variant(여러 변형을 만들어 고르기), build-design(Figma·이미지에서 기존 토큰·컴포넌트로 UI 구현), teardown(기술 일러스트 SVG/PNG/PDF), afk(자리 비운 동안 개선점을 찾아 로컬 브랜치에 구현하고 보고서 작성). npx skills add 또는 Claude Code 플러그인(interfaces@interfaces)으로 설치
+* [skills: Skills for AI coding agents | benjitaylor](https://github.com/benjitaylor/skills)
+  * [Stageshow](https://benji.org/stageshow)
+  * [🎬 Stageshow: 에이전트가 만드는 제품 데모가 뻔해 보이는 문제를 스스로 촬영해 잡아낸 스킬](https://fornewchallenge.tistory.com/1894)
+    * 규칙 문서(SKILL.md·references), React 부품 세트(kit)와 예시, 촬영·검증 스크립트(film·jumps·layout)의 세 층 구조와 설치 과정, 적용 전후 데모를 설명
+  * 디자인·모션 작업용 스킬 저장소. Stageshow는 에이전트가 실제 제품처럼 보이는 가짜 제품 UI(스틸, 기능 카드, 커서 데모, 벤토 그리드)를 React로 만들고 결과를 촬영해 스스로 점검하게 함
 * UXCanvas.ai [AI UI/UX Design Agent | UXCanvas.ai | Idea To UI/UX Design In Seconds](https://uxcanvas.ai/)
   * [바이브 코딩을 지원하는 여러 툴들이 있지만 UX 디자인을 해주는 특화된 툴이 있네요](https://www.linkedin.com/posts/duckjungkim_%EB%B0%94%EC%9D%B4%EB%B8%8C-%EC%BD%94%EB%94%A9%EC%9D%84-%EC%A7%80%EC%9B%90%ED%95%98%EB%8A%94-%EC%97%AC%EB%9F%AC-%ED%88%B4%EB%93%A4%EC%9D%B4-%EC%9E%88%EC%A7%80%EB%A7%8C-ux-%EB%94%94%EC%9E%90%EC%9D%B8%EC%9D%84-%ED%95%B4%EC%A3%BC%EB%8A%94-%ED%8A%B9%ED%99%94%EB%90%9C-%ED%88%B4%EC%9D%B4-activity-7323698556458979329-11zF/)
 * [vibecode-pro-max-kit: A spec-driven coding harness for AI agents — Your AI forgets. This remembers](https://github.com/withkynam/vibecode-pro-max-kit)
@@ -7161,6 +7173,10 @@ Artificial Intelligence
   * [IDE의 죽음인가, 진화인가: 에이전트 오케스트레이션 시대로 이동하는 개발 환경의 중심](https://digitalbourgeois.tistory.com/2918)
 * [AI 에이전트 코딩 도구를 사용하는 시대에도 여전히 프로그래밍 언어를 배워야할까? | Toby's Codex](https://codex.epril.com/ai)
   * AI 에이전트 시대에는 코딩보다 생성된 코드를 검증하고 제어하는 능력이 필수
+* [GenCon 발표 - Code LLMs and the Transforming Development Environment with AI - Google Slides](https://docs.google.com/presentation/d/1fESXGoOezZtQ0nTttZwhcojz98wYU3Lge4_NKqtnUgg/edit)
+  * [2024년에 패스트캠퍼스가 주최한 GenCon이라는 행사가 있었습니다 | Sungju Kim](https://www.linkedin.com/posts/sungju-kim-3b0406b0_2024%EB%85%84%EC%97%90-%ED%8C%A8%EC%8A%A4%ED%8A%B8%EC%BA%A0%ED%8D%BC%EC%8A%A4%EA%B0%80-%EC%A3%BC%EC%B5%9C%ED%95%9C-gencon%EC%9D%B4%EB%9D%BC%EB%8A%94-%ED%96%89%EC%82%AC%EA%B0%80-%EC%9E%88%EC%97%88%EC%8A%B5%EB%8B%88%EB%8B%A4-%EA%B7%B8%EB%95%8C%EB%8F%84-ugcPost-7529991531332558849-uCMB/)
+    * 2024년 발표에서 수년 안에 사람이 코드를 직접 쓸 일이 없어질 것이라 했는데 2년 만에 현실이 됐다는 회고. 엔지니어의 일은 코딩이 아니라 기술 문제 해결이라는 말을 다시 꺼내며, 이제 모두가 코딩 에이전트의 시니어 역할을 해야 한다고 정리
+  * 2024 GenCon 발표 자료. 개발자의 시간을 잡아먹는 문제들, Code LLM의 원리와 발전 과정, Code LLM과 AI로 바뀌는 개발 환경의 현재와 미래를 다룸
 * [9Router - Unlimited FREE AI coding](https://9router.com/)
   * [9router: Connect Claude Code, Codex, Cursor, Cline, Copilot, Antigravity to FREE Claude/GPT/Gemini via 40+ providers](https://github.com/decolua/9router)
   * [9Router로 AI 코딩 비용과 토큰 낭비를 동시에 줄이는 방법 | digitalbourgeois](https://digitalbourgeois.tistory.com/3107)
@@ -7811,6 +7827,10 @@ Artificial Intelligence
     * 결과 확인도 자동화—훅으로 파일 수정 시 검사·종료 시 테스트를 강제하고 실패 시 종료 코드 2를 반환해 Claude가 다시 고치게 함, 리뷰는 코드를 쓰지 않은 새 Claude에게, 변경 위험도에 따라 사람 검토 인원 차등. 지휘 세션(Fable 5.2)이 일을 나눠 작업 스레드(Opus 5.5)를 띄우고 결과를 검증하는 구조에서는 완료 기준을 명확히 하고 작게 나눠 각각 테스트 가능하게 맡길 것
   * [앤트로픽 엔지니어들은 이제 에이전트를 만들지 않습니다 (대신 이걸 만듭니다) | Jay Choi | 인디해커 라이프 - YouTube](https://www.youtube.com/watch?v=VhLr9oRzmmw)
     * 분야별 에이전트 대신 배경 지식을 담는 스킬을 만들고, 지시는 할 일·금지·완료 기준만 주며, 결과를 스스로 확인할 방법을 줌. 설정은 주기적으로 지우고 막히는 곳만 다시 채우라는 정리
+  * [Give Me 13 Minutes and I'll Make You Disgustingly Good With Claude | Duncan Rogoff | Learn Claude Code - YouTube](https://www.youtube.com/watch?v=OUbEeJOxjyw)
+    * [Claude Code로 반복 업무를 자동화하는 워크플로 5가지 | 이상선](https://www.linkedin.com/posts/soulai_claude-claudecode-aisuyrbvupi-share-7530485231003566081-Yscw/)
+      * CLAUDE.md는 색인처럼 가볍게 두고 주제별 파일로 맥락을 분리, 3단계 이상 작업은 계획부터, 성공한 작업은 사후에 스킬·슬래시 명령으로 추출
+    * 맥락 파일 만들기, SOP와 목표 기반 지시의 구분, 플랜 모드, 목표 프롬프트의 7요소, 재사용 스킬화까지 Claude Code 활용 순서를 안내
   * [3dviz-pro-max: Agent skill for creative 3D visualization: turn an idea into a Three.js/Blender scene worth exploring](https://github.com/viettranx/3dviz-pro-max)
     * [3Dviz Pro Max — Turn an idea into a 3D scene worth exploring](https://3dviz.dev)
     * 한 문장의 아이디어를 탐색할 수 있는 3D 장면으로 만드는 에이전트 스킬—세계의 형태와 규칙을 잡고 상호작용을 넣은 뒤 실제 화면에 나온 결과를 확인하는 10단계 작업 흐름. 검색 가능한 레시피·지식 카탈로그, 실행 가능한 Three.js 템플릿·키트, 에이전트가 렌더링한 프레임을 직접 살펴보게 하는 캡처 도구 포함. 렌더러 선택이나 명세 작성 없이 기존 프로젝트 스택에 맞춰 시작
@@ -7903,6 +7923,9 @@ Artificial Intelligence
       * 매일 쓰는 Mac 앱들을 Claude Code로 자기만의 네이티브 macOS 앱으로 다시 만든 과정—앱 10개를 대체하는 메뉴 바 도구 Onyx, 자체 투두 앱, 이 영상을 녹화·편집·내보낸 앱까지. 설치, 작동 방식, Onyx에 새 기능 추가 시연, 디자인·성능·아키텍처 팁과 "에이전트가 쓸 수 있는 CLI를 앱에 달아 두라"는 조언
     * [BAWA — Build Any Windows App | daveebbelaar](https://github.com/daveebbelaar/bawa)
     * 좋아하는 앱을 보고 네이티브 Mac 앱으로 다시 만드는 에이전트 스킬 세트(Swift·SwiftUI, 로컬 데이터, Xcode GUI 없이). `npx skills@latest add daveebbelaar/bama` 또는 Claude Code·Codex 플러그인 마켓플레이스로 설치, 막히면 `/bama`가 프로젝트를 보고 다음 스킬을 고름. 흐름: ①Clone—에이전트가 대상 앱을 열어 모든 화면을 스크린샷하고 화면 인덱스 작성(네이티브 앱은 computer use 필요) ②Plan—화면을 체크 가능한 인수 조건이 달린 사용자 스토리·마일스톤으로 ③Build—스토리당 커밋 하나, 커밋 전마다 라이트/다크 모드 스냅샷과 테스트. specs/에 윈도 스내퍼·스위처·런처·클립보드 히스토리·스크린샷·화면 녹화 등 Onyx를 해체한 소형 앱 빌드 계획 12개. macOS 26·Xcode 26(Swift 6.2 툴체인) 필요, Claude Code·Codex·Cursor·Gemini CLI 지원
+  * [blender-skills: 94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export](https://github.com/arjun988/blender-skills)
+    * [Blender Skills](https://blender-skills.vercel.app)
+    * 코딩 에이전트가 Blender MCP로 블록아웃부터 엔진 내보내기까지 제작 파이프라인을 수행하도록 하는 전문 스킬 94개 묶음
   * [Bright Data Plugin for Claude Code](https://github.com/brightdata/skills)
     * [GitHub - brightdata/skills | 박상길](https://www.linkedin.com/posts/%EC%83%81%EA%B8%B8-%EB%B0%95-b6ab145a_github-brightdataskills-share-7455723365484453888-6nXa)
     * Claude Code용 Bright Data 웹 인프라 통합 플러그인. 13개 스킬로 웹페이지→마크다운 스크래핑, Google 검색 구조화, 40+ 사이트 데이터 추출, 60+ MCP 도구. 봇 감지·CAPTCHA 우회
@@ -8462,6 +8485,9 @@ Artificial Intelligence
       * Matt Pocock. AI 코딩 세션을 별도 에이전트로 넘기는 `/handoff` 스킬—컨텍스트 윈도우와 `/compact`의 동작을 설명하고 handoff가 compact와 어떻게 다른지, grilling 세션 중 사용·프로토타입으로 넘기기 같은 실전 패턴과 크로스 에이전트 워크플로우 이점
     * [SNS에서 난리났다는데.. 맷 포콕 AI코딩 스킬 업데이트 완벽 정리 | MINDUNG - YouTube](https://www.youtube.com/watch?v=ZE4hmiGglTM)
       * 업데이트로 추가된 멀티 에이전트 분업·검토 정리·실수 반영 기능—원하는 것 정리(grill-me), 설명이 어려울 때(wait-what), 구현 맡기기(implement-spec), 검토하기 쉽게(pr), 실수를 경험으로(retro), 기존 사용자 주의(GLOSSARY.md). 설치: `claude plugin install mattpocock-skills@claude-plugins-official` 후 `/setup-matt-pocock-skills`
+    * [How to Actually Code with AI (ft. Matt Pocock) | NetworkChuck - YouTube](https://www.youtube.com/watch?v=mU8WKII1gpk)
+      * [매트 포콕 "다음 모델을 기다릴 게 아니라, 직접 고치면 되잖아요" | AI와 제대로 코딩하는 법 4가지 | AI JAM - YouTube](https://www.youtube.com/watch?v=OXzKsPW8PMc)
+        * AI는 당장의 전술은 잘하지만 전략은 못 하므로 사람이 코드라는 작업 환경을 정돈해야 한다는 인터뷰 요약. 방법 4가지: 시키기 전에 질문부터 받기(grill), 컨텍스트를 작게 유지하고 일을 티켓으로 쪼개기, 되돌릴 수 없고 피해가 큰 변경만 깊게 리뷰, 리뷰 지적을 자동 검사 규칙으로 바꾸기(retro)
     * 설명이 ".claude directory"에서 ".agents directory"로 바뀌며 Claude Code 전용에서 범용 에이전트 스킬로—Claude Code는 공식 마켓플레이스 플러그인(`claude plugin install mattpocock-skills@claude-plugins-official`, 자동 업데이트), Codex·GitHub Copilot(CLI·VS Code)은 플러그인 마켓플레이스 추가, Gemini CLI는 `gemini skills install`, 그 외 cursor·opencode·devin·windsurf·amp·pi는 `npx skills@latest add mattpocock/skills -a <agent>`(skills.sh는 편집 가능한 파일 복사, 플러그인과 둘 다 설치하면 스킬이 두 번 잡힘). 설치 후 레포마다 `/setup-matt-pocock-skills`를 한 번 실행해 이슈 트래커(GitHub·GitLab·로컬 파일)·트리아지 라벨·문서 저장 위치를 지정. 용어집 관례는 예전 `CONTEXT.md` 이름에서 바뀜
   * [skills: Agent Skills for NVIDIA products — install into Claude Code, Codex, and other coding agents to run Physical AI, robotics, simulation, CUDA, and RAG workflows end to end | NVIDIA](https://github.com/nvidia/skills)
     * [NVIDIA-Verified Agent Skills | NVIDIA Skill Documentation](https://docs.nvidia.com/skills)
@@ -10299,6 +10325,12 @@ Artificial Intelligence
 * [From Seeing to Knowing the World: A Survey of Vision World Models | AIWorldLab](https://aiworldlab.github.io/survey/)
   * [Awesome-Vision-World-Model: From Seeing to Knowing the World: A Survey of Vision World Models | AIWorldLab](https://github.com/AIWorldLab/Awesome-Vision-World-Model)
   * 시각 관측에서 세계 지식을 얻는 것이 AGI의 핵심이라는 전제로, 시각 스트림에서 세계가 시간에 따라 어떻게 변하는지 학습하는 Vision World Model(VWM)을 처음으로 기술 중심 체계 분석한 서베이(베이징교통대·Tencent·ByteDance·NUS 등). 동반 Awesome 리스트는 7가지 VWM 설계(Sequential Generation—시각 자기회귀, MLLM 가이드 멀티모달 자기회귀 등)와 5가지 데이터셋·벤치마크 범주로 논문을 arXiv ID·GitHub·프로젝트 페이지와 함께 정리하고, 이론 분석·워크숍·다운스트림 응용까지 수집(2026-07-07 논문 27편 추가)
+* [Tesla Is Running A 1-Billion-Parameter AI Model Inside Its Cars To Generate Real-Time Visuals At 36 FPS | Wccftech](https://wccftech.com/tesla-is-running-a-1-billion-parameter-ai-model-inside-its-cars-to-generate-real-time-visuals-at-36-fps/)
+  * [Tesla, 10억 파라미터 생성 AI를 차량 칩 '반 개'로 구동 | OS kim](https://www.linkedin.com/posts/os-kim-087a7a131_tesla-fsd-worldmodel-share-7531705302635929600-E4W2/)
+    * 가능한 이유를 "모델에게 시키지 않은 일" 셋으로 정리(주행용 인코더 결과 재사용, 직전 화면에서 바뀐 부분만 수정, 시점 하나만 생성). 예측·판단이 없어 아직 월드 모델은 아니라는 평가
+  * [테슬라 FSD v15. 세계에서 가장 뛰어난 실시간 월드 모델입니다 | Goobong Jeong](https://www.linkedin.com/posts/gb-jeong_%ED%85%8C%EC%8A%AC%EB%9D%BC-fsd-v15-%EC%84%B8%EA%B3%84%EC%97%90%EC%84%9C-%EA%B0%80%EC%9E%A5-%EB%9B%B0%EC%96%B4%EB%82%9C-%EC%8B%A4%EC%8B%9C%EA%B0%84-%EC%9B%94%EB%93%9C-%EB%AA%A8%EB%8D%B8%EC%9E%85%EB%8B%88%EB%8B%A4-%EB%A8%B8%EC%8A%A4%ED%81%AC%EC%97%90-ugcPost-7530404457034039296-Xs8e/)
+    * Musk가 설명한 Reality View 구조 5단계와, ICCV 2025에서 공개된 월드 시뮬레이터에서 이어진 계보, 서버용인 Waymo·NVIDIA 월드 모델과의 차이를 정리. v15가 위험 상황 개입을 v14보다 25배 줄였다는 테슬라 발표도 소개
+  * FSD v15의 Reality View는 주변 화면을 3D 그래픽 대신 차 안의 디퓨전 모델로 생성. Musk 설명에 따르면 공용 비전 인코더의 특징을 주행 네트워크와 약 10억 파라미터 생성 모델이 함께 쓰고, 직전 이미지에 노이즈를 넣었다 걷어내 갱신
 * [2510.04542 Code World Models for General Game Playing](https://arxiv.org/abs/2510.04542)
   * [Tae Hyung Kim - 최근 구글 딥마인드가 발표한 논문을 보면 AI 연구의 방향을 근본적으로 바꿔놓을 만한... | Facebook](https://www.facebook.com/socialego/posts/pfbid02ULwgYgMDTT8Po4MyyRBiwnWRmmbUrjwPGDScpKQu7ZkEpenX3bgEB9kAA4CFPCFGl)
     * AI는 인간이 제공한 텍스트 정보를 바탕으로, 파이썬 코드 형태의 ‘코드 월드 모델(Code World Model)’을 합성
