@@ -1766,10 +1766,17 @@ App
 * [아이폰 사진 지금 당장 바꾸세요 - 아이폰 카메라 필수 설정 10 가지 - YouTube](https://www.youtube.com/watch?v=jnQSE_va0M8)
   * Mac and Tips. 파노라마, 장노출 이미지, 고화질 촬영, 카메라 설정 저장, 격자, 플래시, 고속 연사, 수동 노출, 렌즈 활용, 접사 모드까지 아이폰 카메라 설정 10가지
 * [a-Shell - A text-based user interface for a screen-based platform](https://holzschu.github.io/a-Shell_iOS/)
+* [Henge: Emulate macOS on iOS and iPadOS](https://github.com/Leviidev/Henge)
+  * [Run macOS on Your iPhone & iPad (No Jailbreak Required) | Techjunkie Aman - YouTube](https://www.youtube.com/watch?v=Y8RZXJop-Vw)
+    * SideStore로 설치, 메모리 한도 확장, 페어링 파일로 JIT 활성화, macOS Sequoia 설치·부팅, 성능 시험까지 따라 하는 안내
+  * iPhone·iPad에서 macOS를 내려받아 설치·실행하는 에뮬레이터. iOS에 하이퍼바이저가 없어 자체 JIT으로 Mac의 arm64 코드를 돌리고 가상 GPU 명령을 Metal로 재생. 사이드로딩과 JIT 필요
 * [NeoFreeBird](https://neofreebird.com/)
   * [app: A modified Twitter app, with branding reverts, BHTwitter and other QoL modifications](https://github.com/NeoFreeBird/app)
   * nyathea의 FreeBird 포크. iOS Twitter/X 앱 IPA를 개조해 X 리브랜딩 이전의 트위터 브랜딩(파랑새)·Dim 테마 복원, BHTwitter 통합으로 광고 차단과 Undo Tweet·앱 아이콘·테마 등 Blue 기능 무료 사용, 전 언어 로컬라이제이션 포함. Twitter/X 브랜딩 두 가지 빌드 제공
   * AltStore·SideStore·Feather 소스 또는 GitHub Releases로 사이드로딩, 자기 IPA로 직접 빌드하는 가이드도 제공. Twitter/X와 무관한 비공식 프로젝트
+* [XeOS: Desktop Mode for iPhone on Any External Display](https://desktopmodeiphone.com/)
+  * [Desktop mode on iPhone is finally here (any monitor) | AppBackpack - YouTube](https://www.youtube.com/watch?v=dYjyW1sMmzQ)
+  * iPhone·iPad를 모니터·TV·AR 글래스에 연결하면 창·독·파일·전체 브라우저를 갖춘 데스크톱 화면을 외부 디스플레이 해상도로 띄우는 앱. 마우스·키보드와 화면 트랙패드 지원
 
 # Linux
 * [리눅스에서 쓸 수 있는 베스트 그래픽 프로그램 정리](https://www.clien.net/service/board/useful/14961441)
