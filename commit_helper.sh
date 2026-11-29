@@ -1,12 +1,15 @@
 #!/bin/sh
 AMEND=""
 ALLOW_DUP=""
+NO_LINT=""
 FILENAMES=()
 for arg in "$@"; do
   if [ "$arg" = "--amend" ]; then
     AMEND="--amend"
   elif [ "$arg" = "--allow-dup" ]; then
     ALLOW_DUP="1"
+  elif [ "$arg" = "--no-lint" ]; then
+    NO_LINT="1"
   else
     FILENAMES+=("$arg")
   fi
@@ -23,7 +26,7 @@ do
   sed -i '' 's/  /  /g' "$FILENAME"
 done
 
-# 이번 커밋에 추가되는 URL이 저장소에 이미 있으면 멈춘다. 의도한 중복이면 --allow-dup.
+# 이번 커밋에 추가되는 URL이 저장소에 이미 있으면(동일, 또는 표기만 다른 유사 주소) 멈춘다. 의도한 중복이면 --allow-dup.
 if [ -z "$ALLOW_DUP" ]; then
   if [ -n "$AMEND" ]; then
     DUP_BASE="HEAD~1"
@@ -32,6 +35,15 @@ if [ -z "$ALLOW_DUP" ]; then
   fi
   if ! $PYTHON3 check_duplicate_urls.py --diff --base "$DUP_BASE" "${FILENAMES[@]}"; then
     echo "중복 URL이 있어 커밋을 멈춥니다. 그대로 커밋하려면 --allow-dup을 붙이세요."
+    exit 1
+  fi
+fi
+
+# 추가된 줄의 형식 검사(요약 길이, star 수, 자리표시자 제목, 추적 파라미터). 오류가 있으면 멈춘다. 건너뛰려면 --no-lint.
+if [ -z "$NO_LINT" ]; then
+  if [ -n "$AMEND" ]; then LINT_BASE="HEAD~1"; else LINT_BASE="HEAD"; fi
+  if ! $PYTHON3 lint_added_bookmarks.py --base "$LINT_BASE" "${FILENAMES[@]}"; then
+    echo "형식 오류가 있어 커밋을 멈춥니다. 그대로 커밋하려면 --no-lint를 붙이세요."
     exit 1
   fi
 fi
