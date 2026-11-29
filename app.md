@@ -2880,6 +2880,9 @@ App
   * [맥 화면 녹화 소리 포함 시키는 방법 / Big Sur / M1](https://creavart.tistory.com/392)
 * [boltstream: Boltstream Live Video Streaming Website + Backend](https://github.com/benwilber/boltstream)
 * Canva [이미지 편집 서비스 캔바(Canva)](https://www.44bits.io/ko/post/preparing-wtd-meetup-without-a-designer-nor-photoshop#%EC%9D%B4%EB%AF%B8%EC%A7%80-%ED%8E%B8%EC%A7%91-%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%BA%94%EB%B0%94canva)
+* [Canvix — Design anything, free forever](https://canvix.app)
+  * [canvix: Free & open-source graphic design tool. A community-built Canva alternative with a drag-and-drop editor, templates, shapes, text, images & one-click export](https://github.com/mir-ashiq/canvix)
+  * SNS 게시물·프레젠테이션·포스터·로고·썸네일을 만드는 브라우저 기반 디자인 도구(Canva 대안). 드래그 앤 드롭 편집기와 템플릿 366개, PNG·JPG·WebP·SVG·PDF·PPTX·영상·GIF 내보내기를 워터마크·유료 등급 없이 제공하고, 디자인은 내 데이터베이스에 저장하며 내보내기는 브라우저에서 로컬로 처리. AI 기능(매직 편집·글쓰기·배경 제거·번역)은 내 API 키로 동작. 이메일 없는 계정과 디자인별 소유권, 보기 전용 공유 링크, 실시간 협업, MCP 엔드포인트를 갖추고 셀프호스팅을 기본으로 지원
 * [Cap — Beautiful, shareable screen recordings](https://cap.so/)
   * [Cap: Open source Loom alternative. Beautiful, shareable screen recordings | CapSoftware](https://github.com/capsoftware/cap)
   * Loom의 오픈소스 대안(Rust·Tauri, macOS·Windows·Linux 네이티브 앱+웹 대시보드). 화면·카메라·마이크를 녹화해 링크 공유 또는 영상 내보내기—녹화 중 업로드해 멈추는 순간 링크가 나오는 Instant Mode, 로컬 녹화 후 배경·줌·트리밍·캡션을 편집하는 Studio Mode. 저장은 Cap Cloud·자체 S3 호환 버킷·로컬·완전 셀프호스팅 중 선택, 비밀번호·커스텀 도메인·비공개 공유, 댓글·반응·전사·시청 분석·팀 워크스페이스, Cap AI가 제목·요약·챕터·캡션 자동 생성, Loom 영상 가져오기. 제품 데모·버그 리포트·온보딩·비동기 스탠드업용
