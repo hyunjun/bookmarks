@@ -1103,6 +1103,9 @@ Clojure
   * [jme-clj | Clojure 3D Game Development Demo - YouTube](https://www.youtube.com/watch?v=IOPz9I49snM)
 * [jo clojure: Fast Embeddable Clojure in C/C++](https://github.com/Zelex/jo_clojure)
 * [joker - Small interpreted dialect of Clojure written in Go](https://github.com/candid82/joker)
+* [Jolt: Clojure on Scheme](https://jolt-lang.net/)
+  * [jolt: A Clojure compiler implemented on top of Chez Scheme](https://github.com/jolt-lang/jolt)
+  * Clojure 소스를 호스트 중립 중간 표현으로 컴파일해 Scheme으로 내보낸 뒤 네이티브 코드로 컴파일하는 Clojure 구현(주 호스트는 Chez Scheme, 보조 대상은 Gambit Scheme). Clojure 호환 표준 라이브러리를 포함하고 JVM Clojure 라이브러리 다수가 그대로 동작. 런타임·컴파일러·표준 라이브러리를 한 파일에 담은 바이너리로 배포되며 `jolt -e`, `#!/usr/bin/env jolt` 스크립트, `deps.edn` 해석과 익숙한 `clj` 옵션(`-Sdeps`·`-A`·`-M:alias`, git·Maven 의존성)을 지원
 * [kalai: A source-to-source transpiler to convert Clojure to multiple target languages (Rust, C++, Java, ...)](https://github.com/echeran/kalai)
 * [lab-ml/nn: 🧠 Minimal implementations of neural network architectures and layers in PyTorch with side-by-side notes](https://github.com/lab-ml/nn)
 * [LaTTe: LaTTe : a Laboratory for Type Theory experiments (in clojure)](https://github.com/latte-central/LaTTe)
