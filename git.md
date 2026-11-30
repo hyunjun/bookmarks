@@ -1513,6 +1513,9 @@ Git
   * [So You Think You Know Git - FOSDEM 2024 - YouTube](https://www.youtube.com/watch?v=aolI_Rz0ZqY)
   * [아직도 git stash 쓰세요? 개발 생산성 2배 높여줄 GitButler CLI 등장! - YouTube](https://www.youtube.com/watch?app=desktop&v=_iJhLVuM6MU)
   * [GitButler | CLI](https://gitbutler.com/cli)
+  * [grit: Reimplementing Git in Rust. Like a boss | gitbutlerapp](https://github.com/gitbutlerapp/grit)
+    * [Grit](https://grit-scm.com)
+    * GitButler 팀의 idiomatic Rust Git 엔진—링크 가능한 `grit-lib`(ODB·ref 백엔드 교체 가능 지향)와 그 위의 현대적 클라이언트 `grit`(`grit-cli`). 처음엔 Git 자체 테스트 스위트 통과를 목표로 `git` CLI 전체를 재구현했지만 우회로·느린 경로·레거시 서브커맨드가 쌓여 Git 호환 CLI와 포팅한 테스트 하네스를 제거하고, 속도와 깔끔한 라이브러리 API에 집중(디스크·와이어 포맷 호환은 유지, Rust 테스트로 시스템 git과 교차 검증). `grit`은 Git과 동일한 CLI가 아니라 status를 홈 화면으로 삼는 단순하고 의견 있는 인터페이스. 설치 스크립트로 Mac·Linux·Windows 지원, 릴리스 태그는 SSH 서명+tree-sha256 다이제스트
 * [git-cliff: A highly customizable Changelog Generator that follows Conventional Commit specifications ⛰️](https://github.com/orhun/git-cliff) Git 히스토리를 이용해서 체인지로그 문서를 만드는 CLI 도구
 * [gitcolony - THE NEXT GENERATION OF PULL REQUESTS](https://www.gitcolony.com/)
 * [git compound - Compose you projects using Git repositories and Ruby tasks](https://github.com/grzesiek/git_compound/)
