@@ -382,6 +382,9 @@
   * [Building a GUI Library in Rust - YouTube](https://www.youtube.com/watch?v=sDLrNAB7neY)
 * [Encoder and decoder for HTTP chunked transfer coding (RFC 7230 § 4.1) https://crates.io/crates/chunked_transfer](https://github.com/frewsxcv/rust-chunked-transfer)
 * [evcxr_jupyter at main · google/evcxr](https://github.com/google/evcxr/tree/main/evcxr_jupyter) jupyter rust kernel
+* [fast-anything: Don't rewrite it in Rust. Rewrite the 5% that's slow — profile your app, port the hot functions with your coding agent, prove they behave the same | EL4CTEO](https://github.com/EL4CTEO/fast-anything)
+  * 앱 실행 시간의 대부분은 몇 개 함수에 몰려 있다는 전제로, 그 함수만 찾아 코딩 에이전트가 Rust로 포팅하고 실제 기록된 호출로 동일 결과를 증명한 뒤 교체하는 도구(되돌릴 수 있고 함수 하나씩; Python·JS/TS·Ruby·Java·Kotlin·Go·PHP·C/C++·C#·R). `fast-anything go --agent claude -- python app.py` 한 줄 또는 단계별 `scan`(프로파일링 후 시간·이식성 순위)→`port`(실제 호출 기록+단일 함수 크레이트와 TASK.md)→`verify`(재생 검증)→`enable`/`disable`→`bench`(A/A 노이즈 대조 포함)→`report`
+  * 증명 방식: 포트마다 실제 호출 최대 500건과 엣지 케이스(NaN·±무한대·-0.0·빈 값·비ASCII)를 재생, 5번째 호출마다 에이전트에게 숨겨 특수 처리 방지, 전부 일치하기 전엔 활성화 안 하고 호출당 더 느린 포트는 꺼 둠. 공개 결과는 fuzzy dedupe 기준 Python 4.91초→42ms(116배), PHP 55배, Go 21배, TypeScript 20배. 통째로 옮기는 rust-anything과 대비되는 접근
 * [gccrs: Rust를 위한 대체 컴파일러 | GeekNews](https://news.hada.io/topic?id=17681)
 * [glium library - safe openGL in rust](https://medium.com/@tomaka/the-glium-library-5be149d87dc1)
 * [Glommio - A Thread-per-Core Crate for Rust & Linux | Datadog](https://www.datadoghq.com/blog/engineering/introducing-glommio/)
