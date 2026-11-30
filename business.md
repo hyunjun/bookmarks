@@ -2110,6 +2110,8 @@ Business
 * [23 ways I'd use AI agents to grow my startup to $1M ARR or PMF | GREG ISENBERG](https://x.com/gregisenberg/status/2086534549341610457)
   * [조여준 - AI 시대의 창업 기회 리스트 (원본 23개 중 한국 창업자에게 유효한 10개 선별) | Facebook](https://www.facebook.com/ethan.cho.12/posts/pfbid0oGEmygLgAS2h7cNh6sNTQ2QtzxPSURgX6dgdyqyTGD7ee9QhukMddV291DKMWtebl)
   * AI 지출 관리(에이전트 예산 통제·사기 방지), 콘텐츠 검토 도구, 딥페이크 대응 신원 인증, 전화 예약 보이스 에이전트, LLM 검색(새로운 SEO), 성과형 빌링(좌석당 과금 개편), 레거시 소프트웨어 재개발(의료·관리·건설), 과거 수익성 낮던 니치 시장, 기계 간 거래 인프라, 오디언스 기반 유통 전략
+* [software-income-playbooks: Curated software income playbooks and monetization-focused API ideas for founders, agencies, and automation builders](https://github.com/cporter202/software-income-playbooks)
+  * 대부분의 API 모음은 "무엇이 있는지"만 알려 줄 뿐 무엇을 만들지·누가 돈을 낼지·MVP가 뭔지·얼마나 빨리 출시할지·반복 매출로 어떻게 바꿀지는 말해 주지 않는다는 문제의식의 저장소(Apify 중심). 고객·페인 포인트·MVP·가격·GTM을 담은 플레이북 23개, 상업적 유용성으로 거른 API 26개(강점·주의점·제품 각도), 리드 생성·채용·로컬 비즈니스·SEO·부동산·호스피탈리티 등 12개 카테고리 기회 지도, 아이디어·API 프로필·MVP 스펙·GTM 템플릿, API 선택·아이디어 검증·마이크로 SaaS 가격 책정 자료. 수작업 서비스에서 반복 소프트웨어 매출로 가는 경로를 찾는 창업자·인디 해커·에이전시 대상
 
 # KPI
 * [손자병법에서 배우는 기업의 5가지 핵심 KPI](http://ppss.kr/archives/26234)
