@@ -688,6 +688,8 @@ NLP
 * [생성 AI 활용기: ChatGPT, OpenAI API, Stable Diffusion - WikiDocs](https://wikidocs.net/book/9451)
 * [음성인식으로 시작하는 딥러닝](https://wikidocs.net/book/2553)
 * [자연어 처리의 비밀 무기, OpenAI ChatGPT 임베딩: 전문가를 위한 실무 가이드 - WikiDocs](https://wikidocs.net/book/9787)
+* [자연어처리 한판정리 - 한국인을 위한 진짜 자연어처리 | 숭실대학교 박찬준 교수 (Soongsil NLP Lab)](https://sites.google.com/view/ssu-nlp/%EC%9E%90%EC%97%B0%EC%96%B4%EC%B2%98%EB%A6%AC-%ED%95%9C%ED%8C%90%EC%A0%95%EB%A6%AC)
+  * 무료 공개 교육자료(PDF)—LLM·파운데이션 모델로 NLP를 처음 접하거나 Word2vec·RNN 무렵부터 역사를 배우는 요즘, 규칙 기반·통계 기반 시절부터 쌓인 지식과 문제의식(언어의 구조와 의미, 중의성과 문맥, 지식과 추론, 데이터 구축과 시스템 평가 기준)이 지금의 LLM 연구로 이어진다는 관점에서 자연어처리의 전체 지도를 정리. 책처럼 차근차근 읽는 형식이며 판매·출판 계획 없음, 수업·스터디에서 출처를 밝히고 자유롭게 활용
 * [How To Scale Your Model](https://jax-ml.github.io/scaling-book/) A Systems View of LLMs on TPUs
   * [How To Scale Your Model](https://jh-michael-shin.github.io/scaling-book/)
   * [All About Rooflines | How To Scale Your Model](https://jax-ml.github.io/scaling-book/roofline/)
@@ -2732,6 +2734,9 @@ NLP
   * [Abliteration 으로 LLM 무삭제 검열 해제하기 | GeekNews](https://news.hada.io/topic?id=15331)
 * [This DeepSeek v4.1 is powerful and uncensored, let's run it | David Ondrej - YouTube](https://www.youtube.com/watch?v=9tOu4r-FiQI)
   * [heretic](https://github.com/p-e-w/heretic)
+    * [AI 모델 완전탈옥시키는 미친 오픈소스.. ㄷㄷ | 성공지식백과 - YouTube](https://www.youtube.com/watch?v=AqdUs3JGC3U)
+      * Heretic은 탈옥 프롬프트가 아니라 모델 자체에서 거절 방향을 지우는 abliteration을 자동화한 학습 없는 모델 수정 도구—`pip install -U heretic-llm` 뒤 `heretic <모델>` 한 줄, 100번 시험하며 거절 수와 원래 모델에서 벗어난 정도(KL)를 함께 낮추고 결과를 골라 저장(2.0의 새 방식 ARA). Gemma 3 12B는 거절 97개→3개에 모델 변화는 다른 무검열 버전의 1/3 수준, 외부 비교에서 MMLU 71.78→71.59. 설정 파일로 아부·AI 말투·농담도 줄일 수 있음
+      * 주의: 허깅페이스에 Heretic 모델이 7,600개+ 올라와 있지만 "무검열" 이름을 단 모델에서 악성코드가 나온 사례가 있어 공개 모델보다 직접 돌린 모델을 권함. 2026-11-28 개발자가 작별 글(issue #601)을 남기고 저장소를 아카이브
   * 모델이 abliterated(검열 해제)됐다는 것이 무슨 뜻이고 어떻게 이뤄지는지, 어떻게 실행하고 윤리적 목적에 쓰는지를 설명하는 영상. AI가 검열·수정되는 방식, 사이버보안 같은 방어적 활용 사례, Heretic을 이용한 자동 검열 제거, 모델 고르는 기준, 하드웨어·메모리 요구 사항, 데이터 보존과 안전, Hugging Face·Ollama로 실행하는 방법, 오픈 웨이트 모델의 효용, 실제 배포 안내 순으로 진행
 * [Solar 10.7B: 간단하지만 효과적으로 수리능력이 강화된 sLLM | Upstage 2023 | 조진욱 - YouTube](https://www.youtube.com/watch?v=DRq4ZGXCc6M)
   * [솔라 프리뷰 프로 DocumentParse 테.. : 네이버블로그](https://blog.naver.com/ulsancoding/223639638559)
@@ -2827,6 +2832,10 @@ NLP
 * [GPT-6 Astra, Looped Transformers, and Recurrent Depth | Sebastian Raschka](https://magazine.sebastianraschka.com/p/gpt-6-astra-looped-transformers-and)
   * [GPT-6 Astra와 Looped Transformer: 반복 계산이 AI 추론과 성능에 미치는 영향 | digitalbourgeois](https://digitalbourgeois.tistory.com/3641)
   * 새 블록을 계속 쌓는 대신 동일한 Transformer 블록을 여러 번 재사용해 계산 깊이를 늘리는 Looped Transformer/Recurrent Depth 분석—GPT-6 Astra에서 관찰된 특징과의 관계, 반복 계산이 사용자에게 보이지 않는 hidden Chain of Thought와 어떻게 연결되는지, 기존 Transformer와의 차이·반복 비용·Universal Transformer 등 관련 연구 정리
+  * [GPT-6 Astra, 루프 트랜스포머, 그리고 숨겨진 추론 | 박재홍의 실리콘밸리](https://wikidocs.net/blog/@jaehong/30835/)
+    * [GPT-6 Astra, looped transformers, and hidden reasoning | Hacker News](https://news.ycombinator.com/item?id=49627370)
+    * 한국어 해설—"루프 트랜스포머는 추론을 숨기는 기술이 아니다": Astra가 "순환 깊이"라는 비밀 기법으로 안전 감시를 어렵게 한다는 The Information 보도를 Raschka가 반박. 같은 블록 묶음에 데이터를 두 번 이상 통과시켜 블록 22개로 44개 깊이를 내지만 아끼는 것은 가중치 저장 공간뿐이고 순전파·역전파 연산량은 그대로. 추론 과정이 짧아진 것은 루프가 아니라 모델이 유능해졌기 때문(작은 GPT-5.6 Luna는 큰 Sol과 같은 성능에 토큰 80% 더 사용). Astra의 진짜 도약은 컴퓨터 사용—OpenAI가 맥미니·맥스튜디오 수만 대를 강화학습 환경으로 구매. 독립 벤치마크가 다른 하네스로 측정해 주력 하네스 성능을 낮게 잡을 수 있다는 점도 짚음
+    * HN 토론 정리 포함: "비밀 기술"이라는 프레이밍 비판(실체는 층을 더 쌓는 것과 같고 원본 트레이스를 못 보는 건 증류 우려 정책 때문), 사고 사슬이 실제 추론 경로를 드러낸다는 보장이 없다는 지적. 핵심 통찰은 감시 도구의 수명—모델이 유능해질수록 텍스트로 새어 나오는 계산이 줄어드니 모델의 부산물에 의존하지 않는 정렬 확인 방법이 필요
   * [AI가 하루 넘게 혼자 알아서 일했다! | 티타임즈TV - YouTube](https://www.youtube.com/watch?v=JI9YoLVuiE4)
     * AGI 논쟁을 촉발한 GPT-6 Astra 11분 해설—화면 읽기·프로그램 조작 정확도 92.7%, 29시간 연속 자율 사이버보안 취약점 탐색, PCB 설계·게임 개발·건축 모델링 등 업무 통째 대행 사례
   * ["추론의 강도를 바꿔야 토큰 아낀다" (강수진 박사) | 티타임즈TV - YouTube](https://www.youtube.com/watch?v=8racUuvPHeQ)
@@ -2834,6 +2843,9 @@ NLP
   * [GPT-6 아스트라(Astra) 등장: 첫 AGI? | 요즘IT](https://yozm.wishket.com/magazine/detail/3933)
     * 2026-09-03 공개 정리. OpenAI가 "세계에서 가장 지능적이고 가장 정렬된 모델"로 선언—Claude Fable 5.1 이틀 뒤 최고 모델이 나란히 갱신. 컴퓨터 조작·브라우징·SWE·사이버보안·과학·전문 업무 전부 SOTA, FrontierMath Tier 4 98%·ARC-AGI-3 99.9%·ExploitBench 100%(모두 "모든 노력 설정 중 최댓값" 기준). 가격 입력 $10/출력 $50(Sol의 2.5배, Fast 모드 별도)이지만 같은 작업 토큰이 1/3, 환각률 92%→51%. 사장이 브리핑에서 "AGI 시대" 언급, 공개 당일엔 사이버 '중대' 등급 때문에 보안 프로그램 소속 조직만 사용 가능(9/5 API·Codex·GPT work 개방)
     * vs Fable 5.1: Artificial Analysis 지수 Astra 61 vs Fable 66(192개 모델 중 1위), HLE 57.2% vs 60.9%(도구 65.0%), 단가는 동일하되 Fable은 75% 내린 캐시 읽기($0.25)가 무기. 강점 분포—Astra는 컴퓨터 조작·보안·과학/수학, Fable 5.1은 에이전트 지식 노동·글쓰기·비용 효율. 실사용 후기는 풀린 뒤에 봐야 하며 Fable 5.1 후기는 "정말 좋지만 토큰이 미친 듯이 빨리 사라진다"
+* [LLM의 다음 변곡점: 루프 트랜스포머 — 루프 트랜스포머의 개념과 Inkling-2-mini의 흥미로운 채널 벤치마크 성능 | 채널톡 기술 블로그](https://tech.channel.io/kr/articles/978765a4)
+  * 루프 트랜스포머는 직렬 레이어 일부를 같은 가중치로 여러 번 통과시켜 저장 크기와 계산 깊이를 분리하는 구조(RNN은 토큰 방향, 루프는 한 토큰 안의 깊이 방향 반복). 설계 요소: Prelude(1회)·Recurrent layer(r회)·Coda(1회) 구간 나누기, 고정/가변 반복 횟수(가변 학습 시 추론 때 "얼마나 생각할지" 조절), 입력을 잊지 않게 하는 입력 재주입(더하기·이어 붙이기·게이트), 학습 안정화. 단점은 반복 횟수만큼 느는 토큰당 연산·지연과 KV 캐시, 가중치에 묶인 지식 용량, 잠재 추론의 모니터링 어려움
+  * Thinking Machines Lab이 2026-11-20 Apache 2.0으로 공개한 Inkling-2-Mini 분석—24층을 6개씩 네 블록으로 나눠 가운데 12층을 3번 실행(층 적용 48번), 128개 전문가 중 8개 활성 MoE(전체 26.4B, 활성 3.4B). 공식 벤치마크 SWE-bench Verified 79.2%, AA Intelligence Index 20.1점(Qwen3.8-27B와 동점)이지만 Qwen 대비 연산 약 2.8배 적고 작업당 4배 빠르고 6배 저렴. 채널팀 사내 평가(Pass³)에서 약 47%로 30B급 1위(Gemma 4 31B 약 43%, Qwen3.8-27B 약 41%), 300B~2T급 모델 구간(44~49%)에 들고 ALF 메인 모델 GPT-5.6 Luna high(약 52%)와 4%p 차. Language mixing이 거의 없음. 반복을 늘리면 추론 토큰이 줄고(3,703→1,661) multi-hop·긴 문맥에서 향상이 크나 사실 QA는 거의 불변
 * [Sparks of Weight-Space Programming: LLMs can natively read & write neural network weights | rikiyat.github.io](https://rikiyat.github.io/blog/weight-space-programming)
   * [lm_understand-logs: 모든 실험의 전체 로그](https://github.com/RikiyaT/lm_understand-logs)
   * [Weight-Space Programming explained in 10min.. | Caleb Writes Code - YouTube](https://www.youtube.com/watch?v=77hHgDkbtLI)
@@ -2858,6 +2870,11 @@ NLP
 * [How prompt caching works - Paged Attention and Automatic Prefix Caching plus practical tips | sankalp](https://sankalp.bearblog.dev/how-prompt-caching-works/)
   * 프롬프트 캐싱이 내부에서 어떻게 동작하는지를 vLLM 엔진 기준으로 풀어 쓴 글. 출발점은 필자의 잘못된 멘탈 모델—캐시를 대화 단위로 생각해 시스템 프롬프트 끝에 사용자별 데이터를 붙였는데, 실제로는 제공자가 동시 요청을 비동기 분산 엔진으로 처리하며 동일한 프롬프트 접두사의 KV 텐서를 재사용하므로 캐시는 대화가 아니라 내용 단위이고 다른 사용자 사이에서도 시스템 프롬프트부터 적중할 수 있음. 캐시 적중을 높이는 팁: 접두사를 안정적으로(동적·사용자별 내용을 시스템 프롬프트에서 제거), 컨텍스트는 append-only로(도구 출력을 중간에 잘라내면 접두사가 깨짐), JSON은 `sort_keys=True`처럼 결정적으로 직렬화, 도구 정의를 동적으로 바꾸지 않기, OpenAI의 `prompt_cache_key`는 캐시 지점이 아니라 라우팅 힌트
   * 원리 부분: prefill과 decode, KV 캐시의 기초에서 시작해 요청마다 연속된 메모리를 잡는 방식이 확장되지 않는 이유를 설명하고, OS 페이징처럼 KV 캐시를 고정 크기 블록으로 나눠 블록 테이블로 매핑하는 Paged Attention(vLLM)을 소개(SGLang은 radix 트리 기반 Radix Attention). 블록 내용을 앞 블록 해시와 이어 해시해 해시→블록 맵에서 가장 긴 일치 접두사를 찾는 것이 자동 접두사 캐싱이며, 접두사가 조금만 바뀌어도 해시 체인 전체가 깨지기 때문에 제공자가 정적 접두사를 요구한다는 결론. 캐시 쓰기에 비용을 받는 이유(KV 텐서를 GPU 메모리나 로컬 저장소에 두는 비용)도 짚음
+* [LLM 서빙의 캐시 4가지 | whchoi98](https://whchoi98.github.io/docs/techblog/aiml/llm-serving-four-types-of-caching/)
+  * [LLM 서빙의 캐시 4가지 정리 | Woo Hyung Choi](https://www.linkedin.com/posts/woohyungchoi_llm-kvcache-promptcaching-share-7532262643697397760-w6SL)
+    * 네 가지를 구분하면 이미 동작하는 캐시를 다시 만들거나 프롬프트 캐시가 답까지 저장한다고 오해하는 일을 피함—앞의 세 캐시는 답이 아니라 계산을 저장(같은 질문도 답은 새로 생성되고 출력 토큰은 그대로 과금), 적중률은 바뀌는 값의 위치가 정함(문서 앞에 요청 시각 한 줄을 넣자 적중 0, 뒤로 옮기자 적중), 시맨틱 캐시는 절감 폭만큼 위험, 네 캐시는 요청 경로 위에서 겹쳐 동작. 추론 서버를 여러 대로 늘리면 KV가 처리한 서버에만 남아 적중률이 떨어짐
+  * KV 캐시·프리픽스 캐시·프롬프트 캐시·시맨틱 캐시가 무엇을 저장하고 어디서 동작하는지 문서로 정리하고 서울 리전에서 작은 실험으로 확인(r8g.4xlarge의 Qwen2.5-0.5B-Instruct, Amazon Bedrock). 앞의 셋은 모두 KV를 저장하며 재사용 범위만 한 요청→한 엔진→제공자 API로 넓어지고, 시맨틱 캐시만 응답 텍스트를 저장해 모델 호출을 건너뜀. 측정: KV 캐시는 1,027토큰 프롬프트에서 40토큰 생성이 90.38초→6.02초, 프리픽스 캐시는 같은 문서에 다른 질문 시 227블록 중 226블록 적중으로 첫 토큰 7,436.2ms→293.9ms, Bedrock 프롬프트 캐시는 첫 요청이 쓴 5,233토큰을 다음 요청이 그대로 읽음
+  * 시맨틱 캐시의 함정: 임베딩 모델 두 가지 모두에서 "비활성화 방법" 질문과 저장된 "활성화 방법" 질문의 유사도(0.71·0.93)가 같은 뜻을 다르게 쓴 질문(0.48·0.82)보다 높아 임계값만으로는 틀린 응답을 못 막음. 점검 순서는 고정 내용을 프롬프트 앞에 두고 캐시 토큰·적중 지표 확인, 시맨틱 캐시는 마지막에 검토
 * [LLM vs. 전문가: AI가 인간의 직관과 경험을 대체할 수 있는가? - 인간의 직관이 중요한 이유. - 해경](https://www.haegyung.com/llm-vs-%EC%A0%84%EB%AC%B8%EA%B0%80-ai%EA%B0%80-%EC%9D%B8%EA%B0%84%EC%9D%98-%EC%A7%81%EA%B4%80%EA%B3%BC-%EA%B2%BD%ED%97%98%EC%9D%84-%EB%8C%80%EC%B2%B4%ED%95%A0-%EC%88%98-%EC%9E%88%EB%8A%94%EA%B0%80/)
 * [경량화 레시피: Teacher 지식 조린 소형 모델, 근데 성능을 곁들인](https://d2.naver.com/helloworld/8866888)
 * [LLM 기반 체크리스트 생성 툴 공유](https://chance-doe.tistory.com/26)
