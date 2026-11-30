@@ -2860,6 +2860,9 @@ App
   * [Claude Fable x 비디오 워크플로우 - Thariq가 직접 Fable로 런치 비디오 편집한 과정 | lucas](https://x.com/lucas_flatwhite/status/2064860215573717463)
   * [류내원 - Claude Fable x Video Workflow (한글 자막) | Facebook](https://www.facebook.com/watch/?v=4241604956151407)
   * Claude Code 팀 Thariq가 영상 편집기 없이 Fable로 Fable 5 런치 비디오 제작. Whisper 트랜스크립션(M4 Max 로컬)→서브에이전트 테이크 선별→JSON 편집 결정(근거 기록, 자가 검증)→ffmpeg 컷팅→커스텀 .cube LUT 7개 컬러 그레이딩→정적 디자인을 Remotion React 컴포넌트로 변환(transcript 타임스탬프 비트 싱크)→Figma MCP 실시간 협업. 17테이크→4K 3분 완성본 4일. 모든 편집이 텍스트·코드·JSON 기반이라 버전 관리·diff·재렌더링 자유
+* [디즈니 애니메이션 원칙을 모르면 AI로 스튜디오급 모션은 절대 못 뽑습니다 | Jeongmin Lee](https://www.linkedin.com/posts/jyoung105_%EB%94%94%EC%A6%88%EB%8B%88-%EC%95%A0%EB%8B%88%EB%A9%94%EC%9D%B4%EC%85%98-%EC%9B%90%EC%B9%99%EC%9D%84-%EB%AA%A8%EB%A5%B4%EB%A9%B4-ai%EB%A1%9C-%EC%8A%A4%ED%8A%9C%EB%94%94%EC%98%A4%EA%B8%89-%EB%AA%A8%EC%85%98%EC%9D%80-%EC%A0%88%EB%8C%80-%EB%AA%BB-%EB%BD%91%EC%8A%B5%EB%8B%88%EB%8B%A4-share-7532356964333309952--xXe/)
+  * 같은 AI·캐릭터·장면인데 모션의 생동감이 갈리는 이유는 디즈니 애니메이션 12원칙(찌그러짐과 늘어남·예비 동작·연출·포즈 투 포즈·팔로우 스루와 오버래핑·슬로우 인앤 아웃·호·보조 동작·타이밍·과장·입체감·매력)—핵심은 "시간·무게·여운"을 의도적으로 설계하는 것. 렌더링: 이미지를 회전·확대하지 말고 매 프레임 도형을 다시 조립해 그리게 하고, 고정 팔레트·음영 4단계·1px 아웃라인, 도트 스타일은 최근접 정수배 확대
+  * 에이전트에 넘기는 수치 레시피: 키 포즈 뒤 프레임 번호로 간격 배분(예비:본동작:멈춤 약 3:1:4), sx=1/sy로 부피 유지(착지 0.72배·도약 1.25~1.3배), 머리카락·꼬리는 240Hz 스프링 체인에 감쇠비 약 0.2, 무게감은 1px 떨림과 반대 방향 머리 보정, 스미어는 가장 빠른 1~2프레임에만, 카메라 쉐이크는 충격 순간 정수 px. 주의: 작은 캐릭터의 실루엣 가림, 10프레임 미만 멈춤에서 남는 여운, 반올림으로 생기는 도트 깜빡임(0.75px 히스테리시스). 포즈만 정하고 시간을 설계하지 않으면 기계적 모션에 머묾
 * [9xbuddy : 그냥 최고 온라인 다운로더](https://9xbuddy.in/)
   * [9xbuddy - 모든 비디오 다운로더 | GeekNews](https://news.hada.io/topic?id=3757)
 * AllDUP [How-To : 무료 소프트웨어로 중복 사진을 정리하는 방법 - ITWorld Korea](https://www.itworld.co.kr/news/226129)
