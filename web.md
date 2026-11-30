@@ -2864,6 +2864,12 @@ Web
 * Spin [Introducing Spin | Spin Documentation](https://spin.fermyon.dev/)
   * [Introducing Spin | Fermyon Technologies (@FermyonTech)](https://www.fermyon.com/blog/introducing-spin)
   * [Spin - 오픈소스 WebAssembly 프레임워크 | GeekNews](https://news.hada.io/topic?id=6286)
+* [unkernel — A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second](https://unkernel.dev/)
+  * [unkernel](https://github.com/pithings/unkernel)
+  * [만세! Web에 리눅스컴퓨터가 들어왔어요 Unkernel, 대박입니다! | 정락현](https://www.facebook.com/UrbanAcupuncturist/posts/pfbid0SujiDKhv4vnyBrXfxP5hSfYHUVLM8uMnZUuNprcaJHoPb1bxM6f6anFYuz2NMYWSl)
+    * Linux를 흉내 내는 게 아니라 실제 커널을 WebAssembly로 컴파일해 브라우저에서 실행—학생 로봇 교육의 장벽(기술적 해자)이던 리눅스 설치와 개발환경 구축 없이 크롬만 열면 리눅스 컴퓨터를 쓸 수 있음. 로봇을 연결해 써 보니 리눅스 명령어와 Python·Node.js·OpenSSL 같은 실제 프로그램이 돌고, USB 등 외부 하드웨어 통신도 웹 기술을 추가로 연결하면 가능해 로봇·피지컬 AI 교육 대중화를 앞당길 기술이라는 평
+  * Linux 7.x를 실제 MMU(`arch/wasm`, Sv48 페이지 테이블)를 가진 단일 wasm 모듈로 빌드—커널(syscall·스케줄러·메모리 관리·ext4·TCP/IP)은 에뮬레이션이 아닌 컴파일된 코드이고, 사용자 프로그램만 수정 없는 aarch64 Linux 바이너리를 에뮬레이션(JIT로 hot 코드를 wasm으로 컴파일)해 Alpine·Debian 패키지가 그대로 실행. 페이지 하나로 셸·패키지 매니저·영구 디스크(오버레이 루트+ext4)·인터넷(호스트 소켓 또는 Wisp 프록시)·화면과 소리를 갖춘 머신이 설치·서버 없이 기기에서 실행
+  * 성능: 커널이 약 70ms에 `/init` 도달, Alpine 프롬프트 0.3초, 다운로드 약 10MB·게스트 메모리 48MiB. syscall(`getppid` 약 170ns, 네이티브 110ns)과 fork(약 60µs)는 네이티브에 근접하지만 CPU 집약 작업은 크게 뒤짐(`apk add python3` 약 3.4초). NOMMU 포트가 아니라 `fork`·`mmap`·copy-on-write·스레드·시그널이 하드웨어와 같게 동작. CLI와 JavaScript SDK 제공, Pooya Parsa(pi0) 제작
 * [wagi: Write HTTP handlers in WebAssembly with a minimal amount of work](https://github.com/deislabs/wagi)
 * [WasmEdge Runtime is a high-performance, extensible, and hardware optimized WebAssembly Virtual Machine for automotive, cloud, AI, and blockchain applications](https://github.com/WasmEdge/WasmEdge)
   * [WebAssembly serverless functions in AWS Lambda | Cloud Native Computing Foundation](https://www.cncf.io/blog/2021/08/25/webassembly-serverless-functions-in-aws-lambda/)
