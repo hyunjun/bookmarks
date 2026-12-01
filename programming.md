@@ -8226,6 +8226,10 @@ Programming
   * Allen Downey의 무료 OS 입문서. 프로세스·가상 메모리·파일시스템·스레드·동기화 등 운영체제 핵심 개념을 C 프로그래밍 관점에서 간결하게 설명
 * [winix: A UNIX-style Operating System for the Waikato RISC Architecture Microprocessor (WRAMP)](https://github.com/halfer53/winix)
 * [x86-bare-metal-examples: Dozens of minimal operating systems to learn x86 system programming. Tested on Ubuntu 17.10 host in QEMU 2.10 and real hardware. Userland cheat at: https://github.com/cirosantilli/linux-kernel-module-cheat#userland-assembly ARM baremetal setup at: https://github.com/cirosantilli/linux-kernel-module-cheat#baremetal-setup 学习x86系统编程的数十个最小操作系统。 已在QEMU 2.10中的Ubuntu 17.10主机和真实硬件上进行了测试。 Userland作弊网址：https：//github.com/cirosantilli/linux-kernel-module-cheat#userland-assembly ARM裸机安装程序位于：https：//github.com/cirosantilli/linux-kernel-module-cheat#baremetal- 设置](https://github.com/cirosantilli/x86-bare-metal-examples)
+* [xnu: XNU kernel, part of the Darwin operating system for macOS and iOS | apple-oss-distributions](https://github.com/apple-oss-distributions/xnu)
+  * [진짜 되네요.. 리눅스에서 macos띄우기 | Larry Kim, AI Agents KR](https://www.facebook.com/groups/9546662462016100/posts/30480285818227126/)
+    * 공개된 XNU를 리눅스 커널 모듈로 올려 리눅스에서 macOS를 띄웠다는 후기. 로컬 LLM Qwen 3.8 flash next에 프롬프트 하나를 주고 continue만 몇 번 쳐서 이틀쯤 걸렸다고 함
+  * XNU(X is Not Unix)는 Mach 커널에 FreeBSD 구성 요소와 드라이버용 C++ API인 IOKit을 결합한 하이브리드 커널. x86_64와 ARM64를 지원하며 소스 트리 구조와 빌드 방법을 README에서 안내
 * [Xv6, a simple Unix-like teaching operating system](https://pdos.csail.mit.edu/6.828/2019/xv6.html)
 
 # Paper
