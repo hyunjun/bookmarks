@@ -2974,6 +2974,10 @@ Artificial Intelligence
   * Anthropic 엔지니어들의 기술 세션 모음: Claude Managed Agents 소개와 에이전트 아키텍처, Opus 5.5 기반 에이전트 만들기, 스킬·루프·메모리 그래프, 컨텍스트 리셋과 하네스 설계, 에이전트 dreaming과 오케스트레이션, Claude 에이전트로 하는 리버스 엔지니어링
 * [A harnessed LLM agent. And why LLM is a very small part of the agent | Daily Dose of Data Science](https://www.linkedin.com/posts/a-harnessed-llm-agent-and-why-llm-is-a-share-7465296752481427456-A8LI/)
   * 에이전트를 "도구를 단 모델"로 보는 통념을 뒤집어, 모델은 하네스(컨텍스트·도구·검증·메모리) 안의 작은 부품이라는 아키텍처 관점
+* [A Visual Guide to Agent Harnesses: Exploring Pi, OpenCode, Hermes, and OpenClaw | Maarten Grootendorst](https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses)
+  * [에이전트 하네스 비쥬얼 가이드 | GeekNews](https://news.hada.io/topic?id=38162)
+  * 같은 LLM도 하네스에 따라 전혀 다른 에이전트가 된다는 점을 소스 코드와 30여 개 그림으로 비교. 모델은 상태가 없고, 프롬프트 구성·도구 실행·세션 저장·가드레일은 모두 하네스의 몫. 교육용 TinyAgent(약 600줄, ReAct 루프)에서 출발해 규모 순으로 쌓아 올림
+  * Pi는 도구 네 개의 최소 구성에 대화 압축·세션 분기·정밀 편집·실행 중 지시 변경을 더하고, OpenCode는 실행을 서버로 분리해 여러 클라이언트가 세션을 공유. Hermes와 OpenClaw는 코딩 핵심부 위에 채팅 연결·개인 기억·예약 실행의 개인 비서 계층을 얹음
 * [Amazon Bedrock 위에서 Codex와 Claude Code 함께 쓰기: Harness Engineering으로 구현해보기 | AWS 기술 블로그](https://aws.amazon.com/ko/blogs/tech/codex-claudecode-harness/)
   * [Amazon Bedrock 위에서 Codex와 Claude Code 함께 쓰기 | Kyutae Park](https://www.linkedin.com/posts/ren-ai-ssance_amazon-bedrock-%EC%9C%84%EC%97%90%EC%84%9C-codex%EC%99%80-claude-code-%ED%95%A8%EA%BB%98-share-7470705219862044673-0zx9/)
   * Bedrock 백엔드에서 Codex와 Claude Code를 함께 운영하는 하네스 엔지니어링 구현 가이드
