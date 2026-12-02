@@ -2737,6 +2737,8 @@ NLP
     * [AI 모델 완전탈옥시키는 미친 오픈소스.. ㄷㄷ | 성공지식백과 - YouTube](https://www.youtube.com/watch?v=AqdUs3JGC3U)
       * Heretic은 탈옥 프롬프트가 아니라 모델 자체에서 거절 방향을 지우는 abliteration을 자동화한 학습 없는 모델 수정 도구—`pip install -U heretic-llm` 뒤 `heretic <모델>` 한 줄, 100번 시험하며 거절 수와 원래 모델에서 벗어난 정도(KL)를 함께 낮추고 결과를 골라 저장(2.0의 새 방식 ARA). Gemma 3 12B는 거절 97개→3개에 모델 변화는 다른 무검열 버전의 1/3 수준, 외부 비교에서 MMLU 71.78→71.59. 설정 파일로 아부·AI 말투·농담도 줄일 수 있음
       * 주의: 허깅페이스에 Heretic 모델이 7,600개+ 올라와 있지만 "무검열" 이름을 단 모델에서 악성코드가 나온 사례가 있어 공개 모델보다 직접 돌린 모델을 권함. 2026-11-28 개발자가 작별 글(issue #601)을 남기고 저장소를 아카이브
+    * [AI의 검열을 줄인 헤레틱 개발자가 남긴 마지막 글 ㄷㄷ | ZeroCho TV - YouTube](https://www.youtube.com/shorts/rK7gf0drkUk)
+      * Heretic은 로컬 LLM에서 거절과 관련된 가중치 패턴을 약화시켜 가드레일을 낮추는 도구라는 소개와, 개발자가 프로젝트를 아카이브하며 남긴 작별 글 내용 전달. 영상은 글을 올린 다음 날 개발자가 숨진 채 발견됐다는 소식을 전하며 사인은 알려지지 않았다고 함
   * 모델이 abliterated(검열 해제)됐다는 것이 무슨 뜻이고 어떻게 이뤄지는지, 어떻게 실행하고 윤리적 목적에 쓰는지를 설명하는 영상. AI가 검열·수정되는 방식, 사이버보안 같은 방어적 활용 사례, Heretic을 이용한 자동 검열 제거, 모델 고르는 기준, 하드웨어·메모리 요구 사항, 데이터 보존과 안전, Hugging Face·Ollama로 실행하는 방법, 오픈 웨이트 모델의 효용, 실제 배포 안내 순으로 진행
 * [Solar 10.7B: 간단하지만 효과적으로 수리능력이 강화된 sLLM | Upstage 2023 | 조진욱 - YouTube](https://www.youtube.com/watch?v=DRq4ZGXCc6M)
   * [솔라 프리뷰 프로 DocumentParse 테.. : 네이버블로그](https://blog.naver.com/ulsancoding/223639638559)
@@ -6331,6 +6333,9 @@ NLP
   * [MDAP(Massively Decomposed Agentic Processes) 에이젠틱 코딩은 엄청난 반복인데, 이 경우 복잡도 낮은게 오히려 해법 | Jedi Kim](https://www.linkedin.com/posts/jedikim_solving-a-million-step-llm-task-with-zero-activity-7397071564950667264-IzSa)
 * [2511.13720 Back to Basics: Let Denoising Generative Models Denoise](https://arxiv.org/abs/2511.13720)
   * [우리는 수년 동안 확산 모델을 훈련시키며 “노이즈를 예측하는 것”이 생성의 핵심이라고 믿어왔다. 그러나 MIT는 이 믿음 자체가 잘못된 전제이며, 모델은 애초부터 “깨끗한 이미지를 직접 예측(x-pred)”했어야 한다고 주장 | LinkedIn](https://www.linkedin.com/posts/suk-hyun-kim-31ba9b369_ai-suaqtztfmqvz-diffusion-ugcPost-7397761041348214785-Ibsz/)
+  * [Just Image Transformers | 엄청 단순한 생성 모델 아키텍처 | 쵸오비 - YouTube](https://www.youtube.com/shorts/O9HFWDEJbiI)
+    * VAE 없이 이미지를 패치로 잘라 트랜스포머만 통과시키는 JiT 구조 해설. 노이즈는 고차원 전체에 퍼져 좁은 트랜스포머로 예측하기 어렵지만, 저차원 매니폴드 위의 원본 이미지는 직접 예측할 수 있다는 논리
+    * 512차원에 숨긴 2차원 나선 실험에서 노이즈·속도 예측은 실패하고 원본 예측만 성공. 해상도를 키울 때 패치도 함께 키워 계산량을 줄여도 성능이 유지된다는 결과 소개
 * [2511.16664 Nemotron Elastic: Towards Efficient Many-in-One Reasoning LLMs](https://arxiv.org/abs/2511.16664)
   * [NVIDIA가 "12B 모델 안에 9B, 6B를 중첩시켜 단일 학습으로 추출 가능"하게 만드는 Nemotron Elastic을 발표 | HaYeJin Kang](https://www.linkedin.com/posts/h4y3j1n_nvidia-activity-7398861734364704768-cKKG)
 * [2511.18538 From Code Foundation Models to Agents and Applications: A Comprehensive Survey and Practical Guide to Code Intelligence](https://arxiv.org/abs/2511.18538)
