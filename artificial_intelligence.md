@@ -1413,6 +1413,9 @@ Artificial Intelligence
   * [클로드코드 1,000시간 써보고 찾았습니다 ㄷㄷ 전 세계가 열광하는 '미친 스킬' 8가지 | 보스턴빌더 - YouTube](https://www.youtube.com/watch?v=XJILzLeuAfg)
     * 비개발자 눈높이로 스킬을 "AI에게 주는 업무 매뉴얼"로 설명하고 GitHub에서 받아 쓰는 8개를 기획→개발→디자인→문구→기억→설명→홍보 순으로 시연: ①Grill Me(mattpocock/skills, `/grill-me`로 AI가 계획을 한 질문씩 면접) ②Ponytail(AI를 "게으른 고수"로—달력 부탁에 323줄 대신 브라우저 기본 기능으로 31줄) ③UI UX Pro Max(디자인 감각) ④Marketing Skills(coreyhaines31, 스킬 53개—대상의 걱정부터 정하고 헤드라인 작성) ⑤Humanizer(위키피디아의 AI 글 특징 기반으로 AI 티 제거, 한국어판 im-not-ai는 번역투 교정·사실과 숫자는 불변) ⑥Claude-Mem(지난 작업 기억) ⑦Archify(구조를 클릭 가능한 단일 HTML 다이어그램으로) ⑧HyperFrames(HeyGen, 말로 설명한 영상을 MP4로 렌더)
     * 설치는 `claude plugin marketplace add <repo>`→`claude plugin install <name>` 또는 `npx skills add`(Node.js 필요), 설치 후 Claude Code 재시작. Claude-Mem은 설치 중 로그인·30일 체험 화면이 나오며 체험 없이 쓰면 기록 정리가 내 요금제 사용량으로 돌아감
+  * [카파시와 클로드 코드 창시자가 공개한 실전 AI 세팅 10가지 완벽 정리 | MINDUNG - YouTube](https://www.youtube.com/watch?v=wIQ2or3Lh4s)
+    * Claude Code 스킬·기능 10가지 정리: 브라우저에서 디자인을 직접 조작해 프롬프트로 돌려받는 Playground, 계획을 HTML로 검토하는 HTML Plan, Karpathy Guidelines, 스스로 실험하며 개선하는 AutoResearch, Loop, Schedule
+    * 비슷한 작업을 워크트리별 에이전트로 병렬 처리하는 Batch, 방금 쓴 코드를 다듬는 Simplify, 설치된 도구와 설정을 진단하는 Checkup, 내 사용 패턴을 분석해 주는 Insights
   * [클로드 스킬 꿀팁 꼭 읽으세요. Anthropic Claude Code 팀의 Thariq Shihipar가 내부에서 수백 개의 스킬을 운영하며 얻은 교훈 | Seungpil Lee](https://kr.linkedin.com/posts/seungpil_%ED%81%B4%EB%A1%9C%EB%93%9C-%EC%8A%A4%ED%82%AC-%EA%BF%80%ED%8C%81-%EA%BC%AD-%EC%9D%BD%EC%9C%BC%EC%84%B8%EC%9A%94-anthropic-claude-code-%ED%8C%80%EC%9D%98-activity-7440532562331992064-qIb7)
     * 스킬은 텍스트 파일이 아니라 스크립트·템플릿·데이터까지 담는 폴더(AI가 필요할 때 꺼내 쓰는 도구 상자). Anthropic 내부 스킬을 분류하면 9유형—API 레퍼런스(이 라이브러리 쓸 때 조심할 실수), 제품 검증(헤드리스 브라우저로 가입·결제 흐름 테스트), 데이터 수집·분석, 반복 업무 자동화(스탠드업·티켓·주간 리캡), 코드 템플릿, 코드 품질·리뷰(서브에이전트가 비판·수정 반복), CI/CD·배포(PR 감시·재시도·점진 롤아웃·롤백), 장애 대응 런북, 인프라 운영—좋은 스킬은 한 카테고리에 명확히 속하고 "이 스킬이 뭘 하는 거지?"가 나오면 범위가 넓다는 신호
     * 핵심 팁: ①AI가 자주 틀리는 "함정 목록"을 꼭 넣고 새 실패마다 한 줄씩 추가(가장 유용한 섹션) ②정보를 한 번에 주지 말고 references/·assets/로 나누는 점진적 공개(Progressive Disclosure) ③너무 세세히 지시하지 말고 핵심만 주고 판단은 AI에게(재사용성) ④Description은 사람이 아니라 AI를 위해 "무엇을 하는가"가 아닌 "언제 실행할지"로. 실전 패턴으로 이전 실행 결과를 로그 파일로 남겨 다음 실행에 "어제 이후 뭐가 바뀌었지?"만 판단하게 하고, 배포는 누구나 GitHub 샌드박스 폴더에 올려 Slack에 공유하면 많이 쓰이는 것이 마켓플레이스로 승격되는 상향식. 대부분의 좋은 스킬은 몇 줄 메모와 함정 하나로 시작해 반복하며 좋아진 것—설계보다 시작과 반복
@@ -8374,6 +8377,11 @@ Artificial Intelligence
   * [mbo-skill: Claude Code skill implementing Management by Objectives methodology](https://github.com/SUNWOONGKYU/mbo-skill)
     * [선웅규 - MBO(Management By Objective) 방법을 오늘부터 본격적으로 적용해서 | Facebook](https://www.facebook.com/tlc500/posts/pfbid0sZQSmBXPnwyUcU772YNfkKgBg5pDDyfcCNQH2rBRdnf8YgJ5KDsTq9UwCLBHpdcjl)
     * MBO(목표관리) 방법론 Claude Code 스킬. AS-IS/TO-BE 비교로 측정 가능한 목표 정의→PO 승인→자율 실행→공식 결과 보고. KPI 기반 정량 평가, 상업적 품질 기준, 미달성 사유 문서화 강제
+  * [MengTo/Skills: Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents](https://github.com/MengTo/Skills)
+    * [디자이너가 자기 게임 만들던 절차를 통째로 풀었다 — Meng To의 Three.js 게임 스킬 35개 | Codedeck - YouTube](https://www.youtube.com/watch?v=dMXlMAo2OMo)
+      * Design+Code 창립자 Meng To가 자기 게임을 만들며 쓰던 절차를 SKILL.md로 정리한 묶음 중 게임 개발 스킬 35개 해설. 전부 Three.js 웹게임용이며 토대·전투·플레이어 시스템·캐릭터 파이프라인·비주얼·성능과 QA의 여섯 그룹
+      * 맵 에디터 같은 제작 도구와 변경 기록 같은 운영 단계까지 스킬로 만들었고, 거의 모든 스킬에 결정적 테스트와 실제 브라우저 증거로 검증하는 절차가 들어 있다는 점을 짚음
+    * 화면 녹화를 상세 프롬프트로 바꾸는 웹 디자인 워크플로, 3D 렌더링, SVG 일러스트 스타일, 플레이 가능한 Three.js 시스템 등 디자이너·빌더용 스킬 모음. 각 스킬은 SKILL.md와 참고 자료로 된 이식 가능한 폴더
   * [meridian: Claude Code plugin for persistent project context and session continuity](https://github.com/markmdev/meridian)
     * 장시간 개발 작업의 세션 연속성 강화. 세션 시작/compact 시 프로젝트 컨텍스트 자동 재주입, 지능형 문서 라우팅, 인스트럭션 강화, 품질 체크포인트, 세션 학습, 워크트리 격리. 중대형 레포 멀티데이 작업용
   * [motionmaxxing: Looksmaxxing for motion graphics. An agent skill that turns AI slop videos into films that look made by a motion designer](https://github.com/Tejashmakwana/motionmaxxing)
