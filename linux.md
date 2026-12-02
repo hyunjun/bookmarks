@@ -1389,6 +1389,10 @@ Linux
   * 커널 스페이스에서 실행되는 eBPF와 eBPF 기반으로 패킷을 처리할 수 있는 XDP 설명
   * eBPF로 작성해서 이를 커널로 로드하는 예시
   * 2018년에 나온 XDP의 설계를 보여주는The eXpress Data Path: Fast Programmable Packet Processing in the Operating System Kernel 논문 요약
+* [The eXpress data path: fast programmable packet processing in the operating system kernel | CoNEXT 2018](https://dl.acm.org/doi/10.1145/3281411.3281443)
+  * [서버개발자라면 알면 좋을 eBPF/XDP 고속 네트워크 처리 | 쵸오비 - YouTube](https://www.youtube.com/shorts/sscbn_kryNo)
+    * 10기가비트 NIC는 초당 최대 1,488만 패킷을 받아 코어당 67나노초 안에 처리해야 하는데, 리눅스 스택은 버릴 패킷에도 sk_buff 할당 비용을 치름. XDP는 그 할당 전에 드라이버에서 eBPF 프로그램으로 DROP·TX·REDIRECT·PASS를 결정
+    * 논문 측정으로 XDP는 코어 하나에서 초당 2,400만 패킷을 드롭. DPDK 같은 커널 우회와 달리 커널의 라우팅·TCP 스택을 그대로 쓸 수 있음. 활용 예로 Cilium의 로드밸런서 가속과 게임 서버용 UDP 프록시 Quilkin
 * [Hands-On with XDP: eBPF for High-Performance Networking](https://labs.iximiuz.com/tutorials/ebpf-xdp-fundamentals-6342d24e)
   * XDP(eXpress Data Path)는 리눅스 커널의 네트워크 스택 초기 단계에서 패킷을 처리할 수 있게 해주는 고성능 eBPF 프로그램 유형
     * 커널을 완전히 우회하는 DPDK와 달리
