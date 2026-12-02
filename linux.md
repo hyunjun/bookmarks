@@ -215,6 +215,11 @@ Linux
 * [CVE-2026-99999 (PwnEscape): ipv4: validate checksum_start before completing checksum - CVE Record](https://www.cve.org/CVERecord?id=CVE-2026-99999)
   * [CVE-2026-99999(PwnEscape) — Linux 커널 취약점으로 VM 탈출 가능, VPS 사업자 긴급 대응 | GeekNews](https://news.hada.io/topic?id=35568)
   * Vercel 100만 달러 Sandbox 해킹 챌린지에서 Paulos Yibelo(pwn.ai)가 발견. 호스트 커널 IPv4 스택이 checksum_start 메타데이터를 검증하지 않아 VM 내부에서 조작한 패킷으로 호스트 메모리 손상→메모리 유출·크래시·root 코드 실행(VM 탈출). KVM virtio-net/TAP 경로·Firecracker 샌드박스 영향, 게스트 커널 패치로는 해결 불가. 사쿠라 인터넷은 신규 VPS 신청 일시 중단, AWS는 EC2·Lambda·Fargate 영향 없음 공지
+* [usb2shell: CVE-2026-98232, a malicious USB device can make the Linux kernel run a command as root | Drivesec](https://usb2shell.com/)
+  * [usb2shell: USB 연결만으로 Linux에서 root 권한 획득 | GeekNews](https://news.hada.io/topic?id=38179)
+  * Drivesec(Z3r0n37, Alberto247)이 공개한 Linux SCSI 코어 `scsi_cdl_enable()`의 스택 경계 밖 접근. 새 USB 저장장치를 자동 스캔하는 과정에서 닿으므로 로그인·마운트 없이 잠깐의 물리 접근만으로 충분
+  * 악성 USB 장치가 커널 스택을 최대 64바이트 유출하고 스택 1바이트를 덮어써, KASLR이 켜진 기본 Debian 6.12 커널에서 root 명령 실행까지 연결. 확인한 Android 커널에서는 유출만 가능
+  * Linux 6.5 이상이 영향권이며 6.6.158, 6.12.112, 6.18.54, 7.2.8, 7.3에서 수정. 완화책은 커널 업데이트, `usb-storage`·`uas` 차단, USBGuard나 `authorized_default=0` 같은 USB 허용 목록
 
 # 배포판
 * [가벼운 리눅스 배포판 모음, 보디(Bodhi), 크런치뱅++, 퍼피리눅스 주분투 최소사양](http://startdownload.tistory.com/114)
