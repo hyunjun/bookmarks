@@ -704,6 +704,9 @@ Vision
   * [deepseek_ocr_app: A quick vibe coded app for deepseek OCR](https://github.com/rdumasia303/deepseek_ocr_app)
 * [Docling - Docling](https://docling-project.github.io/docling/)
   * [docling: Get your documents ready for gen AI](https://github.com/docling-project/docling)
+  * [Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion | IBM Granite](https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models)
+    * SmolDocling, Granite Docling 258M의 후속. 페이지 전체를 한 번에 구조화 문서로 바꾸는 공개 모델 2종으로, 2B는 10개 벤치마크에서 최고 정확도, 500M은 H100 한 장에서 초당 18.49쪽이라고 IBM이 발표
+    * 출력은 DocLang(IBM·NVIDIA·Red Hat·ABBYY·HumanSignal이 LF AI & Data 아래 만든 개방형 문서 형식)으로 요소 유형·위치·읽기 순서를 보존하고 Docling으로 Markdown·HTML·JSON 변환. Transformers, vLLM, MLX-VLM, Docling에서 실행
 * [EasyOCR: Ready-to-use OCR with 40+ languages supported including Chinese, Japanese, Korean and Thai](https://github.com/JaidedAI/EasyOCR)
   * [master-easy-ocr-wook-2.endpoint.ainize.ai](https://master-easy-ocr-wook-2.endpoint.ainize.ai)
   * `curl -X POST "https://master-easy-ocr-wook-2.endpoint.ainize.ai/word_extraction" -H "accept: images/*" -H "Content-Type: multipart/form-data" -F "language=ko" -F "base_image=@<file name>.jpg;type=image/jpeg"` .jpg file이 있는 directory에서 실행
