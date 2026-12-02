@@ -1126,6 +1126,13 @@ Docker
   * [2026년 쿠버네티스 표준 아키텍처 | Hoon Jo](https://www.linkedin.com/posts/hoonjo_kubernetes-k8s-cloudnative-activity-7404367643325087745-Hely)
   * [_Book_k8sInfra/docs/k8s-stnd-arch/2026 at main · sysnet4admin/_Book_k8sInfra](https://github.com/sysnet4admin/_Book_k8sInfra/tree/main/docs/k8s-stnd-arch/2026)
   * [_Book_k8sInfra/docs/k8s-stnd-arch/2026/README_en.md at main · sysnet4admin/_Book_k8sInfra](https://github.com/sysnet4admin/_Book_k8sInfra/blob/main/docs/k8s-stnd-arch/2026/README_en.md)
+* [2027년 쿠버네티스와 AI 표준 아키텍처 | sysnet4admin/_Book_k8sInfra](https://github.com/sysnet4admin/_Book_k8sInfra/tree/main/docs/k8s-stnd-arch/2027)
+  * [2027년 쿠버네티스 표준 아키텍처](https://github.com/sysnet4admin/_Book_k8sInfra/blob/main/docs/k8s-stnd-arch/2027/k8s/README.md)
+  * [2027년 AI 표준 아키텍처](https://github.com/sysnet4admin/_Book_k8sInfra/blob/main/docs/k8s-stnd-arch/2027/ai/README.md)
+  * [2027년 쿠버네티스와 AI 표준 아키텍처를 5개 언어로 공개합니다 | Hoon Jo](https://www.linkedin.com/posts/hoonjo_kubernetes-cloudnative-cncf-activity-7532934100115079168-W8oD)
+  * 올해는 그림을 쿠버네티스 장과 AI 장 2장으로 나눔. AI 장은 에이전틱 AI 플랫폼과 AI 추론 인프라를 다루며, 도구들이 쿠버네티스 위에서 동작하므로 쿠버네티스 장 맨 위 칸에서 AI 장으로 이어짐. AI 장은 검증된 목록이 아니라 예측에 가깝다고 밝힘
+  * 쿠버네티스 장 변경: 지원이 끝난 Ingress NGINX를 빼고 Gateway API 구현체로 실리움·이스티오 선택, 신뢰할 수 없는 코드를 위한 샌드박스 런타임 칸 추가, Knative 대신 KEDA의 이벤트 기반 자동 확장, MLOps(Kubeflow)는 AI 장으로 이동
+  * 선정 기준은 예년과 같이 충분한 기능, 쉬운 도입, 한국 내 사용자층. 표준이라 부르지만 사실상 트렌드이며, 이미 잘 쓰는 구성이 있다면 그것이 최적이라는 단서
 * [Container Cluster Manager from Google](https://github.com/googlecloudplatform/kubernetes)
 * [Large-scale cluster management at Google with Borg](http://blog.acolyer.org/2015/05/07/large-scale-cluster-management-at-google-with-borg/)
 * [Google systems guru explains why containers are the future of computing](https://medium.com/s-c-a-l-e/google-systems-guru-explains-why-containers-are-the-future-of-computing-87922af2cf95)
