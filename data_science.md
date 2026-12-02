@@ -774,6 +774,8 @@ Data Science
 * [19 Free Public Data Sets For Your First Data Science Project](https://www.mysliderule.com/blog/free-public-data-sets-data-science-project/?__s=atijywgwsusv7a2xfbee)
 * [Fueling the Gold Rush: The Greatest Public Datasets for AI](https://medium.com/startup-grind/fueling-the-ai-gold-rush-7ae438505bc2)
 * [Awesome Public Datasets](https://github.com/awesomedata/awesome-public-datasets)
+  * [다양한 산업 분야의 공개 데이터셋을 한곳에서 찾는 방법, Awesome Public Datasets | digitalbourgeois](https://digitalbourgeois.tistory.com/4829)
+  * 농업·생물학·금융·의료·기후·머신러닝 등 34개 분야로 공개 데이터 소스를 정리한 목록. 대부분 무료지만 일부 유료라 이용 조건 확인 필요. 저장소는 apd-core에서 자동 생성
 * [city of Chicago](https://data.cityofchicago.org/)
 * [datalab.naver.com](http://datalab.naver.com/)
 * [Open Data for Deep Learning](https://deeplearning4j.org/opendata)
