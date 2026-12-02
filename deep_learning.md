@@ -1715,6 +1715,9 @@ Deep Learning
   * [논문 리뷰 4D Gaussian Splatting CVPR 2024 Dynamic Scene 랜더링 | xoft](https://xoft.tistory.com/54)
   * [조지훈 - 4D Gaussian Splatting: 3D 컨텐츠의 종말 혹은 시작 | Facebook](https://www.facebook.com/watch?v=1512033510369256)
   * Huazhong University of Science and Technology + Huawei. 3D Gaussian + 4D 신경 voxel 통합 표현. HexPlane 영감 분해 인코더로 4D 공간(3D+시간)을 6개 2D 평면(XY-ZT/XZ-YT/YZ-XT)으로 분해, 경량 MLP가 timestamp별 Gaussian 변형(위치·회전·스케일링) 예측. 30분 학습으로 고해상도 동적 장면 재구성, RTX 3090에서 800×800 해상도 82 FPS. 2단계 최적화(정적 후 동적 fine-tune), L2 색상 + TV loss. D-NeRF/Nerfies/DyNeRF/HyperNeRF 데이터셋 검증
+* [테슬라 리얼리티 뷰 따라 만들기 | 홍정모 - YouTube](https://www.youtube.com/watch?v=wm0gQ3sLSUs)
+  * 테슬라 자율주행 화면의 리얼리티 뷰를 직접 재현한 과정. 모델 Y 카메라 여섯 대의 영상을 3D 가우시안 스플래팅으로 복원하고 차량 모델을 합성한 뒤, 가려진 영역은 디퓨전 모델로 생성해 실시간 영상까지 구성
+  * 테슬라의 경쟁력은 고객 차량이 같은 길을 여러 번 찍어 쌓는 데이터와 최적화라는 분석. 신경망을 쓰는 이유는 화면 그리기가 아니라 다음에 일어날 일의 예측(월드 모델)이라는 설명
 * [MetaView: Monocular Novel View Synthesis with Scale-Aware Implicit Geometry Priors](https://prototypenx.github.io/MetaView/)
   * [MetaView: 단일 이미지 기반 대규모 시점 변환을 구현하는 Scale-Aware Novel View Synthesis 기술 | digitalbourgeois](https://digitalbourgeois.tistory.com/3401)
   * 단일(monocular) 이미지에서 새로운 시점(novel view)을 합성하는 기술. scale-aware implicit geometry prior로 대규모 시점 변환 구현
