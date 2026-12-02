@@ -90,6 +90,9 @@ Artificial Intelligence
 * [인공지능이 소프트웨어 개발자 모두를 먹어 치울까?](https://brunch.co.kr/@synabreu/18)
 * [AI for Software Developers: a Future or a New Reality?](https://www.infoq.com/articles/ai-for-software-developers/)
 * [**AI 시대를 준비하는 개발자를 위한 안내서(부제: AI 시대에는 개발자가 필요없다며?)** | PPT](https://www.slideshare.net/slideshow/ai-ai-2d08/270030962)
+* [AI시대의 개발자 삼부작을 마무리하며... | Quest of Iolo](https://iolo.kr/posts/2026-12-01-hichhikers-guide-to-ai-era)
+  * 2024~2026년 매년 한 'AI 시대의 개발자' 발표 세 편을 돌아본 글. 2024 준비(도구로서의 AI), 2025 협업(바이브 코딩과 컨텍스트 엔지니어링), 2026 선택(랄프 루프와 하네스 엔지니어링, 플레이어에서 감독으로)
+  * 새 기술이 이전 것을 대체하기보다 결합해 더 큰 작업을 맡기게 됐고, 그 과정에서 상태 관리·검증·오류 복구 같은 오래된 소프트웨어 공학 문제를 다시 만난다는 정리. 세 발표자료 링크 포함
 * [진짜로 AI 때문에 신입 개발자 안 뽑습니까? | 요즘IT](https://yozm.wishket.com/magazine/detail/3435/)
 * [4회 파이토치코리아 발표자료 - 왜 AI백엔드 개발자인가? (NLP, LLM 중심, by 최남규) : 네이버 카페](https://cafe.naver.com/aidev/878)
 * [코딩 이제 안배워도 될 듯? | GPT vs 클로드 비교 - YouTube](https://www.youtube.com/watch?v=OMLhHpp01fg)
@@ -493,6 +496,10 @@ Artificial Intelligence
   * [운영자의 시간을 아끼는 AI 에이전트 1부 - RCA·Q&A 운영 지식 그래프 | NAVER D2 - YouTube](https://www.youtube.com/watch?v=0Ed8CUSrZgo)
     * 운영자의 장애 분석 시간을 줄이려고 흩어진 RCA와 Q&A를 운영 지식 그래프로 구축·운영한 경험—기존 운영 문의 대응 방식, 문의 속에 숨은 구조인 RCA, 대화를 그래프로, 더 정확하게 찾기, 진단이 아닌 질문(Q&A), 최종 구조와 Care AI, 성과와 향후 계획
   * NAVER Engineering Day 10th 세션. 운영 업무용 LLM 에이전트를 만들며 MCP를 활용한 도구 설계부터 컨텍스트 구성, 에이전트의 판단과 실행 흐름까지 실제 구현 경험으로 정리—처음 만든 에이전트, MCP 응답 설계, 모델 vs 코드(무엇을 모델에 맡기고 무엇을 코드로 처리할지), 답변 설계, 결과, 그리고 주문 데이터 문의부터 답변까지의 데모. MCP 서버·도구를 설계하거나 에이전트 답변의 정확도·신뢰성을 높이려는 사람 대상
+* [한국에서 AI 에이전트를 돌리려면 먼저 넘어야 하는 산 네 개 | 요즘IT](https://yozm.wishket.com/magazine/detail/4056/)
+  * 식품 수입·유통 소기업 대표가 Claude Code와 파이썬 예약 작업으로 사무를 에이전트에 넘기며 겪은 사고 기록. 공인인증서는 붙여넣기가 한 글자만 들어가거나 엉뚱한 인증서에 암호가 들어갔고, 바뀐 비밀번호를 매일 넣다 닷새째 계정이 잠김
+  * 카카오톡 비서는 전용 계정과 친구 목록 기반 권한표로 운영하고, 승인 요청이 너무 많아 요청을 네 단계로 다시 나눔. 한글 파일은 표를 못 읽는 문제를 rhwp로 풀고, 처음 보는 양식은 칸 주소 지도를 만든 뒤 채움
+  * 원칙 넷: 한 번만 시도, 대상이 맞는지 확인되기 전에는 값을 넣지 않기, 보이는 창에서 하기, 돈과 글을 보내는 일은 사람이 승인 버튼을 눌러야 나가게 막기
 * [AI 해커톤 후기 코드와 문서만 읽은 LLM은 어떻게 사람과 같은 팀을 1위로 골랐을까 | NAVER D2](https://d2.naver.com/helloworld/2541696)
   * NAVER 사내 AI 해커톤 후기—코드·문서만 읽은 LLM이 사람 심사와 같은 1위 팀을 골라낸 과정을 분석한 글
 * [AI 해커톤 후기 AI 시대의 해커톤과 인간의 역할: AI의 계획과 사람의 전략 | NAVER D2](https://d2.naver.com/helloworld/1883072)
@@ -1948,6 +1955,10 @@ Artificial Intelligence
 * [MARM Memory — Local-first persistent memory layer for AI agents](https://lyellr88.github.io/marm-memory/)
   * [marm-memory: Local-first 3-in-1 AI memory layer & MCP server for Claude Code, Codex, Grok, Gemini, VS Code and Cursor. Fuses session history, codebase indexing & concept graphs in SQLite](https://github.com/Lyellr88/marm-memory)
   * "60초 만에 에이전트에게 영구 기억을"—세션 히스토리·코드베이스 인덱싱·개념 그래프 3-in-1을 SQLite 하나에 융합한 로컬 퍼스트·제로 클라우드 메모리 레이어 겸 MCP 서버(16개 도구, HTTP·stdio). 도구를 직접 호출하는 대신 대화로 쓰는 "Talk, Don't Call Tools" 방식, 로컬 제어판 MARM Console, 에이전트 프로파일별 초기화, 멀티 에이전트 스웜 지원, 성능·확장 벤치마크 공개. `pip install marm-mcp-server`·Docker, MCP Registry 등재
+* [MegaMemory: Persistent project knowledge graph for coding agents. MCP server with semantic search, in-process embeddings, and web explorer](https://github.com/0xK3vin/MegaMemory)
+  * [코딩 에이전트의 프로젝트 기억을 관리하는 방법, MegaMemory 기술 소개 | digitalbourgeois](https://digitalbourgeois.tistory.com/4839)
+  * 코딩 에이전트가 개념·아키텍처·설계 결정의 그래프를 만들고 조회해 세션을 넘어 기억하게 하는 MCP 서버. AST 파싱 없이 LLM이 색인자가 되어, 코드 심볼이 아닌 기능·모듈·패턴·결정 같은 개념을 자기 말로 기록
+  * 흐름은 이해→작업→갱신: 작업 전 자연어 질의로 관련 개념을 찾고 작업 후 개념을 생성·수정. 프로젝트별 SQLite 파일에 저장되며 opencode·Claude Code·Antigravity용 설치 명령 제공
 * [Memanto - Memory that AI Agents Love!](https://memanto.ai/)
   * [memanto: Memory that AI Agents Love! | moorcheh-ai](https://github.com/moorcheh-ai/memanto)
   * 다른 에이전트들의 기억을 관리하는 "메모리 에이전트"—저장(persistence)은 Claude·Bedrock·Cursor·벡터 스토어가 다 해결했지만 두 에이전트가 auth 서비스에 대해 반대 사실을 믿고 있다거나 3월의 선호가 지난주 결정을 덮어썼다거나 다른 에이전트가 되돌린 일을 반복하려 한다는 걸 알려주는 건 아무도 안 한다는 관점에서, 라이브러리가 아닌 두 번째 에이전트로서 무엇을 남길지·무엇이 충돌하는지·무엇이 만료됐는지·누가 알아야 하는지를 스스로 판단해 각 에이전트에 브리핑. 시맨틱 메모리·충돌 해소·멀티 에이전트 공유·시간 질의·내장 RAG·로컬 대시보드·REST API, 90ms 미만 응답·32배 압축, `pip install memanto`(npm·Go SDK), Claude Code·Cursor·Codex·Gemini 등 34개 통합, Cloud(Moorcheh)·On-Prem(Docker, API 키 불필요)·Hosted(예정)
@@ -3081,6 +3092,9 @@ Artificial Intelligence
   * [Optimizing Harnesses with MemoHarness | Elvis S.](https://www.linkedin.com/posts/omarsar_great-research-paper-on-optimizing-harnesses-share-7483888259635531776-ubDk/)
   * 프롬프트·파이프라인만 최적화하던 기존 자동 개선과 달리 하네스 전체(컨텍스트·도구·오케스트레이션·메모리·디코딩·출력 처리)를 실행 경험으로부터 학습해 개선—하네스 자체 실행 이력만으로 유지 가능하다는 주장
 * [2608.21156 Graph Engineering in the Era of LLM Agents: From Individual Intelligence to System Intelligence](https://arxiv.org/html/2608.21156)
+  * [Awesome-Graph-Engineering: A Survey on Ontology Engineering, Graph Engineering, Loop Engineering, Harness Engineering, Context Engineering and Prompt Engineering](https://github.com/DEEP-JLU/Awesome-Graph-Engineering)
+    * 서베이에 딸린 자료 모음. 논문·벤치마크·오픈소스를 Model Intelligence, Individual Intelligence, System Intelligence 세 단계 순서로 정리
+  * [LLM 에이전트 시대의 그래프 엔지니어링: 개별 AI에서 지능형 시스템으로의 발전 | digitalbourgeois](https://digitalbourgeois.tistory.com/4816)
   * Prompt→Context Engineering을 잇는 다음 패러다임으로 Graph Engineering 제안—개별 에이전트의 지능을 넘어 에이전트·도구·데이터를 그래프로 엮은 시스템 지능 서베이
 * [2608.23041 AutoSaddler: Automatic Harness Optimization with Durable Updates from Agent Execution Traces](https://arxiv.org/html/2608.23041v1)
   * 장기 과제에서 작은 국소 실패가 누적돼 전체 실패로 이어지는 문제—수작업·고비용이던 하네스 설계를 에이전트 실행 트레이스로부터 자동 최적화하고 개선을 durable하게 유지
@@ -3612,6 +3626,9 @@ Artificial Intelligence
 * [ag2: AG2 (formerly AutoGen): The Open-Source AgentOS. Join us at: https://discord.gg/pAbnFJrkgZ](https://github.com/ag2ai/ag2)
   * [AgentOS](https://ag2.ai/)
   * [Chi Wang + Tim Santos - Building Vertical Agent with AG2 AgentOS | PyData London 25 - YouTube](https://www.youtube.com/watch?v=iVDNflrBBH4)
+  * [AG2 v1.0: 프로토콜 기반 멀티 에이전트 AI 개발 프레임워크의 주요 특징과 활용 방법 | digitalbourgeois](https://digitalbourgeois.tistory.com/4844)
+  * v1.0부터 프로토콜 기반 프레임워크가 최상위 패키지(`import ag2`)가 되고, `ConversableAgent`·`GroupChat` 등 기존 AutoGen 계열은 별도 저장소 AG2 Classic(`import autogen`)으로 분리
+  * 새 구조의 핵심 에이전트는 `Agent`, 멀티 에이전트는 허브와 채널로 이뤄진 Network로 구성. 도구, 사람 개입, 지식과 컴팩션을 다루는 에이전트 하네스를 제공
 * [adk-python: An open-source, code-first Python toolkit for building, evaluating, and deploying sophisticated AI agents with flexibility and control](https://github.com/google/adk-python)
   * [Agent Development Kit](https://google.github.io/adk-docs/)
   * [Google ADKAgent Development Kit - YouTube](https://www.youtube.com/watch?v=RmHXSALwFMY)
@@ -8398,6 +8415,10 @@ Artificial Intelligence
     * [oh-my-claudecode: Multi-agent orchestration for Claude Code. Zero learning curve. 28 agents, 28 skills, delegation-first architecture](https://github.com/Yeachan-Heo/oh-my-claudecode)
     * [Oh My Claude Code - Claude Code를 ‘팀’으로 쓰는 플러그인 :: ROBOCO](https://roboco.io/posts/oh-my-claudecode-distilled/)
     * [자동화 끝판왕 oh my claude code 제대로 써먹기(프롬프트 꿀팁 & github 소스코드 공개) - YouTube](https://www.youtube.com/watch?v=gCwsX8UwiwI)
+  * [oh-my-mermaid: Turn complex codebases into clear, navigable architecture diagrams with Claude Code](https://github.com/oh-my-mermaid/oh-my-mermaid)
+    * [AI로 복잡한 코드베이스를 분석하고 아키텍처 문서로 시각화하는 Oh-my-mermaid | digitalbourgeois](https://digitalbourgeois.tistory.com/4836)
+    * AI가 코드를 순식간에 써도 사람이 이해하는 데는 오래 걸린다는 간극을 메우려는 도구. `/omm-scan` 스킬이 코드베이스를 분석해 구조·데이터 흐름 같은 관점별 Mermaid 다이어그램과 설명을 `.omm/` 디렉터리에 생성
+    * 복잡한 노드는 재귀적으로 하위 다이어그램으로 분해되고, `omm view`로 탐색. `.omm/`을 커밋해 팀과 에이전트가 같은 아키텍처 이해를 공유하고, 변경 후 다시 스캔해 문서를 최신으로 유지
   * [openskills: Universal skills loader for AI coding agents - npm i -g openskills](https://github.com/numman-ali/openskills)
     * [OpenSkills 2.0 곧 출시 — 진짜 오픈한 AI 스킬 관리 생태계](https://www.facebook.com/lsszz1/posts/pfbid0fMLFeA3piUgggFQzKQTk55jFBu9N7zn8bTvVbgcpmdCS89A3hpgHtJNEh26a69Hxl)
   * [original_performance_takehome: Anthropic's original performance take-home, now open for you to try!](https://github.com/anthropics/original_performance_takehome)
