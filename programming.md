@@ -4152,6 +4152,8 @@ Programming
 * [Values and objects in programming languages : MacLennan, Bruce J. : Free Download, Borrow, and Streaming : Internet Archive](https://archive.org/details/valuesobjectsinp00macl/mode/2up)
 * [Working Effectively with Legacy Code • Michael Feathers & Christian Clausen • GOTO 2023 - YouTube](https://www.youtube.com/watch?v=P_6eDL1aqtA)
 * [ZLibrary Part of Z-Library project. The world's largest ebook library](https://b-ok.cc/)
+  * [zlib: A command-line tool for Z-Library. Search, download, send to Kindle and WeRead, and integrate with AI agents](https://github.com/heartleo/zlib)
+    * Z-Library용 CLI. 연도·언어·형식으로 검색, 즐겨찾기·추천·다운로드 기록 탐색, 터미널 표지 표시, 메타데이터 편집, Kindle·WeRead 전송을 지원하고 Claude Code·Codex 플러그인으로 연동
 
 # Build Compile
 * [Memory Map과 Symbol 이야기](http://recipes.egloos.com/5009181)
