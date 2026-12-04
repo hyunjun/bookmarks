@@ -867,6 +867,8 @@ Interview
 * [면접용 알고리즘 자료 구조 CheatSheet 15개 | 커리어리](https://careerly.co.kr/comments/89598)
 * [잘못된 개발자 면접 준비 방법 피하기 준비 자료 | 커리어리](https://careerly.co.kr/comments/93358)
 * [코드트리 | 코딩테스트 준비를 위한 알고리즘 정석](https://www.codetree.ai/)
+* [AI Coding Mock Interview (with Senior FAANG Engineer) | Aced (formerly Exponent) - YouTube](https://www.youtube.com/watch?v=ZE_YEn-okfk)
+  * AI 도구를 쓰는 실전형 코딩 면접 모의 진행. 기존 흐름을 분석해 비동기 처리로 바꾸는 과제를 놓고 아키텍처 검토, 구현, 데이터 잠금과 일관성, 오류 처리, 배치 확장을 차례로 다루고 디브리핑으로 마무리
 * [acmicpc-kit: Let's practice algorithms with Acmicpc Kit ! Acmicpc Kit is a template project for creating the problem project using fully customizable templates](https://github.com/silentsoft/acmicpc-kit)
 * Advent of Code
   * [Advent of Code 2022](https://adventofcode.com/)
