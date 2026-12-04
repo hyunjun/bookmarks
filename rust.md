@@ -346,6 +346,9 @@
 * [conrod - An easy-to-use, immediate-mode, 2D GUI library written entirely in Rust](https://github.com/PistonDevelopers/conrod)
 * [Cosmic - System76의 새로운 데스크탑 환경 | GeekNews](https://news.hada.io/topic?id=16243)
   * [System76 - Linux Laptops, Desktops, and Servers](https://system76.com/cosmic)
+* [cpui: Native desktop apps in Rust, rendered on the CPU](https://github.com/DEEIX-AI/cpui)
+  * [CPUI](https://cpui.io)
+  * GPU 없이 CPU만으로 그리는 Rust 데스크톱 UI 프레임워크. 즉시 모드 방식으로 UI가 앱 상태의 함수이고, 유휴 창은 그리지 않으며 변경된 영역만 다시 그림. 창·입력기·클립보드·파일 대화상자·접근성은 운영체제 인터페이스 사용
 * [cxx: Safe interop between Rust and C++](https://github.com/dtolnay/cxx)
   * [Rust ❤️ C++](https://cxx.rs/)
 * [deepwiki-rs: AI-Powered open-source deepwiki generator built with Rust – Transform your codebase into professional architecture documentation in minutes](https://github.com/sopaco/deepwiki-rs)
@@ -393,6 +396,9 @@
   * [gpui-component: Rust GUI components for building fantastic cross-platform desktop application by using GPUI](https://github.com/longbridge/gpui-component)
   * [Rust 크로스플랫폼 GPUI 컴포넌트 | GeekNews](https://news.hada.io/topic?id=23960)
   * [GPUI Kit — Build fantastic, high-performance desktop apps](https://gpui-kit.com/)
+    * [gpui-kit: Rust GUI components for building fantastic cross-platform desktop application by using GPUI](https://github.com/longbridge/gpui-kit)
+    * [Rust 기반 고성능 데스크톱 애플리케이션 개발 프레임워크, GPUI Kit | digitalbourgeois](https://digitalbourgeois.tistory.com/4812)
+      * UI 컴포넌트뿐 아니라 동작·상태·인프라까지 제공하는 프레임워크로 소개하고 gpui-component·gpui-base·gpui-shell 세 구성 요소의 역할을 설명
     * gpui-component가 GPUI Kit(크레이트 `gpui-kit`, v0.10)으로 확장된 공식 사이트. Longbridge 프로덕션에서 검증된 Rust UI 프레임워크(Apache-2.0, macOS·Windows·Linux·WebAssembly)로 75+ 컴포넌트·프리미티브, 수십만 행 가상 스크롤 데이터 테이블, 도킹 레이아웃, 차트, Rope+Tree-sitter+LSP 기반 20만 줄 코드 에디터, 시맨틱 토큰 멀티 테마, AccessKit 접근성, 헤드리스 윈도우 UI 통합 테스트
     * 세 계층: 완성된 비주얼 시스템 gpui-component / 포커스·오버레이·가상화·접근성 동작만 제공하고 픽셀은 앱이 소유하는 무스타일 gpui-base / Rust 호스트가 capability를 하나씩 허가해 같은 프로세스에서 JavaScript 확장이 UI를 그리는 gpui-shell(저장 시 핫 리로드). 모바일·웹·터미널·임베딩은 자매 프로젝트 Native Shell 권장. llms-full.txt·Skills 제공
 * [hck: A sharp cut(1) clone](https://github.com/sstadick/hck)
@@ -604,6 +610,8 @@
 # TDD, Test
 * ["Type-Driven API Design in Rust" by Will Crichton - YouTube](https://www.youtube.com/watch?v=bnnacleqg6k)
 * [Mocking Rust 🤪 and Testing 🧪 - YouTube](https://www.youtube.com/watch?v=8XaVlL3lObQ)
+* [ephyra: A property-based testing library for the LLM era](https://github.com/datadog-labs/ephyra)
+  * Datadog Systems Research의 에이전트용 속성 기반 테스트 라이브러리. 속성이 주어지면 테스트 케이스 생성기를 작성하고 코드 커버리지를 측정해 새 영역에 닿도록 생성기 자체를 다시 씀(입력을 변이하는 커버리지 기반 퍼징과 대비). README는 SQLite·PostgreSQL·Lean 등에서 버그를 찾았다고 밝힘
 
 # Tutorial
 * [The Rust Programming Language](http://doc.rust-lang.org/nightly/book/)
