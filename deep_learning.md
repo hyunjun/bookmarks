@@ -3091,6 +3091,10 @@ CVPR2016)
   * [더 똑똑해져서 Flux와 경쟁을 하는 Ideogram 2.0 - YouTube](https://www.youtube.com/watch?v=ZlkoQH2k-bI)
     * [IdeoGram 2.0 출시에 따른 특징 살펴보기 - TILNOTE](https://tilnote.io/pages/66c9a48baf1501fb363b1b4e)
   * [너무 쉬운데 품질은 역대급으로 뛰어난 생성형 AI, 한국어도 완벽하게 지원 하는 서비스 - YouTube](https://www.youtube.com/watch?v=0sLfTsLX660)
+* [InvokeAI: Invoke - Professional Creative AI Tools for Visual Media](https://github.com/invoke-ai/InvokeAI)
+  * [Invoke: Free Open-Source AI Image Studio for Your PC | DevPik](https://www.devpik.com/open-source/invokeai)
+    * 로컬 웹 서버와 React UI로 도는 이미지 스튜디오 소개. 텍스트→이미지 생성(SD 1.5·SDXL·SD 3.5·Flux 계열 등), 인페인팅·아웃페인팅·브러시가 있는 통합 캔버스, 업스케일과 보드·갤러리 기능을 설명
+  * 이미지·영상 생성 모델로 시각 매체를 만드는 크리에이티브 엔진. 호환 하드웨어에 설치해 로컬 웹 UI에서 이미지를 생성·수정·반복하고 워크플로를 구성
 * [Iris-3B: Pixel-space generation & general vision learner | Speridlabs Research](https://speridlabs.com/research/iris)
   * [iris-3b: Iris-3B: pixel-space generation & general vision learner. A 3B diffusion transformer that generates every pixel directly (no VAE); the same prior, fine-tuned, does monocular depth estimation and 4x image restoration. Paper, weights, training code and demo | speridlabs](https://github.com/speridlabs/iris-3b)
   * [speridlabs/iris-3b · Hugging Face](https://huggingface.co/speridlabs/iris-3b)
