@@ -4253,6 +4253,11 @@ App
 * [OpenVPN을 이용해 사설망 접근하기](https://brunch.co.kr/@alden/69)
   * 회사에서 보안을 위해서 VPN을 구현하는 일은 흔하고 구현하는 방법은 다양한 접근이 존재
   * 쉽게 사용할 수 있는 OpenVPN을 AWS EC2에 설치해서 사설망(AWS 내부망)에 접근하는 환경 설정을 설명
+* [pangolin: Modern networking and security platform providing secure access and connectivity to apps, infrastructure, and AI workloads](https://github.com/fosrl/pangolin)
+  * [Pangolin | Secure Access for Apps, Infrastructure & AI](https://pangolin.net)
+  * [Pangolin: WireGuard 기반 제로 트러스트 네트워크 접근 및 통합 보안 플랫폼 | digitalbourgeois](https://digitalbourgeois.tistory.com/4827)
+    * VPN처럼 네트워크 전체를 열지 않고 리소스별로 접근을 제어하는 구조를 설명. 사이트 커넥터로 공인 IP·포트 개방 없이 사설망 연결, 브라우저 리버스 프록시로 웹·SSH·RDP·VNC 접근, 클라이언트 기반 사설 리소스 접근을 정리
+  * WireGuard 기반 오픈소스 접근 플랫폼. 역할이 허용한 리소스(웹 앱, SSH, 원격 데스크톱, DB, 사설 호스트, AI 모델)에만 접근시키고 모든 접근 결정을 기록. 링크로 브라우저에서 접속하거나 클라이언트로 연결하며, AI 게이트웨이로 모델 API에도 같은 정책 적용
 * [shadowsocks-windows: A C# port of shadowsocks](https://github.com/shadowsocks/shadowsocks-windows)
   * 시스템 프록시 PAC/글로벌 모드, GeoSite·사용자 규칙 라우팅, HTTP 프록시 서버 자동 전환, UDP 릴레이, 플러그인·글로벌 핫키. .NET Framework 4.8+, GPLv3
 * [Tailscale · Best VPN Service for Secure Networks](https://tailscale.com/)
