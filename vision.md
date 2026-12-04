@@ -1166,6 +1166,12 @@ Vision
 * [WRING Out The Bias: A Rotation-Based Alternative To Projection Debiasing](https://openreview.net/forum?id=tkE29O0jzF)
   * ["두더지 잡기 딜레마 해결" MIT·구글·WPI, AI 편향 줄이는 'WRING' 기술 공개 - AI타임스](https://www.aitimes.kr/news/articleView.html?idxno=39899)
   * VLM(CLIP) 디바이싱에서 기존 projection 방식이 다른 영역 편향을 악화시키는 문제를 회피. 특정 부분공간 내 임베딩을 회전시켜 타겟 편향만 완화, 재학습 불필요. OpenCLIP에 적용
+* [xiaomi-lens-0: Xiaomi-Lens-0 Technical Report — Locate, Segment, and Reason](https://github.com/xiaomi-research/xiaomi-lens-0)
+  * [Xiaomi-Lens-0](https://xiaomi-research.github.io/xiaomi-lens-0/)
+  * [2610.23279 Xiaomi-Lens-0 Technical Report](https://arxiv.org/html/2610.23279v2)
+  * [xiaomi-research/xiaomi-lens-0 · Hugging Face](https://huggingface.co/xiaomi-research/xiaomi-lens-0)
+  * [Meet Xiaomi-Lens-0, our open-source 4B vision-language model that unifies visual grounding, segmentation, and reasoning in a single model | Xiaomi Tech](https://x.com/XiaomiTech_/status/2127372072162865410)
+  * Qwen3.5 기반 4B 멀티모달 모델. 생성한 마스크 토큰을 가벼운 디코더로 마스크로 풀어, 답변이나 추론 중간에 가리키는 영역을 직접 표시(별도 분할 인코더 없이 마스크 감독이 공유 백본에 전달). 논문 기준 RefCOCO 계열 8개 분할에서 Qwen3.5 대비 지시 이해 평균 5.6점 향상
 
 # VR Virtual Reality
 * [blocks: An archived repository of the Google Blocks source code: a VR creation app originally released for the HTC Vive and Oculus Rift](https://github.com/googlevr/blocks)
