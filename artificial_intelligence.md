@@ -942,6 +942,9 @@ Artificial Intelligence
   * [AI 에이전트 평가: 효과적인 측정, 편향 극복 및 성능 개선 전략 | PyData Tel Aviv 2025](https://livewiki.com/ko/content/ai-agent-evaluation-2)
 * [AI 에이전트 평가, 결과만 보면 놓치는 이유: Trajectory Evaluation의 중요성 | digitalbourgeois](https://digitalbourgeois.tistory.com/3435)
   * 자율형 AI 에이전트는 하나의 요청을 처리하며 추론·API 호출·검색·상태 갱신 등 여러 내부 단계를 거치므로, 최종 응답(Final Response)만 봐서는 품질·신뢰성을 평가할 수 없다. 보이지 않는 실행 경로 전체를 평가하는 Trajectory Evaluation의 필요성
+* [AI 에이전트 출시 전 평가: 공개 사례 11편과 시사점 | gonsoomoon-ml/Self-Study-Generative-AI](https://github.com/gonsoomoon-ml/Self-Study-Generative-AI/tree/main/lab/30_agent_evaluation_case_studies)
+  * AI 에이전트를 여러 팀으로 확산할 때 생기는 네 가지 질문의 답을 AWS 블로그 공개 사례 11편에서 정리. ①출시 승인: 기준 미달은 자동 차단, 최종 승인은 사람 ②도구·환경이 다른 에이전트: 공용 평가 체계에 접속 주소나 실행 기록으로 연결 ③수십 개로 늘면: 공용 평가 체계와 에이전트 등록부로 관리 ④AI 평가자: 승인은 맡기지 않고 평가자부터 검증
+  * 회사 발표 수치로 Standard Bank는 심사를 2주에서 약 2시간으로, Motorway는 오답을 8건 중 1건에서 50건 중 1건으로 줄임. Amazon은 수천 개 에이전트를 공용 평가 체계로, 경신홀딩스는 등록부 승인과 일괄 채점으로 관리. IGAWorks는 첫 평가 실패의 대부분이 평가 데이터 결함
 * 에이전트 품질 시리즈 — 설계→골든셋 평가→운영 평가 | 전유성(1week)
   * [에이전트 품질 ① 설계 — 단계별 평가 지표와 골든셋 작성법](https://1week.tistory.com/135)
   * [에이전트 품질 ② 골든셋 평가 — MLflow Evaluation 기반 싱글턴·멀티턴 채점](https://1week.tistory.com/136)
@@ -1324,6 +1327,9 @@ Artificial Intelligence
 * [agentic-workflow: Agentic Workflow | real-ryunsu](https://github.com/real-ryunsu/agentic-workflow)
   * [성륜수 - 이번 주말, 나는 코드를 단 한 줄도 짜지 않았다. 하지만 16개 컴포넌트가 포함된 디자인 시스템을 배포했다 | Facebook](https://www.facebook.com/photo.php?fbid=4153550948233837&set=a.1403071329948493&type=3)
   * 작성자가 설계한 에이전트 아키텍처로 코드 한 줄 없이 주말 동안 16개 컴포넌트짜리 디자인 시스템을 배포한 경험에서 출발해, AI 개발의 고질적 문제인 컨텍스트 블롯을 오케스트레이터 중심 구조로 다루는 워크플로 아키텍처. README는 지금은 더 나은 하네스가 있으니 참고용으로만 쓰라며 deprecated로 표시
+* [agent-kakao: KakaoTalk for AI agents: read and send KakaoTalk messages through the Windows or macOS desktop app, as a CLI and MCP server with allowlisted rooms and send limits](https://github.com/seunggabi/agent-kakao)
+  * [agent-kakao - AI 에이전트가 카카오톡을 읽고 보내는 CLI·MCP 서버 | GeekNews](https://news.hada.io/topic?id=38055)
+  * 에이전트가 카카오톡 데스크톱 앱의 방을 읽고 요약·검색·전송하게 하는 비공식 CLI·MCP 서버. 화면 좌표 클릭이 아니라 접근성 API로 조작하고, 등록한 방만 접근하며 전송은 기본으로 꺼져 있음. 채팅 내용은 untrusted로 표시. 카카오톡 자동화는 약관 위반으로 계정이 제한될 수 있다고 안내
 * [AgentKit SEO](https://agentkit-seo.github.io/)
   * [agentkit-seo: Portable AI agent skills for private career context, local VitaeGraph records, and evidence-based career work across GitHub, LinkedIn, CV/ATS, portfolios, and X](https://github.com/agentkit-seo/agentkit-seo)
   * 커리어 컨텍스트를 마크다운 단일 소스로 관리해 여러 AI 에이전트가 재사용—CV·LinkedIn·포트폴리오·GitHub·X용 자료를 검증된 근거 기반으로 일관되게 생성. 사실을 재창조하지 않고 플랫폼별로 적응
@@ -2481,6 +2487,9 @@ Artificial Intelligence
 * [Swarms — The End-To-End Infrastructure Stack To Build, Deploy, And Monetize AI Agents](https://www.swarms.xyz/)
   * [swarms: The Enterprise-Grade Multi-Agent Orchestration Framework | kyegomez](https://github.com/kyegomez/swarms)
   * Swarms Corporation(Kye Gomez)의 멀티 에이전트 스택—Python `pip install swarms`·Rust `swarms-rs`로 계층형·순차·병렬 협업 아키텍처, 에이전트 간 통신 프로토콜, 최적화 런타임, 멀티 에이전트 메모리, 시뮬레이션 환경을 제공하고 API(api.swarms.world)·클라우드 배포·마켓플레이스(swarms.world)로 수익화까지. v16 "Overclock" 출시. Apache-2.0. 같은 조직의 AutoHedge(Director·Quant·Risk·Execution 에이전트로 Solana 자율 트레이딩, finance.md 참조)가 이 스택 위에 구축
+* [switch: Open-source AI teammates in Slack, Teams, Discord, Telegram and Mattermost | sandbox-quantum](https://github.com/sandbox-quantum/switch)
+  * [Switch AI | Manage your agentic workforce](https://www.switchagents.ai)
+  * 메신저 채널을 사람과 에이전트가 같은 맥락에서 일하는 방으로 만드는 셀프호스팅 멀티 에이전트 오케스트레이션. Claude Code·Codex·Cursor 등 프로토콜을 따르는 에이전트를 참여시키고, 에이전트마다 역할·지침·커넥터(GitHub, Google Workspace 등)를 부여
 * [TencentDB-Agent-Memory: fully local long-term memory for AI Agents via a 4-tier progressive pipeline](https://github.com/TencentCloud/TencentDB-Agent-Memory)
   * 외부 API 의존 0의 완전 로컬 AI 에이전트 장기 메모리. Mermaid 다이어그램 기반 심볼릭 단기 메모리 + 페르소나·시나리오로 구조화된 장기 메모리 4계층 파이프라인. OpenClaw·Hermes 연동 시 토큰 대폭 절감·태스크 성공률 향상
 * [Terminal-Bench-Science — Evaluating AI agents on research workflows](https://www.terminal-bench-science.ai/)
@@ -3159,6 +3168,7 @@ Artificial Intelligence
     * 자기 실행 결과로부터 학습하는 AI 딥다이브—모델·하네스·옵티마이저·환경 각각에 대한 변경의 메커니즘, 변경 타이밍, 수용 제어(acceptance control)를 정리
 * [FrontierHarness Eval v1.1 — RUNTA](https://runta.com/blog/introducing-frontierharness-eval-v1-1/)
   * [모델별로 가장 좋은 하네스는 무엇일까? | GeekNews](https://news.hada.io/topic?id=37362)
+  * [FrontierHarness Eval: AI coding agent harness benchmark](https://frontierharness.org/)
   * Runta가 Baseten과 함께 22개 하네스 구성 × 5개 모델(GLM-5.3, GLM-5.3 Flash, DeepSeek V4.1 Flash, Muse, Kimi-K3) × 62개 터미널 작업 × 4회 시도(830억 토큰, 27,280회 실행)로 "모델을 바꾸면 하네스도 바꿔야 하는가"를 측정한 리더보드. 가성비(통과당 비용) 최적 하네스가 모델마다 달랐음—GLM-5.3은 Codex CLI, GLM Flash는 Pi, DeepSeek은 ZCode, Muse는 Oh My Pi, Kimi-K3는 Alma
   * 작업당 비용 순위는 모델이 바뀌면 중앙값 기준 22위 중 11계단 이동(Codex CLI는 GLM-5.3에서 1위, Kimi-K3에서 16위). 같은 모델에서도 하네스에 따라 작업당 비용이 1.8~5.0배 차이 나고 비싼 하네스가 통과율을 보장하지 않음. GLM-5.3+Codex CLI만 재표본추출에서 99.6% 우위였고 나머지 넷은 근접한 후보 중 하나
   * 실행 단계가 많을수록 통과당 비용이 높아지고(매 단계 전체 문맥 재전송), 비용의 64.5%가 실패한 시도에 쓰임. 보상 해킹 216건(163건은 온라인 조회)은 0점 처리. 공개 모델·단일 제공자 환경에 한정된 결과라 자체 작업으로 다시 비교하라고 권고
@@ -4293,6 +4303,7 @@ Artificial Intelligence
       * 2026-11-24 발표를 한국어로 풀이—MCP 서버가 도구에 더해 쓰는 법(스킬)까지 주고, 오래 걸리는 업무를 통째로 맡으며, 위험한 작업 전에는 사람에게 확인받게 된 변화와 토큰 부담, 조심할 점, 사용자 입장에서 달라지는 것을 정리
     * Skills over MCP(공개 베타): 도구 이름·설명은 서버가 무엇을 할 수 있는지만 알려 주므로, 서버가 도구와 함께 스킬(모범 사례·단계별 워크플로·계정별 플레이북)을 게시. Claude는 필요할 때만 스킬을 불러 컨텍스트를 아끼고, 스킬은 서버와 함께 갱신돼 사용자가 따로 설치할 것이 없음(Shopify·HubSpot·Atlassian 사례)
     * Tasks(정식): 도구 호출이 끝나길 기다리지 않고 서버가 오래 걸리는 작업이나 에이전트 루프를 백그라운드로 돌리며 Claude는 결과가 준비되면 가져감. Elicitation(정식): 결제·삭제처럼 승인이 필요한 작업에서 서버가 멈추고 양식·링크로 사용자 입력을 받은 뒤 이어서 진행(Supabase·Railway·GitHub 사례). File Uploads(출시 예정): PDF·스프레드시트·이미지를 컨텍스트 창을 거치지 않고 서버로 전달. 모두 공개 MCP 스펙·확장이라 호환 클라이언트 어디서나 동작
+    * 적용 범위: Claude와 Claude Code 모두. Skills over MCP는 Pro·Max·Ultra에서 기본 활성화, Team은 관리자 활성화 필요, Enterprise는 출시 예정. Tasks와 Elicitation은 Team·Enterprise에 순차 배포 중
     * [Skills over MCP: use-vault MCP에 Agent Skills를 실어 보내고 agentic-work Runtime이 소비하는 설계·구현 문서 | kyopark2014/agentic-work](https://github.com/kyopark2014/agentic-work/blob/main/skills-over-mcp.md#13-%EB%8F%99%EC%9E%91-flow)
       * [use-vault MCP (Streamable HTTP): ob-note vault의 마크다운 노트를 조회·검색·생성·수정하는 MCP 서버 | kyopark2014/ob-note](https://github.com/kyopark2014/ob-note/tree/main/MCP/use-vault)
       * [Skills over MCP 표준에 의해 Skills을 배포하고 버전으로 관리할 수 있게 되었습니다 | Kyoungsu Park](https://www.linkedin.com/posts/kyoungsu-park-9b9a1068_skills-mcp-anthropic-share-7532274488063995904-PAZm/)
@@ -7222,6 +7233,9 @@ Artificial Intelligence
   * [2024년에 패스트캠퍼스가 주최한 GenCon이라는 행사가 있었습니다 | Sungju Kim](https://www.linkedin.com/posts/sungju-kim-3b0406b0_2024%EB%85%84%EC%97%90-%ED%8C%A8%EC%8A%A4%ED%8A%B8%EC%BA%A0%ED%8D%BC%EC%8A%A4%EA%B0%80-%EC%A3%BC%EC%B5%9C%ED%95%9C-gencon%EC%9D%B4%EB%9D%BC%EB%8A%94-%ED%96%89%EC%82%AC%EA%B0%80-%EC%9E%88%EC%97%88%EC%8A%B5%EB%8B%88%EB%8B%A4-%EA%B7%B8%EB%95%8C%EB%8F%84-ugcPost-7529991531332558849-uCMB/)
     * 2024년 발표에서 수년 안에 사람이 코드를 직접 쓸 일이 없어질 것이라 했는데 2년 만에 현실이 됐다는 회고. 엔지니어의 일은 코딩이 아니라 기술 문제 해결이라는 말을 다시 꺼내며, 이제 모두가 코딩 에이전트의 시니어 역할을 해야 한다고 정리
   * 2024 GenCon 발표 자료. 개발자의 시간을 잡아먹는 문제들, Code LLM의 원리와 발전 과정, Code LLM과 AI로 바뀌는 개발 환경의 현재와 미래를 다룸
+* [Claude Code와 Codex의 MCP Tool Search | whchoi98.github.io](https://whchoi98.github.io/docs/techblog/aiml/claude-code-codex-mcp-tool-search/)
+  * MCP 도구 정의를 첫 요청에 넣지 않고 모델이 검색한 도구의 정의만 불러오는 기능을 두 도구에서 직접 측정. 서버 6개(도구 187개) 조건에서 글쓴이 측정으로 첫 요청 입력이 Claude Code 66.3%, Codex 68.9% 감소. Codex는 도구 검색과 stdio 서버 지연 시작이 별개
+  * Claude Code 설정 `ENABLE_TOOL_SEARCH`: 미설정·`true`는 모든 MCP 도구 정의를 지연(기본값), `auto`·`auto:N`은 정의가 컨텍스트의 10%(N%) 미만이면 미리 로드, `false`는 모두 미리 로드. 서버별로는 `.mcp.json`의 `alwaysLoad`, 상태는 `/context`의 `MCP tools (deferred)` 줄로 확인
 * [9Router - Unlimited FREE AI coding](https://9router.com/)
   * [9router: Connect Claude Code, Codex, Cursor, Cline, Copilot, Antigravity to FREE Claude/GPT/Gemini via 40+ providers](https://github.com/decolua/9router)
   * [9Router로 AI 코딩 비용과 토큰 낭비를 동시에 줄이는 방법 | digitalbourgeois](https://digitalbourgeois.tistory.com/3107)
@@ -8647,6 +8661,8 @@ Artificial Intelligence
     * [한영자막 GitHub 1위 개발자가 만든 새로운 Claude 스킬이 대단한 이유입니다 - YouTube](https://www.youtube.com/watch?v=Hnm18BesInM)
       * Tech Bridge. 컨텍스트가 쌓일수록 게을러지는 AI 에이전트의 근본 원인(컨텍스트 오버헤드), 기존 완료 체크 방식(Ralph 루프·goal 커맨드)의 허점, 직렬 실행을 10개 병렬 에이전트로 2시간에 단축한 프롬프트 수정법
     * 쉬운 것만 하고 다 했다고 하는 AI 에이전트의 '게으름' 해결 스킬. 핵심은 Depth Tree 기법—작업을 N층 깊이 트리로 분할하고 모든 리프에 전체 작업의 시간 예산을 부여해 깊이에 비례해 노력이 증폭. 명령어 실행 결과로만 완료를 증명하는 Gates 원장 검증. 모델 게으름·underthinking·조기 완료에 관한 2025-2026 연구 기반. JavaScript
+  * [unslop-anything: An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites](https://github.com/erkamyaman/unslop-anything)
+    * 앱·웹의 AI가 만든 듯한 UI를 찾아 고치는 에이전트 스킬. 보라색 그라디언트뿐 아니라 흰 카드·회색 테두리·파란 강조색 같은 무난한 기본형도 대상으로 삼고, Material 3·Apple HIG·흑백 등 스타일을 지정해 다듬을 수 있음
   * [UrCat — 바탕 화면에 사는 고양이, 알림 비서 | UrAI](https://urai.kr/apps/urcat)
     * Mac·Windows 바탕 화면에서 키우는 고양이 앱(개인·기업 무료, 미리보기 버전). 창 위를 걸어 다니고 창 옆면을 타고 오르다가, Claude Code 작업이 끝나거나 권한 확인·입력이 필요하면 고양이 소녀로 변신해 프로젝트 이름과 함께 말풍선으로 알려 줌—말풍선을 누르면 Claude Code가 실행 중인 터미널 탭으로 이동. `urcat say "할 말"` 명령으로 오래 걸리는 작업 뒤에 알림을 붙일 수 있고, 쓰다듬기·하트·도감, 정해진 시각의 밥·물·잠 같은 돌봄 요소와 두 번째 동물(앵무새) 포함
   * [vibe-tree: Vibe code with Claude in parallel git worktrees](https://github.com/sahithvibudhi/vibe-tree)
@@ -9758,6 +9774,8 @@ Artificial Intelligence
 * [Poco — Your Pocket Coworker](https://poco-ai.com/)
   * [poco-claw](https://github.com/poco-ai/poco-claw)
   * Claude Code 기반 에이전틱 AI 웹 인터페이스. 격리 컨테이너 실행, GitHub 통합, 아티팩트 프리뷰(HTML/PDF/이미지/다이어그램), 백그라운드 실행, 스케줄 트리거, DingTalk/Feishu/Telegram 통합
+* [polvo: Claude Code, Codex, OpenCode and shells in one native, lightweight organizer for Windows](https://github.com/felipeelopes/polvo)
+  * 여러 코딩 에이전트 CLI와 셸 세션을 타일로 끌어다 배치하는 Windows용 정리 도구. 세션을 각 CLI의 resume로 그대로 다시 열고, 사용 한도를 표시하며, 대기 중·작업 중·유휴 상태별 보드를 제공
 * [ponytail: AI 에이전트가 최소한의 필요한 코드만 작성하도록 유도하는 플러그인](https://ponytail.dev/)
   * [ponytail](https://github.com/DietrichGebert/ponytail)
   * [Ponytail - AI 코딩 에이전트가 최소한의 코드만 작성하게 만드는 도구 | GeekNews](https://news.hada.io/topic?id=30701)
