@@ -853,6 +853,8 @@ AWS
   * [Amazon Bedrock Runtime과 Mantle의 차이와 선택 기준 | Woo Hyung Choi](https://www.linkedin.com/posts/woohyungchoi_amazonbedrock-projectmantle-responsesapi-share-7529935888848519168-lzHy/)
   * bedrock-runtime과 bedrock-mantle은 같은 추론 엔진·같은 토큰 단가이고, 받는 API와 한쪽에만 있는 기능(Guardrails·배치는 runtime, 서버 측 도구·비동기 추론은 mantle), IAM 액션·할당량·지표, 모델과 리전이 다름
   * AWS 문서는 새 애플리케이션을 bedrock-runtime에서 시작하고 그곳에 없는 기능·모델이 필요할 때 bedrock-mantle을 쓰라고 권고
+* [신한카드, 온톨로지와 소형언어모델로 고효율 AI 챗봇 구축하기 | AWS 기술 블로그](https://aws.amazon.com/ko/blogs/tech/shinhan-card-ontology-based-decentralized-agentic-ai-chatbot/)
+  * 51개 상담 인텐트를 Domain·Action·Tag로 분해한 인텐트 온톨로지를 만들고, sLLM은 속성만 추출한 뒤 규칙 기반 그래프 매칭으로 인텐트를 확정. 글의 실험에서 Qwen3 32B 정확도가 84.2%→91.0%로 올랐고, 역할별 sLLM 에이전트 분산 구조와 에이전트 간 대화를 통한 자율 업데이트도 다룸
 * [Amazon Bedrock AgentCore (Preview) - AWS](https://aws.amazon.com/ko/bedrock/agentcore/)
   * [Introducing Amazon Bedrock AgentCore: Securely deploy and operate AI agents at any scale (preview) | AWS News Blog](https://aws.amazon.com/ko/blogs/aws/introducing-amazon-bedrock-agentcore-securely-deploy-and-operate-ai-agents-at-any-scale/)
     * [Amazon Bedrock AgentCore 상세 분석 및 요약](https://www.facebook.com/groups/189675924467773/?multi_permalinks=9613723528729585&hoisted_section_header_type=recently_seen)
@@ -881,6 +883,8 @@ AWS
   * [Build a serverless image editing agent with Amazon Bedrock AgentCore harness | AWS Machine Learning Blog](https://aws.amazon.com/ko/blogs/machine-learning/build-a-serverless-image-editing-agent-with-amazon-bedrock-agentcore-harness/)
     * [Amazon Bedrock AgentCore Simplifies AI Image Editing | Darryl Ruggles](https://www.linkedin.com/posts/darryl-ruggles_bedrock-agentcore-harness-share-7480371417444732928-BboA/)
     * AgentCore harness로 GPU 서버 없이 서버리스 이미지 편집 에이전트를 구축하는 공식 가이드
+  * [Amazon Bedrock AgentCore로 구축하는 AgentOps (1): 파운데이션과 게이트웨이 | AWS 기술 블로그](https://aws.amazon.com/ko/blogs/tech/agentops-architecture-with-agentcore-1/)
+    * 에이전트를 프로덕션에서 운영하기 위한 파운데이션 구성 요소(오케스트레이션, 레지스트리와 게이트웨이, 런타임, 데이터 레이어, 운영·보안·관측성)를 정리하고, LLM·Tool·Agent 게이트웨이와 Agent Registry로 접근을 통합하는 패턴을 데모와 함께 설명
   * [agentcore: It shows how to use AgentCore for deploying LangGraph and Strands agents with MCP.](https://github.com/kyopark2014/agentcore)
     * [OpenAI의 OSS와 MCP를 이용해 Agent를 구현](https://www.linkedin.com/posts/kyoungsu-park-9b9a1068_agent-aws-openai-ugcPost-7362470742560555008-OBsk/)
     * [agentcore/README.md at main · kyopark2014/agentcore · GitHub](https://github.com/kyopark2014/agentcore/blob/main/README.md)
@@ -889,6 +893,11 @@ AWS
       * [MCP로 직접 Browser를 조작하여 필요한 정보를 추출하면, 생성형 AI의 활용을 높일수 있습니다. | Kyoungsu Park](https://www.linkedin.com/posts/kyoungsu-park-9b9a1068_aws-agentcore-browseruse-ugcPost-7356103423097794560-d1Tc)
     * [agentcore/code-interpreter.md at main · kyopark2014/agentcore · GitHub](https://github.com/kyopark2014/agentcore/blob/main/code-interpreter.md)
       * [MCP로 Sandbox 환경에서 Code Interpreter를 활용하는 방법](https://www.linkedin.com/posts/kyoungsu-park-9b9a1068_aws-codeinterpreter-agent-activity-7355449710465216512-McWd/)
+  * [agent-platform-on-agentcore: Agentic AI Platform on Amazon Bedrock AgentCore | aws-samples/sample-agentic-ai-acceleration-kr](https://github.com/aws-samples/sample-agentic-ai-acceleration-kr/tree/main/projects/agent-platform-on-agentcore)
+    * [Agent Platform on AgentCore v2 | yoo lee - YouTube](https://www.youtube.com/watch?v=yte8TJr7obo)
+    * [경신홀딩스의 AX 도입을 위한 에이전트 플랫폼 구축: Amazon Bedrock AgentCore로 사내 데이터를 연결하고 에이전트를 운영하기 | AWS 기술 블로그](https://aws.amazon.com/ko/blogs/tech/ks-ax-ai-platform-with-bedrock-agentcore/)
+      * 사내 데이터 연결, 에이전트 실행·운영, 등록·공유를 하나의 플랫폼으로 구성한 사례. 개발자는 LLM Gateway로, 임직원은 Agent Gateway로 통제하고, AgentCore Gateway로 사내 MS-SQL·SAP 데이터를 MCP 도구로 만들어 Text-2-SQL·SAP 조회 에이전트를 운영
+    * 조직용 에이전트 플랫폼 레퍼런스 구현. 코드형(AgentCore Runtime)과 구성형(AgentCore Harness) 에이전트를 한 채팅 화면에서 쓰고, Registry를 카탈로그로, Gateway로 툴을 모으며 Policy(Cedar)로 팀별 권한을 강제. 인프라는 Terraform
   * [awsome-ai-gateway: 사내 코딩 에이전트를 위한 통합 LLM 게이트웨이 | aws-samples/sample-agentic-ai-acceleration-kr](https://github.com/aws-samples/sample-agentic-ai-acceleration-kr/tree/main/projects/awsome-ai-gateway)
     * [AWSome AI Gateway — 해외 배포판(us-llm-gateway) 문서 | gonsoomoon-ml fork](https://github.com/gonsoomoon-ml/sample-agentic-ai-acceleration-kr/tree/us/deploy-fixes/projects/awsome-ai-gateway/docs/us-llm-gateway)
     * [web search — 게이트웨이가 서버에서 검색한다](https://github.com/gonsoomoon-ml/sample-agentic-ai-acceleration-kr/tree/us/deploy-fixes/projects/awsome-ai-gateway/docs/us-llm-gateway/web-search)
@@ -1845,6 +1854,10 @@ AWS
 * [Amazon EKS 고급 컨트롤 플레인 구성하기 | AWS 기술 블로그](https://aws.amazon.com/ko/blogs/tech/eks-advanced-control-plane/)
   * [Amazon EKS 고급 컨트롤 플레인 구성하기 | Woohyung Choi](https://www.linkedin.com/posts/woohyungchoi_aws-amazoneks-kubernetes-share-7505267750093701121-ADhG/)
   * 새로 제공되는 Advanced Kubernetes Control Plane 기능 5가지—그동안 AWS가 관리하던 Kubernetes 컨트롤 플레인 동작 일부를 워크로드 특성에 맞게 조정하는 방법
+* [AWS에서 AI 에이전트 실행 환경 격리하기 1부: Amazon EKS와 Agent Sandbox, 개념과 구성 | AWS 기술 블로그](https://aws.amazon.com/ko/blogs/tech/aws-ai-agent-sandbox-eks-isolation-part-1/)
+  * [AWS에서 AI 에이전트 실행 환경 격리하기 2부: Amazon EKS와 Agent Sandbox, 개념과 구성 | AWS 기술 블로그](https://aws.amazon.com/ko/blogs/tech/aws-ai-agent-sandbox-eks-isolation-part-2/)
+    * 운영 환경에 올릴 때 확인할 것: NetworkPolicy는 VPC CNI에서 활성화해야 동작, DNS 경로, Warm Pool과 Pod IP, gVisor의 성능 비용, 샌드박스 수명 주기, 에이전트 연동과 sandbox-router 보안
+  * Kubernetes SIG Apps의 Agent Sandbox와 gVisor를 EKS에 구성하고 runc 샌드박스와 gVisor 샌드박스에서 같은 보안 점검·성능 측정을 비교. 1부는 Sandbox 커스텀 리소스 구조와 설치 순서, 신뢰할 수 없는 코드를 막는 격리 계층을 다룸
 * [awesome-eks | A curated list of awesome tools for Amazon EKS](https://realvz.github.io/awesome-eks/)
 * [aws-node-termination-handler: Gracefully handle EC2 instance shutdown within Kubernetes](https://github.com/aws/aws-node-termination-handler)
   * [aws-node-termination-handler를 활용해서 EKS 워커 노드에 스팟 인스턴스 적용하기](https://alden-kang.tistory.com/31)
@@ -2550,6 +2563,9 @@ AWS
 * [Construct Hub](https://constructs.dev/)
   * AWS CDK, CDK8s, CDKtf를 이용해서 TypeScript나 Python으로 작성한 재사용 가능한 컴포넌트를 검색
 * [containers-roadmap: This is the public roadmap for AWS container services (ECS, ECR, Fargate, and EKS)](https://github.com/aws/containers-roadmap)
+* [context-ontology-accelerator: An open-source, ontology-based semantic context accelerator that enables AI agents to make more accurate, consistent, and explainable decisions](https://github.com/aws/context-ontology-accelerator)
+  * [Context Ontology Accelerator Docs](https://aws.github.io/context-ontology-accelerator/)
+  * 지식 그래프·온톨로지·규칙 시스템을 묶은 AWS용 시맨틱 컨텍스트 레이어. Scan(데이터 소스 연결·스키마 발견)→Model(온톨로지 유도·지표 정의·통합 시맨틱 그래프)→Serve(SPARQL 연합 질의, MCP로 에이전트에 컨텍스트 제공) 흐름
 * [gossm: 💻Interactive CLI tool that you can connect to ec2 using commands same as start-session, ssh in AWS SSM Session Manager](https://github.com/gjbae1212/gossm)
 * [kops-cui - a CUI that helps you install Kubernetes Cluster easily with KOPS](https://github.com/nalbam/kops-cui)
 * [ksmin23 (Sungmin Kim) · GitHub](https://github.com/ksmin23)
@@ -3671,6 +3687,8 @@ AWS
 * [단, 두개의 AWS Lambda 함수로 Amazon OpenSearch, Amazon Bedrock 기반 이미지 검색 애플리케이션 구축하기 | AWS 기술 블로그](https://aws.amazon.com/ko/blogs/tech/easiest-image-search-with-opensearch/)
 * [AWS PrivateLink를 통한 VPC Resource 접근](https://zigispace.net/1310)
 * [Centralized egress VPC를 향한 여정 - 1편](https://devocean.sk.com/blog/techBoardDetail.do?ID=167728)
+* [sample-network-topology-visualizer: Read-only, serverless sample that maps multi-account, multi-Region AWS network topology into a self-contained HTML diagram](https://github.com/aws-samples/sample-network-topology-visualizer)
+  * 여러 계정·리전의 네트워크 구성(VPC, Transit Gateway, Cloud WAN, VPN, Direct Connect 등)을 읽기 전용 API로 수집해 한 장의 HTML 다이어그램으로 그리는 샘플. 모니터링 계정의 수집기가 매시간 갱신해 비공개 S3 버킷에 저장하며 서버·API·DB 없음
 
 # VPN
 * [한 달 만원으로 스타트업 VPN 구축하기 (SoftEther VPN, OpenLDAP, FreeRadius)](https://medium.com/chequer/%ED%95%9C%EB%8B%AC-%EB%A7%8C%EC%9B%90%EC%9C%BC%EB%A1%9C-vpn-%EA%B5%AC%EC%B6%95%ED%95%98%EA%B8%B0-softether-vpn-openldap-freeradius-9c629f923eb0)
