@@ -1329,6 +1329,8 @@ Artificial Intelligence
   * 작성자가 설계한 에이전트 아키텍처로 코드 한 줄 없이 주말 동안 16개 컴포넌트짜리 디자인 시스템을 배포한 경험에서 출발해, AI 개발의 고질적 문제인 컨텍스트 블롯을 오케스트레이터 중심 구조로 다루는 워크플로 아키텍처. README는 지금은 더 나은 하네스가 있으니 참고용으로만 쓰라며 deprecated로 표시
 * [agent-kakao: KakaoTalk for AI agents: read and send KakaoTalk messages through the Windows or macOS desktop app, as a CLI and MCP server with allowlisted rooms and send limits](https://github.com/seunggabi/agent-kakao)
   * [agent-kakao - AI 에이전트가 카카오톡을 읽고 보내는 CLI·MCP 서버 | GeekNews](https://news.hada.io/topic?id=38055)
+  * [AI 에이전트로 카카오톡 대화를 읽고 관리하는 방법, agent-kakao 활용 가이드 | digitalbourgeois](https://digitalbourgeois.tistory.com/4837)
+    * CLI와 MCP 두 방식의 연동 구조와 JSON 출력 형식, 대화 읽기·검색·요약·내보내기, 메시지 전송, 일정 정리·키워드 감지·예약 메시지 같은 자동화 기능을 README 기준으로 정리하고 설치 방법과 보안 장치를 설명
   * 에이전트가 카카오톡 데스크톱 앱의 방을 읽고 요약·검색·전송하게 하는 비공식 CLI·MCP 서버. 화면 좌표 클릭이 아니라 접근성 API로 조작하고, 등록한 방만 접근하며 전송은 기본으로 꺼져 있음. 채팅 내용은 untrusted로 표시. 카카오톡 자동화는 약관 위반으로 계정이 제한될 수 있다고 안내
 * [AgentKit SEO](https://agentkit-seo.github.io/)
   * [agentkit-seo: Portable AI agent skills for private career context, local VitaeGraph records, and evidence-based career work across GitHub, LinkedIn, CV/ATS, portfolios, and X](https://github.com/agentkit-seo/agentkit-seo)
