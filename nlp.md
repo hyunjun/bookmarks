@@ -4958,6 +4958,14 @@ NLP
     * [Alibaba's AI coded for 16 days straight and every commit is on GitHub - The New Stack](https://thenewstack.io/qwen-autonomous-coding-audit/)
       * [Qwen3.8-Max, 16일 동안 스스로 코딩했다: 265개 커밋이 보여준 AI 자율 개발의 현재 | digitalbourgeois](https://digitalbourgeois.tistory.com/3478)
       * Qwen3.8-Max가 사람 개입 없이 약 16일간 CLI 도구를 개발—265 커밋·127 PR·151 이슈 처리, GitHub에 전 과정 공개(감사 가능). 한 번 생성으로 끝내지 않고 결과를 확인하며 다음 작업을 스스로 판단한 점이 핵심. 논문 결과 재현·칩 설계 최적화 사례도 함께 다룸
+  * [Qwen4-35B-A3B · Hugging Face](https://huggingface.co/Qwen/Qwen4-35B-A3B)
+    * [Welcome Qwen 4: Cutting-edge intelligence on-device](https://huggingface.co/blog/qwen4)
+    * [Qwen4-35B-A3B for Strata | strata-engine · Hugging Face](https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata)
+      * Strata 앱용 양자화 팩. 쓰는 부분만 그래픽 카드에 두고 나머지는 메모리·디스크에 둬서 일반 게이밍 PC나 Mac에서 돌리도록 한 배포본
+    * [Alibaba Models - Intelligence, Performance & Price Comparison | Artificial Analysis](https://artificialanalysis.ai/models/creators/alibaba)
+    * [알리바바, 오픈웨이트 '큐웬4-35B-A3B' 공개… 토큰당 30억 활성으로 100만 문맥·영상 처리 | AI투데이](https://www.ai-today.kr/20261205007/)
+      * Qwen4 시리즈의 첫 오픈웨이트 모델이라는 점과 구조·생태계 지원을 정리. 성능은 Qwen 자체 차트와 독립 평가가 갈리고, 기본 설정에서 추론이 길고 한자가 섞인다는 지적, 4비트 양자화본도 16GB 노트북에서는 돌지 않는다는 점을 함께 전함
+    * Qwen4 오픈 모델 시리즈의 35B(토큰당 3B 활성) 멀티모달 MoE 모델. 선형 어텐션(Gated DeltaNet)과 희소 어텐션(QSA)을 섞은 구조로 긴 시퀀스에서 캐시 사용을 줄여 100만 토큰 컨텍스트를 지원하고, n-gram 임베딩을 더함. 장기 에이전트 작업과 토큰 효율 개선을 내세움
   * [Qwen-AgentWorld: Language World Models for General Agents](https://qwen.ai/blog?id=qwen-agentworld)
     * [Qwen-AgentWorld: 언어 모델이 환경을 이해하고 예측하는 새로운 접근 | digitalbourgeois](https://digitalbourgeois.tistory.com/3297)
     * 에이전트의 행동이 주어졌을 때 환경의 다음 상태를 예측하도록 명시적으로 학습한 네이티브 언어 월드 모델. 한 모델이 텍스트 환경(MCP·Search·Terminal·SWE)과 GUI 환경(Web·OS·Android) 7개 도메인을 시뮬레이션하며, GUI도 픽셀이 아니라 DOM·접근성 트리·UI 마크업으로 표현. 환경 모델링이 사후 적응이 아니라 지속적 사전학습 단계부터 학습 목표
