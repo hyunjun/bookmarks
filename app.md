@@ -3079,6 +3079,8 @@ App
   * Tooll 4의 새 이름—실시간 렌더링, 그래프 기반 프로시저럴 생성, 선형 키프레임 애니메이션 사이의 접점을 노린 무료 오픈소스 모션 그래픽 툴킷(설치 작품·라이브 퍼포먼스·VJ). 오디오 반응 VJ 콘텐츠, 파라미터 탐색 인터페이스, 키프레임+자동화 조합. 테크니컬 아티스트는 프래그먼트·컴퓨트 셰이더 개발, MIDI 컨트롤러·센서·OSC·Spout 입력 추가 가능. 4.1에서 에셋 워크플로 재작성·새 오디오 파이프라인·Mediapipe 통합·MSDF 변환
 * [Trangram](https://www.trangram.com/)
   * [Tangram - 웹기반 무료 애니메이션 편집기 | GeekNews](https://news.hada.io/topic?id=13778)
+* [tubehaus: A private YouTube client: self-hosted web version and native apps for Android, Windows, macOS, Linux and iPad/iPhone](https://github.com/biolend83/tubehaus)
+  * Google 계정·광고·추적 없이 YouTube를 보는 비공식 클라이언트. 앱만 설치하거나 Docker로 서버를 띄워 집 안 기기들이 구독·기록·재생목록을 공유하고, TV에서는 리모컨용 화면을 제공. 공식 배포처는 이 저장소뿐이며 사칭 저장소의 다운로드를 조심하라고 README가 경고
 * VLC
 * [VPaint - A glimpse into the future of Vector Graphics and 2D Animation](http://www.vpaint.org/)
 * [vrew.voyagerx.com](https://vrew.voyagerx.com)
