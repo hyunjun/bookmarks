@@ -3396,6 +3396,11 @@ NLP
   * [대형언어모델 '팰컨'의 혁신!.. 세계에서 가장 강력한 LLM·생성AI 모델 ‘팰컨 180B’ 오픈소스로 공개 < 플랫폼 < AI Tech < 기사본문 - 인공지능신문](https://www.aitimes.kr/news/articleView.html?idxno=28878)
   * [Fine-tune Falcon 180B with DeepSpeed ZeRO, LoRA & Flash Attention](https://www.philschmid.de/deepspeed-lora-flash-attention)
 * [FlexFlow: A distributed deep learning framework](https://github.com/flexflow/FlexFlow)
+* [Flint 1.1: RecursiveSI/flint-v1.1 · Hugging Face](https://huggingface.co/RecursiveSI/flint-v1.1)
+  * [Flint 1.1 is out, and Recursive says it’s cut the tool-call fumbles · Digg](https://digg.com/ai/4ox1q54j)
+  * [🧠 Flint 1.1: 도구 호출 실패를 0.4% 아래로 떨어뜨린 코딩 모델 업데이트 | fornewchallenge](https://fornewchallenge.tistory.com/1951)
+    * 같은 베이스 위에 코딩·도구 사용·에이전트 과제만 다시 훈련한 업데이트로 소개하고 1.0 대비 벤치마크 변화, 라우팅·어텐션·출력 구조, Ollama·OpenRouter 사용법을 정리. 수치는 모두 Recursive 자체 테스트이며 독립 재검증은 없다고 명시
+  * Recursive의 코딩 에이전트용 MoE 언어 모델(총 39.8B, 토큰당 약 2.5B 활성). 이전 Flint보다 에이전트 코딩·도구 사용을 개선했고, 모델 카드 기준 6개 코딩 에이전트 하니스에서 실행 불가능한 도구 호출 오류가 0.4% 이하, 4비트 양자화 시 해결률 하락 1.2점
 * [Flipped-Learning: ICLR 2023 Guess the Instruction! Flipped Learning Makes Language Models Stronger Zero-Shot Learners](https://github.com/seonghyeonye/Flipped-Learning/)
 * [FlowiseAI - Build LLMs Apps Easily](https://flowiseai.com/)
   * [Flowise: Drag & drop UI to build your customized LLM flow](https://github.com/FlowiseAI/Flowise)
