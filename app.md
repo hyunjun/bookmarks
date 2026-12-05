@@ -2556,6 +2556,11 @@ App
   * [Puppet Vs Ansible](https://www.devopsgroup.com/2018/01/10/puppet-vs-ansible)
   * [클라우드 시대를 위한 Ansible](https://www.slideshare.net/charsyam2/ansible-185655090)
 * [Powerlevel10k로 zsh 설정하기 :: Outsider's Dev Story](https://blog.outsider.ne.kr/1490)
+* [reims-go: Portable GPU-accelerated macOS VM launcher for Windows](https://github.com/Nwflower/reims-go)
+  * [Reims-Go — A macOS virtual machine for Windows](https://reims.dev/en)
+  * [해킨토시 없이, 윈도우에 macOS 설치하기! | Reims-Go | NEWinLAB - YouTube](https://www.youtube.com/watch?v=u76wOyMInQc)
+    * 다운로드, 하이퍼바이저 플랫폼 활성화, 설정, 가상머신 설치, DNS 수정까지 설치 과정을 따라 하고 설치된 macOS를 둘러보며 테스트
+  * Windows에서 GPU 가속 macOS 가상 머신을 돌리는 reims-vgpu용 데스크톱 앱. 런타임 설치, macOS 다운로드, VM 생성과 사용을 한 창에서 처리하고, macOS Metal 그래픽을 Vulkan을 거쳐 Windows 외장 GPU에서 실행. 초기 개발 단계로 NVIDIA RTX와 macOS Tahoe 26 위주로 테스트됨
 * Screen Recorder
   * [macnews.tistory.com - search 녹화](http://macnews.tistory.com/location?cx=016639134168469997706%3A1tkvthvnu3y&cof=FORID%3A11&ie=UTF-8&q=%EB%85%B9%ED%99%94)
   * ["백투더맥 블로그에 올라오는 GIF 짤방 동영상은 어떻게 만드나요?" 이렇게 만듭니다](http://macnews.tistory.com/2215)
