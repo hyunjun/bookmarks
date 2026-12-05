@@ -141,6 +141,13 @@ English
   * [Vocaroo](https://vocaroo.com/) 음성 녹음
   * [Keybr](https://www.keybr.com/) 타자
   * [ESL Bits 영어 원서 오디오북](https://esl-bits.eu/ESL.English.Learning.Audiobooks/Wimpy.Kid/40/default.html)
+* 이것만 외우면 빈칸완성은 쉬워져요 — with·down·up·at·away 구문
+  * <img src="images/english_phrases_with_down_up_at_away.png" alt="" width="300"/>
+  * with 구문(14개): deal with 처리하다·대처하다, agree with 동의하다, play with 놀다, do with 이용하다·처리하다, fill with 가득 채우다, equip with 장착하다, end with ~로 끝나다, meet with 마주치다·만나다, provide with ~을 제공하다, supply with ~을 공급하다, cover with ~으로 덮다, begin with ~으로 시작하다, compare with ~와 비교하다, talk with ~와 대화하다
+  * down 구문(14개): write down 적다, pass down 물려주다, set down 내려놓다, cut down 줄이다·베다, put down 내려놓다, take down 적어 두다, burn down 불태우다, copy down 베껴 쓰다, break down 분해하다·고장 나다, note down 기록하다, bring down 낮추다, settle down 정착하다·차분해지다, bear down 극복하다·억누르다, bend down 몸을 굽히다
+  * up 구문(21개): add up 합계가 되다, pick up 집다, hold up 들어 올리다, show up 나타나다, fix up 수리하다·정리하다, break up 해체하다·헤어지다, bring up 꺼내다·언급하다, do up 정리하다, put up 세우다·올리다, take up 차지하다·시작하다, dress up 차려입다, clear up 정리하다·맑아지다, hang up 전화를 끊다, make up 구성하다·화해하다, dry up 마르다, send up 올려 보내다, build up 강화하다, pack up 짐을 싸다, end up 결국 ~하게 되다, cheer up 기운을 내다, cut up 잘게 자르다
+  * at 구문(21개): come at 향해 오다, smile at ~에게 미소 짓다, look at 보다, strike at 공격하다, be in at 참가하다, point at 가리키다, run at ~에게 돌진하다, tear at 잡아뜯다, aim at ~을 겨냥하다, glare at 노려보다, shoot at ~을 향해 쏘다, at all 전혀·조금도, work at 연구하다·공들이다, shout at ~에게 소리치다, stare at 빤히 보다, wonder at 놀라워하다, laugh at 비웃다, call at 들르다, pull at 잡아당기다, arrive at 도착하다, assist at 참석하다
+  * away 구문(21개): throw away 버리다, put away 치우다, blow away 날려 버리다, far away 멀리, wear away 닳다, wash away 씻겨 가다, send away 보내다, clear away 치우다, give away 나눠 주다·폭로하다, carry away 가져가다, right away 즉시, break away 벗어나다, take away 가져가다, turn away 돌려보내다, die away 점점 사라지다, get away 도망치다, run away 달아나다, steal away 몰래 떠나다, pass away 세상을 떠나다, cast away 버리다, blown away 매우 놀란
 * [allearsenglish.com/episodes](https://www.allearsenglish.com/episodes/)
 * [bbc.co.uk/learningenglish](http://www.bbc.co.uk/learningenglish/)
 * [cnn.com/cnn10](https://edition.cnn.com/cnn10)
