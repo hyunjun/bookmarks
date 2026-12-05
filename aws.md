@@ -1167,6 +1167,8 @@ AWS
 * [AWS Innovate AI/ML 2024.02.22](https://www.notion.so/1003/Conference-439c48d3dfbc4457957a0d1f23ac7dda?pvs=4#eb14ac99af684921997c4e831e6d26e7)
 * [AWS Innovate 2021 - Data 특집 - YouTube](https://www.youtube.com/playlist?list=PLORxAVAC5fUW3stiOQeXwidbOvbm8xYbB)
 * AWS re:Invent
+  * [Top 10 AWS re:Invent 2026 Launches I’m Excited About | AWS Builder Center](https://builder.aws.com/content/3MviVYNbEE0ImYzzk0oYfEKGmVk/top-10-aws-reinvent-2026-launches-im-excited-about)
+    * Channy Yun(윤석찬)이 re:Invent 2026의 50여 개 발표 중 '사람만이 아니라 에이전트를 위해 만든' 10개를 고름: EC2 T9g, EBS Adaptive Volumes, Amplify Gen3, DuckDB 기반 Athena, Aurora PostgreSQL 데이터베이스 브랜칭, AWS Context, Amazon Ergo, Bedrock용 Claude Managed Agents, 에이전트용 IAM, AWS Ops Agent
   * [AWS re:Invent 2025 주요 신규 서비스/기능 요약 및 간단 후기 - YouTube](https://www.youtube.com/watch?v=CISTRIFf6Jk)
   * [“강력하지만 흩어져 있다” 리인벤트 2025에서 드러난 AWS AI 스택의 통합 한계 | CIO](https://www.cio.com/article/4104616/%EA%B0%95%EB%A0%A5%ED%95%98%EC%A7%80%EB%A7%8C-%ED%9D%A9%EC%96%B4%EC%A0%B8-%EC%9E%88%EB%8B%A4%C2%B7%C2%B7%C2%B7%EB%A6%AC%EC%9D%B8%EB%B2%A4%ED%8A%B8-2025%EC%97%90%EC%84%9C-%EB%93%9C.html)
   * [AWS re:Invent 2025 - Keynote with Dr. Werner Vogels - YouTube](https://www.youtube.com/watch?v=3Y1G9najGiI)
