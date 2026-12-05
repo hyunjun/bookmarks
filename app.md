@@ -519,6 +519,10 @@ App
   * 에뮬레이터·VM·Linux 없이 Android 앱 환경을 macOS 위에 직접 구현해 APK를 네이티브 Mac 앱처럼 실행(Dock 아이콘·창·Cmd+Tab·GPU 가속). DEX→JVM 바이트코드 변환기 dex2jvm 별도 공개. macOS 26.4+ Apple Silicon 전용, 공개 알파(71개 앱 중 58개 동작), Apple 서명·공증
 * [MiceWine-Application: MiceWine is a project that aims to run Windows applications and games on Android smartphones](https://github.com/KreitinnSoftware/MiceWine-Application)
   * [MiceWine – 윈도우 앱과 게임을 안드로이드폰에서 실행하기 | GeekNews](https://news.hada.io/topic?id=18949)
+* [nectarlink: Your Android phone and your PC, working as one. Windows, Mac and Linux. Local-first, end-to-end encrypted, no account](https://github.com/thtbee/nectarlink)
+  * [Android 스마트폰과 PC를 하나로 연결하는 오픈소스 통합 솔루션, NectarLink | digitalbourgeois](https://digitalbourgeois.tistory.com/4820)
+    * 중계 서버 없이 같은 네트워크·USB·Tailscale로 기기가 직접 통신하는 로컬 우선 구조와 보안 특징, 주요 기능, 설치·연결 방법, 플랫폼별 지원 범위를 설명
+  * Android 폰과 PC 사이에서 알림·메시지·통화·클립보드·파일·사진·화면 미러링과 폰 앱 창 띄우기를 한 앱으로 제공. Phone Link·KDE Connect·LocalSend를 따로 쓰던 불편에서 출발했고, 계정과 클라우드 없이 종단 간 암호화로 연결. Mac 지원은 프리뷰
 * [perch - See What’s Happening At Home](https://getperch.com/)
 * [ShareX: 🚀 Send and receive files in hassle-free way with fast speed! | akanshSirohi](https://github.com/akanshSirohi/ShareX/)
   * 같은 Wi-Fi·핫스팟의 기기가 앱 설치 없이 브라우저로 접속해 파일을 보고·올리고·내려받는 Android 파일 공유 앱—공유 폴더 또는 선택 파일만 공유하는 Private 모드, 브라우저 접근 승인·신뢰 기기 기억·취소, QR 연결, 전송 기록·실시간 속도, 스토어·ZIP 플러그인, 포트·HTTPS·숨김 파일·테마 설정. 로컬 전송은 인터넷 불필요
@@ -3621,6 +3625,11 @@ App
       * rhwp 엔진 기반. 구글 드라이브의 HWP/HWPX를 다운로드 없이 브라우저에서 바로 열고 편집·저장. Google Workspace Marketplace 앱. 사회복지·비영리 업무용
 * [Layer — Collaborate on spreadsheets like never before](https://golayer.io/)
   * [Layer — A New Tool for Spreadsheet Management | by Robby Boney | Short Bits | May, 2022 | Medium](https://medium.com/short-bits/layer-a-new-tool-for-spreadsheet-management-6f45278c1cf7)
+* [nextcrm-app: The open-source, AI-native CRM you can self-host. CRM, projects, invoicing, documents, email and an MCP server for AI agents](https://github.com/pdovhomilja/nextcrm-app)
+  * [NextCRM · open-source CRM with a built-in MCP server](https://nextcrm.app)
+  * [NextCRM: AI 에이전트와 연동하는 오픈소스 셀프 호스팅 CRM 플랫폼 | digitalbourgeois](https://digitalbourgeois.tistory.com/4846)
+    * 고객·영업 관리에 프로젝트·인보이스·문서·이메일을 합친 통합 플랫폼으로 소개하고, 자체 서버 데이터 관리(PostgreSQL·pgvector, MinIO·S3 호환 스토리지)와 내장 MCP 서버를 통한 에이전트 연동을 설명
+  * 자기 서버와 PostgreSQL에서 돌리는 CRM. 영업 파이프라인에 프로젝트·인보이스·문서·이메일을 더했고, 내장 MCP 서버로 Claude·Cursor 같은 에이전트가 팀과 같은 권한으로 레코드를 읽고 갱신. 샌드박스의 에이전트가 브라우저로 회사를 조사해 빈 필드를 채우는 AI 보강 기능 제공
 * [OfficerBreaker: OOXML password remover](https://github.com/nedlir/OfficerBreaker)
 * Powerpoint
   * [파워포인트 문서 편집 노가다를 위한 매크로 모음 (추가기능) : 클리앙](https://www.clien.net/service/board/pds/15995022)
