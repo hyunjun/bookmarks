@@ -1520,6 +1520,9 @@ AWS
 * [Amazon EBS 스냅샷 공개 공유 차단 기능 출시 | Amazon Web Services 한국 블로그](https://aws.amazon.com/ko/blogs/korea/new-block-public-sharing-of-amazon-ebs-snapshots/)
 * [클라우드 디스크의 내구성을 얼마나 믿을 수 있을까?](https://velog.io/@skynet/%ED%81%B4%EB%9D%BC%EC%9A%B0%EB%93%9C-%EB%94%94%EC%8A%A4%ED%81%AC%EC%9D%98-%EB%82%B4%EA%B5%AC%EC%84%B1%EC%9D%84-%EC%96%BC%EB%A7%88%EB%82%98-%EB%AF%BF%EC%9D%84-%EC%88%98-%EC%9E%88%EC%9D%84%EA%B9%8C)
   * EBS gp3 개별 99.8~99.9%, 1000개 샤드 무중복 운영 시 연간 생존율 36.76%. RAID+별도 백업 필수
+* [Continuous reinvention: Volumes that fit | All Things Distributed](https://www.allthingsdistributed.com/2026/12/continuous-reinvention-volumes-that-fit.html)
+  * re:Invent에서 발표된 EBS Adaptive Volumes 이야기(Marc Olson). 프로비저닝한 크기가 아니라 실제로 쓴 만큼만 과금하며, 핵심은 TRIM—파일을 지우면 EBS가 공간을 회수하고 스냅샷 비용도 줄어듦. "볼륨을 언제 줄일 수 있나요?"에 대한 답은 "이제 줄일 필요가 없다"
+  * Physalia(가용성), 파티셔닝(크기·복구 시간), Placement(지연·발열 관리), Block Express(성능) 등 지난 10여 년간 서로 다른 목적으로 만든 시스템이 합쳐져 가능해짐. 기존 볼륨은 OS가 TRIM 지원을 인식하도록 reattach가 필요하고, 파일을 미리 할당하는 DB는 행을 지워도 공간이 반환되지 않아 효과가 제한적
 
 # EC2
 * [아마존 웹 서비스 8 – 스왑 추가로 EC2 인스턴스에 날개 달기](http://www.creativeworksofknowledge.com/2015/07/29/aws-adding-swap-to-ec2-instance/)
