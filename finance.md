@@ -401,6 +401,8 @@ Finance
     * 2교시 실습: 종목 분석 HTML 보고서, 숫자 읽기 전 4가지 확인(기간·단위·범위·계산 기준), 뉴스 영향·기업 비교(삼성전자 vs SK하이닉스를 같은 기준으로), 연습용 가상 계좌 자산 상담(손익률과 자산 비중의 기준 금액 차이, 유지·추가 자금·비중 조정 비교—실제 주문은 하지 않음), 국내·미국 시장 마감 보고서와 예약(KST/ET 거래일·휴장일 확인, 미확인 값은 빈칸), 내 보고서 직접 점검. 현재는 웹 공개 자료 조사·분석·HTML 보고서, 외부 데이터·증권사 API 연동은 추후 검토
   * [goose-0.1.0.zip 통합 스킬 다운로드](https://stock.mo.ai.kr/downloads/goose-0.1.0.zip)
     * ZIP 구성: SKILL.md·DISTRIBUTION.json·agents/openai.yaml + workflows/ 하위 goose(총괄 지침·구스 에이전트)·stock-report(에이전트 팀·조사 계약·보고서 표준·HTML 렌더러 render_report.py·CSS·로고)·stock-analyst·peer-compare·earnings-review·event-impact·watchlist-review·fact-check(audit_report.py)·portfolio-review(portfolio_calc.py)·market-close(마감 템플릿·예약 지침) 11개 GUIDE
+  * [goose-money-plugins: 모두의 주식 · MoAI ATP | modu-ai](https://github.com/modu-ai/goose-money-plugins)
+    * 투자 지표 참고·자료 분석·근거 중심 보고서·전략 검증 지원을 목표로 개발 중인 읽기 전용 분석 플러그인(자동 실주문과 수익 보장 없음). 로컬 stdio 플러그인 설정, Goose와 전문가 워크플로 4종 스킬, TypeScript 리서치 라이브러리로 구성되며 사용 전 의존성 설치와 빌드가 필요
   * "황금알 낳는 AI 거위"—ChatGPT Skills(Business·Enterprise·Edu 계정, 스킬 페이지→컴퓨터에서 업로드)에 ZIP 하나를 설치하면 `/goose 삼성전자 종목을 분석해줘`처럼 목표만 말해도 Goose가 목적·맥락을 파악하고 필요하면 심층 인터뷰한 뒤 조사·분석·검토를 배정—공개 정보는 직접 조사, 사용자만 아는 맥락(목표·기간·현금 필요)은 질문, 검토 결과에 따라 반복. 서브 에이전트가 지원되면 역할별 에이전트 호출, 없으면 한 대화에서 순차 수행하며 실행 방식을 결과에 밝힘. 수동 업데이트, 마켓플레이스 불필요
 * [hometax-doum: 홈택스 세무 작업을 AI에게 말로 시키는 무료 스킬 6종 — 부가세·종합소득세·전자세금계산서 (Claude/Codex/Aside)](https://github.com/lbiz-partners/hometax-doum)
 * [InvestorClaw · GitLab](https://gitlab.com/argonautsystems/InvestorClaw)
