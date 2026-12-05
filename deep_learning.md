@@ -3293,6 +3293,11 @@ CVPR2016)
 * [OpenHiggsfield AI — Open-Source Alternative to Higgsfield AI](https://www.openhiggsfield.ai/)
   * [open-higgsfield: A studio for image and video generation — one prompt bar, each model's own settings, and every finished run in one gallery | wide-trace](https://github.com/wide-trace/open-higgsfield)
   * Higgsfield AI의 무료 오픈소스 대안—프롬프트 바 하나로 이미지 8종·비디오 30종, 38개 모델을 쓰는 생성 스튜디오(TypeScript, Next.js 16·React 19·Zustand). 모델별 고유 설정을 유지하고 완료된 모든 생성물을 한 갤러리에 모음, 스튜디오 구독·벤더 종속 없이 자기 플랫폼 키(`id:secret`)로 생성, 셀프호스팅 또는 설치 없는 호스팅판(openhiggsfield.ai, 스튜디오 자체는 무료)
+* [pi-H3: Video Generation in 2–4 Steps Without a VAE Decoder | Lakonik - Hugging Face](https://huggingface.co/Lakonik/pi-H3)
+  * [pi-H3: Video Generation in 2–4 Steps Without a VAE Decoder | Hansheng Chen](https://hanshengchen.com/blog/pi-h3/)
+  * [pi-H3 1.5 is out! The fastest MiniMax H3 video model now gets a quality update | Hansheng Chen](https://x.com/HanshengCh/status/2128325425235730776)
+    * 1.5는 이미지→영상 일관성을 주로 개선해 입력 이미지에서 벗어나는 현상을 줄였다는 공지
+  * MiniMax H3용 2스텝·4스텝 어댑터로, 오디오가 동기화된 영상을 생성. pi-Flow v2 소수 스텝 증류와, 마지막 스텝에서 영상 프레임을 직접 예측해 VAE 디코더를 건너뛰는 DWD(Decoding Without a Decoder)를 결합
 * [pixelle-video: 🚀 AI 全自动短视频引擎 | AI Fully Automated Short Video Engine | ath-maas](https://github.com/ath-maas/pixelle-video)
   * AI 완전 자동 쇼트폼 영상 생성 엔진
 * [ReCapture: Generative Video Camera Controls for User-Provided Videos using Masked Video Fine-Tuning](https://generative-video-camera-controls.github.io/)
