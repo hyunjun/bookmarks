@@ -2211,6 +2211,11 @@ Javascript
 * [dataflow: An experimental self-hosted Observable notebook editor, with support for FileAttachments, Secrets, custom standard libraries, and more!](https://github.com/asg017/dataflow)
   * [Introducing Dataflow, a self-hosted Observable Notebook Editor / Alex Garcia / Observable](https://observablehq.com/@asg017/introducing-dataflow)
 * day.js [Moment.js를 Day.js로 대체하기](https://john015.github.io/moment-js%EB%A5%BC-day-js%EB%A1%9C-%EB%8C%80%EC%B2%B4%ED%95%98%EA%B8%B0)
+* [deep-chat: Fully customizable AI chatbot component for your website](https://github.com/OvidijusParsiunas/deep-chat)
+  * [Deep Chat](https://deepchat.dev)
+  * [Deep Chat으로 구현하는 AI 채팅 인터페이스, 주요 기능부터 API 연동까지 | digitalbourgeois](https://digitalbourgeois.tistory.com/4828)
+    * 채팅 UI·메시지 처리·파일 전송·음성 입출력을 직접 만들 필요 없이 컴포넌트 하나로 제공한다는 점을 설명하고, 주요 기능과 설치, AI API 연동, 브라우저 내 모델 실행, 음성·카메라 기능을 다룸
+  * 웹사이트에 넣는 AI 채팅 컴포넌트. 어떤 API든 연결하거나 OpenAI·Claude 등 20개 넘는 AI API에 브라우저에서 직접 연결하고, 파일 송수신·웹캠 촬영·마이크 녹음·음성 대화와 Markdown 렌더링을 지원. 주요 UI 프레임워크에서 쓸 수 있고 브라우저에서 모델을 띄울 수도 있음
 * [Delivery and Shipping Tracking Service https://tracker.delivery/guide ](https://github.com/shlee322/delivery-tracker)
 * [dependency-cruiser: Validate and visualize dependencies. Your rules. JavaScript, TypeScript, CoffeeScript. ES6, CommonJS, AMD](https://github.com/sverweij/dependency-cruiser)
 * [detect-airpods: 🔊🔇 Detect AirPods on the Browser](https://github.com/junhoyeo/detect-airpods)
