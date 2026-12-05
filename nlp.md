@@ -7231,6 +7231,8 @@ NLP
   * [🗣️ tiny-voca: 거대 TTS 대신 18MB 모델을 CPU에서 돌리는 법 | fornewchallenge](https://fornewchallenge.tistory.com/1921)
     * 기존 TTS를 줄인 것이 아니라 처음부터 작게 학습한 모델이라는 점을 짚고, 설치→WAV 생성→ONNX 내보내기→한계 확인 순서의 에이전트용 지시문을 제공
   * 파형 생성기까지 18MB인 영어 TTS. 미국 영어 두 목소리(F2·M2)를 CPU·브라우저(PyTorch, ONNX Runtime, ONNX Runtime Web)에서 실행하고 README 기준 CPU 4스레드에서 실시간의 약 70배. 영어 전용이며 음성 복제 없음
+* [TontaubeV1.1-int4 | TontaubeAI · Hugging Face](https://huggingface.co/TontaubeAI/TontaubeV1.1-int4)
+  * TontaubeV1.1의 4비트 양자화판이자 Tontaube 추론 서버의 기본 모델로, 작은 GPU와 x86-64 Linux CPU에서도 실행. TontaubeV1.1은 음성 복제·장문 생성·저지연 스트리밍용 다국어 TTS(영어·독일어 중심, 스페인어·프랑스어·이탈리아어·네덜란드어·포르투갈어 지원)이고, 말 속도·쉼·억양·음높이·발음 선명도 슬라이더로 스타일을 조절. 전용 추론 서버가 필요
 * [Toolkits for robust speech processing](https://www.slideshare.net/ChangGiMoon/toolkits-for-robust-speech-processing)
 * [tts-bench: Speed and samples benchmark for all types of TTS models on Windows/Linux/Mac](https://github.com/5uck1ess/tts-bench)
   * [tts-bench - 로컬에서 TTS 모델 비교를 위한 벤치마크 | GeekNews](https://news.hada.io/topic?id=31283)
