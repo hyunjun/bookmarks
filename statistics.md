@@ -212,6 +212,8 @@ Statistics
 * [통계, t-test에 대해 알아보자(R)](https://brunch.co.kr/@jihoonleeh9l6/33)
 * [통계, paired t-test에 대해 알아보자(R)](https://brunch.co.kr/@jihoonleeh9l6/35)
 * [통계, ANOVA에 대해 알아보자(R)](https://brunch.co.kr/@jihoonleeh9l6/36)
+* [쉽게 설명한 머신러닝·딥러닝 확률·통계 핵심 9가지 - 멈춤보단 천천히라도 | webnautes](https://webnautes.com/%ec%89%bd%ea%b2%8c-%ec%84%a4%eb%aa%85%ed%95%9c-%eb%a8%b8%ec%8b%a0%eb%9f%ac%eb%8b%9d%c2%b7%eb%94%a5%eb%9f%ac%eb%8b%9d-%ed%99%95%eb%a5%a0%c2%b7%ed%86%b5%ea%b3%84-%ed%95%b5%ec%8b%ac-9%ea%b0%80%ec%a7%80/)
+  * AI가 불확실성을 표현하고, 학습하고, 평가하는 세 흐름에 필요한 확률·통계 개념 9가지를 일상 예시와 함께 정리한 입문 글. 모집단과 표본(표집 편향, i.i.d.), 확률변수와 확률분포부터 시작
 
 # Bayes
 * [쉽게 이해하는 베이즈 정리](http://blog.naver.com/anthouse28/221077405435)
