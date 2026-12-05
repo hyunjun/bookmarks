@@ -742,6 +742,10 @@
   * 처음부터 Rust로 만든 작은 브라우저 엔진—HTML·CSS·JavaScript·SVG·이미지를 PNG 또는 라이브 인터랙티브 창으로 렌더링. 약 73,000줄, 바이너리 ~12
 * [hyper - fast and safe HTTP for the Rust language](https://hyper.rs/)
 * [IRON - extensible web framework for rust](http://ironframework.io/)
+* [Laravel Rust: the full-stack Rust framework | Laravel](https://laravel.com/rust)
+  * [Laravel, Rust와 Go 기반 풀스택 웹 프레임워크 공개 | GeekNews](https://news.hada.io/topic?id=38289)
+    * Taylor Otwell이 Laravel Rust와 Laravel Go 첫 베타를 공개. PHP판의 설계 철학을 유지하되 각 언어의 타입 시스템과 실행 모델에 맞게 재설계했고, AI 코딩 에이전트 시대에 정적 타입과 컴파일러 검증이 중요해진다는 전망을 배경으로 제시. Rust판은 Axum + Tokio 기반 비동기 서버
+  * 처음부터 Rust로 작성한 풀스택 웹 프레임워크. 라우팅, 컴파일 타임에 검증되는 타입 모델과 쿼리, 마이그레이션, 인증, 큐, 재시작에도 이어지는 장기 워크플로, 스케줄링, 브로드캐스팅을 기본 제공하고 Inertia로 React·Vue·Svelte 페이지를 렌더링
 * [Rocket - a web framework for Rust that makes it simple to write fast, secure web applications without sacrificing flexibility, usability, or type safety](https://rocket.rs/)
   * [Rocket: Web Servers in Rust!. Welcome back to our series on building… | by James Bowen | Medium](https://medium.com/@james_32022/rocket-web-servers-in-rust-46d862bb3514)
 * [teo: Schema-driven web server framework](https://github.com/teodevgroup/teo)
