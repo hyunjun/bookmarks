@@ -2889,6 +2889,9 @@ App
 * [AVPress - an in-browser video compressor](https://avpress.zaps.dev/)
   * [AVPress - 인-브라우저 비디오 압축 도구 | GeekNews](https://news.hada.io/topic?id=4670)
 * [awesomevideoplayer.com](http://www.awesomevideoplayer.com/) multi screen 동시 조작 가능
+* [BananaV: A free and open-source video editor for Windows, macOS and Linux, written in Rust](https://github.com/acasoq-web/BananaV)
+  * [BananaV — Free and open-source video editor](https://bananav-editor.github.io/)
+  * 트랙 기반 타임라인의 비선형 영상 편집기. 미디어·이벤트·트랙·출력 각 단계에 효과를 걸고 엔벨로프·키프레임을 쓰며, 합성·오디오 믹싱·색 관리를 자체 구현. OpenFX·VST 3 호스트를 지원하고 0.4.0에서 명령줄과 AI 에이전트용 MCP 서버를 추가
 * [BlackHole: Route Audio Between Apps](https://existential.audio/blackhole/)
   * [맥 화면 녹화 소리 포함 시키는 방법 / Big Sur / M1](https://creavart.tistory.com/392)
 * [boltstream: Boltstream Live Video Streaming Website + Backend](https://github.com/benwilber/boltstream)
