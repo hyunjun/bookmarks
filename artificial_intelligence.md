@@ -2110,6 +2110,11 @@ Artificial Intelligence
 * [OpenApps: An open source environment for digital agents — Building Blocks for Computer-Use Agents Research | facebookresearch](https://github.com/facebookresearch/OpenApps)
   * [OpenApps docs](https://facebookresearch.github.io/OpenApps/)
   * 멀티모달 에이전트가 사람처럼 클릭·입력·스크롤로 앱을 쓰도록 평가·학습시키는 환경(ICLR Oral). 앱의 상태와 디자인을 설정으로 바꿔 앱마다 수천 가지 변형을 만들어 내므로 데이터가 사실상 무제한이고, Docker나 OS 에뮬레이터 없이 CPU 하나에서 도는 Python 기반이라 가벼우며, 앱 로직이 Python으로 투명하게 공개돼 과제 보상을 내부 상태 기준의 정답으로 매김. Hydra 설정으로 기기(휴대폰 등)·테마·레이아웃·콘텐츠를 바꿔 실행
+* [openbitfun: An open-source workspace for agent collaboration, cross-device remote control, and customization](https://github.com/openbitfun/openbitfun)
+  * [OpenBitFun — Open Agent System](https://openbitfun.com/)
+  * [OpenBitFun: AI 에이전트 작업 환경의 주요 기능과 아키텍처 및 활용 방안 | digitalbourgeois](https://digitalbourgeois.tistory.com/4819)
+    * 대화뿐 아니라 작업 계획·도구 실행·컨텍스트 관리·에이전트 협업·결과 통합을 한 환경에서 다루는 워크스페이스로 소개하고, 네 가지 Agent Harness 모드와 PC·모바일 간 원격 제어, Mini Apps를 설명
+  * Rust 에이전트 런타임과 데스크톱 앱을 결합한 에이전트 워크스페이스. 작업 방식에 따라 Minimal·Standard·Ultimate·Creative 네 모드를 고르고, 휴대폰·브라우저에서 원격 제어하며, Mini App으로 인터페이스와 기능을 확장
 * [OpenBot: Run a team of AI agents on your computer](https://openbot.run/)
   * [openbot: A local-first desktop workspace for persistent AI teammates. Run Codex, Claude, and Grok with dedicated workspaces, task queues, file sharing, browser control, and agent-to-agent collaboration | nightly-labs](https://github.com/nightly-labs/openbot)
   * [OpenBot: Free Desktop App for Persistent AI Agent Teams with Claude Code, OpenCode | AI Stack Engineer - YouTube](https://www.youtube.com/watch?v=luqFKMdbw3w)
@@ -6383,6 +6388,10 @@ Artificial Intelligence
 * [오픈AI 연구원은 에이전트에 하루 2400달러, 애플은 200달러로 깎았다…AI 값이 개발자 월급을 넘었나 | AI 뉴스 데일리](https://ailetter.ai.kr/ko/e/2026-11-22/ai-agent-cost-vs-salary)
   * "AI가 사람보다 비싸졌다"는 말을 숫자로 검증. OpenAI 연구 가속 보고서 기준 2026-10 연구원 한 명의 하루 에이전트 사용량은 API 정가 환산 중간값 2,400달러(상위 10%는 2만3,000달러)로 현금 급여의 약 두 배지만, 보상의 70~80%인 주식을 넣으면 총보상의 40~60%이고 정가 환산이라 실제 지출과 다름. Anthropic이 밝힌 Claude Code 기업 평균은 개발자당 하루 13달러(월 150~250달러)
   * 기업들은 한도부터 설정—애플 일부 엔지니어 하루 300→200달러, 테슬라 주당 200달러, 우버 코딩 도구 하나에 월 1,500달러, 메타 토큰 예산. Gartner의 "2028년 AI 코딩 비용이 개발자 급여 추월" 전망은 세계 평균 월 2,000달러 기준. 국내도 토큰 한도 초과로 업무 중단, 환율 탓 예산 초과 사례가 나오며 AI 핀옵스·토큰 게이트웨이 등장. 토큰 사용량과 생산성 사이의 직접 관계는 아직 확인되지 않음
+* [I've been working with software factories every day since I launched Gas Town on January 1st | Steve Yegge](https://x.com/Steve_Yegge/status/2127977854944288923)
+  * [1년간 시행착오 끝에 내 소프트웨어 공장이 마침내 순조롭게 돌아간다 | GeekNews](https://news.hada.io/topic?id=38300)
+  * 여섯 번째 소프트웨어 공장이 안정되자 남은 병목은 사람의 주의력이라는 글. 백로그에는 본인을 기다리는 작업만 수백 건 남았고, 그 종류는 직접 조작(IT/DevOps), 안목에 따른 판단, 되돌리기 어려운 행동의 승인
+  * 모델이 똑똑해질수록 스킬·머지 큐·티켓·배포 같은 공장 기계 장치는 시야에서 사라지고 대화와 방향 설정만 남아 공장이 '수행팀'으로 수렴한다고 전망. 에이전트끼리 소통하는 시대에는 자기 주의력을 지키고 상대가 감당할 속도로 조절해야 한다고 봄
 * [2603.21439 LLM-Powered Workflow Optimization for Multidisciplinary Software Development](https://arxiv.org/abs/2603.21439)
   * [AGI KR](https://www.facebook.com/groups/255834461424286?multi_permalinks=2911883062486066)
   * Volvo Group 사례: 그래프 기반 워크플로우 최적화로 API당 개발 시간 5시간→7분, 총 979시간 절감. F1 93.7%. FSE 2026 Industrial Track 채택
