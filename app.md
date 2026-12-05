@@ -2585,6 +2585,10 @@ App
 * Slate
   * [The Hacker’s Window Manager](https://usepanda.com/blog/slate-review/)
   * [A window management application (replacement for Divvy/SizeUp/ShiftIt)](https://github.com/jigish/slate)
+* [Superlogical](https://www.superlogical.com/)
+  * [Ghostty 팀의 새 터미널 Rex 1.0 — 꺼도 그대로, 원격 서버도 내 맥처럼 (Herdr와 차이·사용법) | 단테 - YouTube](https://www.youtube.com/watch?v=5IJyWhPFj-E)
+    * 터미널 앱 뒤에 서버를 둬서 앱을 꺼도 개발 서버·테스트가 계속 돌고, 다른 컴퓨터에 Rex 서버를 두면 한 앱에서 오가며 포트·파일을 로컬처럼 다룸. 칸마다 에이전트를 돌리며 상태를 보고 다른 칸에 명령을 보내는 사용법과 Ghostty·Herdr와의 차이를 시연
+  * 로컬 개발, 원격 접속, 코딩 에이전트, 백그라운드 작업 등 '모든 작업을 위한 멀티플렉서'를 만든다는 회사. 터미널 Rex를 정식 출시
 * [tea - The Homebrew replacement from the maker of Homebrew | Product Hunt](https://www.producthunt.com/posts/tea)
   * [the next-generation, cross‐platform package manager](https://tea.xyz/)
   * [teaxyz/cli: the next-generation, cross‐platform package manager](https://github.com/teaxyz/cli)
