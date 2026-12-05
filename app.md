@@ -3082,6 +3082,9 @@ App
 * [webreel: Record scripted browser demos as video](https://github.com/vercel-labs/webreel)
   * [브라우저 데모를 MP4 영상으로 자동 녹화하는 CLI 도구 | GeekNews](https://news.hada.io/topic?id=28335)
   * JSON 설정으로 클릭·타이핑·드래그 등 액션 정의, 헤드리스 Chrome이 ~60fps로 캡처 후 ffmpeg 인코딩. MP4, GIF, WebM 출력
+* [WeftCut: Free, open-source AI video editor for macOS, Windows and Linux — drive the whole timeline from any MCP client](https://github.com/WeftCut/WeftCut)
+  * [WeftCut — Open Source AI Video Editor for MCP Agents](https://weftcut.com)
+  * 로컬 MCP 서버로 트리밍·키프레임·자막·믹싱·내보내기 등 편집 도구를 모두 노출해 Claude·Codex·Cursor 같은 에이전트가 열려 있는 프로젝트의 타임라인을 직접 편집. AI 모델은 내장하지 않고, 에이전트 편집은 실행 취소 기록과 체크포인트에 남아 변경 구간을 diff로 확인하고 되돌릴 수 있음
 * [yoinks: yoink any video from your terminal. no shady ads | pablostanley](https://github.com/pablostanley/yoinks)
   * YouTube·X·Instagram·Threads·TikTok 등 1,800+ 사이트의 영상을 터미널에서 내려받는 CLI—URL을 붙이고 해상도(예상 파일 크기 표시) 또는 mp3 오디오만 고르면 끝, 가짜 다운로드 버튼·팝업·리다이렉트 없음. `npm i -g yoinks` 또는 `npx yoinks`(Node 18+), 첫 실행 시 yt-dlp 독립 바이너리를 `~/.yoinks/bin`에 받아 Python 불필요, ffmpeg는 PATH 또는 번들된 ffmpeg-static. Ink(터미널용 React) 풀스크린 UI로 키보드·마우스 모두 지원, 터미널 전경·배경색을 따르는 auto 테마, 결과는 `~/Downloads`. 로드맵: 피커를 건너뛰는 `--best`/`--mp3`, 출력 폴더, 플레이리스트, 클립보드 감지
 * [YoutubeCLI](https://github.com/icitry/YoutubeCLI)
@@ -3609,6 +3612,10 @@ App
 * [OfficerBreaker: OOXML password remover](https://github.com/nedlir/OfficerBreaker)
 * Powerpoint
   * [파워포인트 문서 편집 노가다를 위한 매크로 모음 (추가기능) : 클리앙](https://www.clien.net/service/board/pds/15995022)
+* [SignuDoc: Open-source document signature platform](https://github.com/NYLLON-SOFTWARE/SignuDoc)
+  * [조직 자체 인프라에서 운영하는 오픈소스 전자서명 플랫폼, SignuDoc | digitalbourgeois](https://digitalbourgeois.tistory.com/4824)
+    * PDF 파일은 Vercel Blob, 나머지 데이터는 Neon PostgreSQL에 두는 구조와 서명자·서명 순서 설정, 필드 종류, 계정 없이 링크로 서명하는 절차, PAdES 봉인과 해시 체인 기반 감사 이력, API·Webhook·임베디드 서명을 설명
+  * 조직의 Vercel 계정에 배포해 쓰는 전자서명 앱. PDF를 올려 필드를 배치하고 서명 링크를 보낸 뒤, 봉인된 서명본과 감사 인증서를 보관. DocuSign과 무관한 독립 프로젝트
 * [TreeSheets](http://strlen.com/treesheets/)
   * [TreeSheets Tutorial](http://strlen.com/treesheets/docs/tutorial.html)
   * [TreeSheets - 오픈소스 프리폼 데이터 오거나이저 | GeekNews](https://news.hada.io/topic?id=4501)
