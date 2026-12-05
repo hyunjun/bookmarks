@@ -6226,6 +6226,11 @@ NLP
   * LLM이 관계·속성을 자유롭게 만들게 두는 제약 없는 지식 그래프 구축은 "속성 폭발"로 이어져 작은 데이터셋에서도 정확도가 10% 아래로 떨어진다는 경험—①허용할 속성·관계를 처리 전에 모두 정의해 모델을 엄격히 제약하고 ②동적 쿼리 생성 대신 tool-calling으로 고정된 사전 정의 함수를 쓸 것. 성공한 온톨로지는 "전사 지식 그래프" 같은 범용 목표가 아니라 공급망 최적화·채용 목표·면접 준비·벤더 리스크 평가처럼 특정 비즈니스 질문을 푸는 것—난제는 기술이 아니라 전략이며 만들기 전에 정확히 어떤 질문에 답할지를 정해야 함
 * [Disease Ontology](http://www.disease-ontology.org/)
 * [distil-text2sql: Query your data in plain English with a fine-tuned Text2SQL model](https://github.com/distil-labs/distil-text2sql)
+* [nano-ontology: nano-onto — the action layer for AI agents](https://github.com/JayLZhou/nano-ontology)
+  * [nano-onto — the action layer for AI agents](https://jaylzhou.github.io/nano-ontology/)
+  * [AI 에이전트의 업무 실행을 통제하는 경량 온톨로지 프레임워크, nano-onto | digitalbourgeois](https://digitalbourgeois.tistory.com/4843)
+    * 지식 그래프가 객체와 관계만 표현하는 데 비해 액션·규칙·승인·권한·감사 로그까지 온톨로지에 함께 정의한다는 점을 설명하고, YAML 정의와 실행 구조, 권한·승인 관리, 에이전트 연동을 다룸
+  * AI 에이전트용 경량 Palantir식 온톨로지. 무엇이 존재하고 무엇이 어떤 규칙·승인 아래 일어날 수 있으며 누가 무엇을 볼 수 있는지를 YAML 파일 하나에 적으면, 모델 밖에서 이를 강제해 MCP를 쓰는 어떤 에이전트에도 적용. 규칙이 프롬프트가 아니라 엔진에 있어 모델이 말로 우회할 수 없음
 * [onto_builder: OntoBuilder — Build small, understandable ontologies from scratch or from data, then inspect, refine, and export them without needing to know OWL up front | iksunglee](https://github.com/iksunglee/onto_builder)
   * [AI를 조금 더 구조적으로, 실제 업무에 쓸 수 있게 만드는 방법을 고민하다가 간단한 Ontology Builder (Beta)를 만들어봤습니다 | 이익성](https://kr.linkedin.com/posts/iksunglee_%ED%95%9C%EA%B5%AD%EC%96%B4-ai%EB%A5%BC-%EC%A1%B0%EA%B8%88-%EB%8D%94-%EA%B5%AC%EC%A1%B0%EC%A0%81%EC%9C%BC%EB%A1%9C-%EC%8B%A4%EC%A0%9C-%EC%97%85%EB%AC%B4%EC%97%90-%EC%93%B8-%EC%88%98-%EC%9E%88%EA%B2%8C-%EB%A7%8C%EB%93%9C%EB%8A%94-%EB%B0%A9%EB%B2%95%EC%9D%84-activity-7446500288917757952-LoTT)
   * OWL을 먼저 몰라도 개념·속성·관계·인스턴스로 작은 온톨로지를 만들고 점검·다듬고 내보내는 Python 툴킷—CLI(`ontobuilder`)·Python API·Streamlit 시각 편집기, `.onto.yaml` 저장, YAML·JSON·프롬프트 텍스트·JSON-LD·Schema Card·OWL·Turtle 내보내기, 경량 추론·구조화 질의, CSV/JSON 구조에서 첫 초안을 뽑는 데이터→온톨로지 도우미, 선택적 AI 기능(인터뷰 모드·샘플 데이터 추론·라이브 워크스페이스). 개념과 관계를 정의해 AI가 그 구조를 이해·활용하게 하면 LLM 결과가 훨씬 일관되고 실제 워크플로에 쓰기 좋아진다는 취지의 초기 베타. `pip install ontobuilder`
@@ -7086,6 +7091,8 @@ NLP
 * [Mellotron: a multispeaker voice synthesis model based on Tacotron 2 GST that can make a voice emote and sing without emotive or singing training data](https://github.com/NVIDIA/mellotron)
 * [MeloTTS](https://github.com/myshell-ai/MeloTTS)
   * [TTS 라이브러리 MeloTTS로 한국어 음성 합성해보기](https://webnautes.com/tts-raibeureori-melottsro-hangugeo-eumseong-habseonghaebogi/)
+* [mimvox: Clone your own voice on your own computer: speak any text in 60+ languages and dub videos into another language in your voice](https://github.com/tarpetos/mimvox)
+  * 가진 녹음을 넣거나 안내 문장을 마이크로 읽어 자기 목소리 모델을 학습시키고, 입력한 글을 약 60개 언어로 그 목소리로 읽어 주는 데스크톱 앱. 영상을 다른 언어로 더빙하는 기능도 있으며, 녹음·모델·생성 음성이 모두 로컬에만 남음. 초기 버전이라 버그가 많을 수 있다고 README가 경고
 * [MockingBird: 🚀AI拟声: 5秒内克隆您的声音并生成任意语音内容 Clone a voice in 5 seconds to generate arbitrary speech in real-time](https://github.com/babysor/MockingBird)
 * [moonshine: Real-time on-device speech recognition](https://github.com/moonshine-ai/moonshine)
   * [Moonshine - 엣지 디바이스용 고속·고정확도 음성 인식 오픈소스 | GeekNews](https://news.hada.io/topic?id=27103)
