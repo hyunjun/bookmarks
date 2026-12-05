@@ -2959,6 +2959,9 @@ App
   * [간단한 이미지 하이라이터 | GeekNews](https://news.hada.io/topic?id=15221)
 * [Frigate NVR](https://frigate.video/)
   * [(EP.11) 남는 스마트폰으로 미니PC에 홈CCTV 만들기 (frigate 서버 구축방법) - YouTube](https://www.youtube.com/watch?v=pJ5dNEqv_vU)
+  * [frigate-hass-integration: Frigate integration for Home Assistant](https://github.com/blakeblackshear/frigate-hass-integration)
+    * [Home Assistant에서 Frigate 카메라와 객체 감지 기능 통합 관리하기 | digitalbourgeois](https://digitalbourgeois.tistory.com/4841)
+    * Frigate를 Home Assistant에 연결하는 통합 구성 요소. 썸네일이 있는 미디어 브라우저, FPS·감지 객체 센서, 실시간 영상·감지 스냅샷 카메라, 녹화·감지·스냅샷 스위치, 수동 이벤트·PTZ 제어 서비스를 제공하고 여러 Frigate 인스턴스를 지원. HACS로 설치하며 MQTT 통합이 먼저 설정돼 있어야 함
 * [Gfycat - 유튜브 영상·GIF 파일을 10분 1 크기로?](http://techholic.co.kr/archives/36747)
 * [hyperframes: Write HTML. Render video](https://github.com/heygen-com/hyperframes)
   * [HyperFrames - HTML로 비디오를 만드는 오픈소스 프레임워크 | GeekNews](https://news.hada.io/topic?id=28961)
