@@ -452,6 +452,9 @@ Android
   * [Compose Tab without Hilt. Migration Rule 4 : Compose Navigation… | by SeongUg Steve Jung | Jul, 2021 | Medium](https://jsuch2362.medium.com/compose-tab-without-hilt-34992f27ad4b)
   * [Google Developers Korea Blog: MAD Skills 시리즈 - Hilt를 소개합니다](https://developers-kr.googleblog.com/2021/10/introduction-to-hilt-in-the-mad-skills-series.html)
 * DeviceFarm/STF [코로나 시대 원격 QA! 오픈소스 디바이스팜 STF 도입기 - LINE ENGINEERING](https://engineering.linecorp.com/ko/blog/remote-qa-devicefarm-stf/)
+* [droidspaces-oss: A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty](https://github.com/ravindu644/droidspaces-oss)
+  * [Droidspaces: Linux containers on Android](https://www.droidspaces.org)
+  * 루팅한 Android 폰이나 Linux PC에서 전체 Linux 배포판을 컨테이너로 실행. 에뮬레이션·가상 머신 없이 호스트 커널 위에서 각 컨테이너가 자체 init(systemd 등)을 PID 1로 부팅하므로 chroot·PRoot와 다름. NAT 네트워킹, 폰에서 데스크톱 표시, 컨테이너 안 Docker·Podman을 지원하며 필요한 옵션으로 빌드된 커널이 있어야 함
 * [Flutter](flutter.md)
 * [Fresco - 페이스북이 만든 안드로이드 이미지 라이브러리](http://fresco.recrack.com/)
 * [fuel: The easiest HTTP networking library for Kotlin/Android](https://github.com/kittinunf/fuel)
