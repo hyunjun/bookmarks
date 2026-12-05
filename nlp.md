@@ -4777,6 +4777,8 @@ NLP
     * OpenRouter의 Fusion 소개. 여러 참여 모델의 출력을 판정 모델로 융합하는 단일 API 호출. DRACO 딥리서치 벤치마크 100개 과제에서, 저가 모델 패널을 융합한 결과가 GPT-5.5·Claude Opus 4.8을 능가—패널이 개별 모델을 일관되게 앞서고, 프런티어 패널은 프런티어를 넘어섬
   * [스트라이프가 오픈라우터를 인수한다고 합니다 — OpenRouter·Vercel AI Gateway·Cloudflare AI Gateway·LiteLLM 비교 | Minsub Youm | LinkedIn](https://www.linkedin.com/posts/minsub-youm-a45052335_github-berriailitellm-the-fastest-litest-share-7487023229388382208-9UR3/)
     * Stripe의 OpenRouter 인수 소식에 붙인 해설—400개+ 모델을 API 하나·결제 계정 하나로 잇는 'AI 멀티탭'으로 업무별 모델 교체, 같은 모델의 빠르거나 싼 공급사 우선, 장애 시 폴백. 크레딧 구매 수수료 5.5%·미사용 크레딧 365일 후 소멸, 요청 데이터는 저장 안 하지만 공급사 정책은 별도 확인. 선택 기준: Vercel 환경이면 Vercel AI Gateway, 인프라·캐싱·보안이면 Cloudflare AI Gateway, 자체 서버·데이터 통제권이면 LiteLLM, 폭넓은 모델·통합 결제면 OpenRouter
+* [openset-llm: Fast local LLM inference on plain CPUs. No GPU, 8 GB of RAM. OpenAI-compatible server](https://github.com/opensetlabs/openset-llm)
+  * GPU 없이 일반 CPU와 8GB 메모리에서 27B 모델(3진 가중치 Qwen3.8-27B)을 돌리는 로컬 추론 엔진. 행렬 곱 커널·디코딩·어텐션·캐시를 다시 작성했고 OpenAI 호환 서버를 제공. README 자체 측정으로 8 vCPU 머신에서 17~20 tok/s
 * [open-webui: User-friendly WebUI for LLMs (Formerly Ollama WebUI)](https://github.com/open-webui/open-webui)
   * [FREE Local LLMs on Apple Silicon | FAST! - YouTube](https://www.youtube.com/watch?v=bp2eev21Qfo)
   * [Open WebUI : 1. OpenWebUI 란? - YouTube](https://www.youtube.com/watch?v=Qk74tAvJNls)
