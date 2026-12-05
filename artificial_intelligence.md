@@ -2055,6 +2055,8 @@ Artificial Intelligence
 * [node-banana: Open node-based generative workflows](https://github.com/shrimbly/node-banana)
 * [Naia OS - Next AI Networks OS](https://naia.nextain.io/ko/blog/20260304-why-naia-os)
   * [naia-os](https://github.com/nextain/naia-os)
+  * [비트코인을 흔든 '리만 가설 증명' 이후 — 대표님 지시로 뜯어고친 나이아(Naia) 보안·PQC 구축기](https://www.naia.land/ko/blog/20261203-naia-security-pqc-journey)
+    * 보안을 네 층위(브라우저의 사용자 데이터, TLS·SSH 전송, naia-adk 코드와 에이전트 권한, 서버 자동 패치·일일 점검)로 나눠 점검한 개발 기록. 사용자 데이터는 브라우저 OPFS에 AES-256-GCM으로 저장하고, SSH·TLS 구간의 PQC 하이브리드 키 교환을 확인했으며, Node 24에서 ML-DSA-65·ML-KEM-768 동작을 테스트
   * 개인 AI 운영체제. 3D VRM 아바타, 다중 LLM 지원(Gemini/Claude/GPT/Ollama), 음성 합성, 70+ 스킬, Discord 통합, USB 부팅 지원. Tauri 데스크톱 앱
 * [Nono — Sandbox any AI agent in seconds, zero setup, zero latency](https://nono.sh/)
   * [nono](https://github.com/nolabs-ai/nono)
@@ -6568,6 +6570,8 @@ Artificial Intelligence
 * [bananalyzer: Open source AI Agent evaluation framework for web tasks 🐒🍌](https://github.com/reworkd/bananalyzer)
 * [Bytebot - Desktop agents that use computers like a human — at cloud scale](https://www.bytebot.ai/)
   * [bytebot: Bytebot is a self-hosted AI desktop agent that automates computer tasks through natural language commands, operating within a containerized Linux desktop environment](https://github.com/bytebot-ai/bytebot)
+  * [Bytebot: AI가 독립적인 가상 데스크톱을 활용해 업무를 자동화하는 오픈소스 AI 에이전트 | digitalbourgeois](https://digitalbourgeois.tistory.com/4817)
+    * 브라우저·API 중심 에이전트와 달리 Ubuntu 기반 가상 데스크톱에서 여러 앱과 로컬 파일을 다루는 점을 차별점으로 설명하고, 가상 데스크톱·AI 에이전트·작업 인터페이스·API 네 구성 요소를 소개
   * "자기 컴퓨터를 가진 AI"—작업을 설명하면 샌드박스된 리눅스 데스크톱 컨테이너를 새로 띄워 화면을 보고 클릭·타이핑으로 여러 앱을 가로질러 일을 끝내는 셀프호스트 데스크톱 에이전트
 * [CanIRun.ai — Check if your hardware can run AI models](https://www.canirun.ai/)
   * [CanIRun.ai | GeekNews](https://news.hada.io/topic?id=27483)
