@@ -1648,6 +1648,8 @@ Artificial Intelligence
       * [typesafe-computer-use(jev): TypeSafe 분류 모델 기반의 macOS 컴퓨터 자동화 | digitalbourgeois](https://digitalbourgeois.tistory.com/3808)
       * 영어로 적은 목표("techcrunch에 가서 다음 이벤트의 가장 싼 티켓 결제 페이지로")를 향해 Mac의 실제 마우스·키보드를 움직이는 컴퓨터 사용 루프(베타). 매 스텝 스크린샷을 프런티어 모델에 보내 계획을 기다리는 대신, macOS Vision OCR+접근성 트리로 화면을 결정론적으로 읽고 TypeSafe 결정 모델의 Choice(최대 255개 선택지, 확률 분포·보정된 신뢰도, 수백 ms, 출력 토큰 무료)로 다음 동작만 고름—"분류기는 고르고, 코드는 사실을 계산하고, 작성 모델은 자유 텍스트만 쓴다". 날짜 차이·포커스된 필드·현재 앱·URL·이미 시도한 동작은 코드가 상태로 계산해 넘기고, 텍스트 입력이나 화면 해석이 필요할 때만 Anthropic 등 작성 모델 호출
       * 같은 스크린샷·목표로 비교: 결정당 $0.0002 vs Claude Opus 5 $0.032(155배), 12스텝 작업 $0.003 vs $0.40~0.90, 모델 지연 0.13~0.38초 vs 5.2초. 단, 프런티어 모델이 픽셀에서 날짜를 읽어 비교하던 추론은 전부 결정론적 상태 계산으로 다시 만들어야 하는 대가. macOS 14+·Python 3.12+·uv, 화면 녹화·접근성 권한 필요, Windows는 실험적, 작성 모델은 LM Studio·Ollama 등 OpenAI 호환 엔드포인트로 교체 가능. 실제 입력 장치를 움직이니 dry run부터
+    * [Stop Paying LLM Prices for Yes-or-No Answers — Chinmay Goyal, Glean | AI Engineer - YouTube](https://www.youtube.com/watch?v=K5_ST-kMrvY)
+      * AI 제품의 단계 대부분은 생성이 아니라 쿼리 분류·전문가 라우팅·제안 순위·인용 검사 같은 한정된 결정이라며, Glean Assistant가 이를 Jev로 옮긴 사례를 발표. 발표자 설명으로 전문가 라우팅 지연 약 8배 감소, 보안 분류기 재현율 31.5%→90.2%. 결정 모델을 쓸 때의 기준으로 마무리
 * [Building AI Agents](https://docs.google.com/document/d/1Z5SX89FV6bTy2KKnGGb61xCcS9iPg_fv2USQYi4Wc3g/mobilebasic)
 * [buzz: A workspace where humans and agents build together, on a relay you own](https://github.com/block/buzz)
   * [Buzz](https://buzz.xyz/)
