@@ -5047,6 +5047,9 @@ NLP
 * [strata: Qwen3.8-Flash-Next on any consumer hardware: one-click install for Windows / Linux. Strata inference engine, OpenAI/Anthropic API on localhost, optional image input | niko1221](https://github.com/niko1221/strata)
   * [로컬 LLM 추론 쪽에서 흥미로운 프로젝트가 하나 등장했습니다. Strata라는 오픈소스 inference engine | 박정태 | LinkedIn](https://www.linkedin.com/posts/%EC%A0%95%ED%83%9C-%EB%B0%95-956aba256_%EB%A1%9C%EC%BB%AC-llm-%EC%B6%94%EB%A1%A0-%EC%AA%BD%EC%97%90%EC%84%9C-%ED%9D%A5%EB%AF%B8%EB%A1%9C%EC%9A%B4-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%EA%B0%80-%ED%95%98%EB%82%98-%EB%93%B1%EC%9E%A5%ED%96%88%EC%8A%B5%EB%8B%88%EB%8B%A4-strata%EB%9D%BC%EB%8A%94-share-7513104372701163520-0H2m/)
     * VRAM→RAM→SSD를 계층적으로 쓰는 메모리 관리로 12GB급 소비자 GPU에서 125B 모델 구동. 공개 벤치마크는 Qwen3.8-Flash-Next 125B 기준 RTX 5070 12GB 약 55~94 tok/s, RTX 5090 약 100~140 tok/s(포스트 표기). 로컬 추론에서 메모리의 경계가 VRAM 하나에서 시스템 전체(VRAM+RAM+SSD)로 확장되고 있다는 점이 핵심이라는 평
+  * [Strata 써보기(qwen4 35b a3b), 왜 AI model을 만들까? | greypencil](https://greypencil.tistory.com/310)
+    * 37GB짜리 Qwen4-35B-A3B Q4_K_M을 게임용 PC에서 Strata로 올려 보니 초당 2.7 토큰—실사용보다는 하드웨어가 부족할 때 답변 품질을 미리 시험하는 용도라는 평가
+    * 로컬 LLM에 주목하는 이유는 망분리 환경의 보안이지만 모델은 두뇌일 뿐이라 Open WebUI+Ollama만으로는 ChatGPT 같은 사내 시스템이 되지 않고, 데이터·에이전트를 자사가 직접 만들어야 한다는 주장. 각국이 모델을 만드는 이유로는 자율주행·국방·가전처럼 남의 것에 기댈 수 없는 장비용 경량 지능을 꼽음
   * 게이밍 PC(NVIDIA 12~24GB + RAM 64GB)에서 125B MoE 모델을 60~95 tok/s로 구동하는 원클릭 추론 엔진. localhost에 OpenAI/Anthropic 호환 API 제공, 이미지 입력 지원. C++
 * [Survival LLM: 인터넷 없이 작동하는 AI 어시스턴트](https://www.brangus.io/survival-llm)
   * [survival-llm: A free AI assistant and survival library that runs on your own computer, with no internet needed. Shows the source of every answer](https://github.com/anonnerdfrenzy/survival-llm)
