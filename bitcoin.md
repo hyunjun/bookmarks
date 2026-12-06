@@ -335,6 +335,8 @@ Bitcoin
 * [Polymarket](https://github.com/Polymarket/)
   * [Polymarket: 가격은 확률이다 - by Yongkyun (Daniel) Lee - 코드 포인터](https://substack.com/home/post/p-181028478)
 * [Orisi - an open source framework for Bitcoin smart contracts](http://orisi.org/about)
+* [PQSB: Practical Quantum Safe Bitcoin | EspressoSystems](https://github.com/EspressoSystems/PQSB)
+  * 논문 「Practical Quantum Safe Bitcoin」과 그 구현, 벤치마크 기록, 수학적 결과의 Lean 형식화를 담은 저장소. 레거시 Bitcoin Script에 의존하는 Legacy PQSB와 SegWit v0를 지원하는 SegWit PQSB 두 방식을 제시하고, 서명 시간 단축, 서명 시간과 위조 저항성 사이의 조절, 표준 릴레이 한도 안에서의 SegWit 호환을 개선점으로 듦
 * [Qeditas: A Formal Library as a Bitcoin Spin-Of](http://qeditas.org/qeditas.pdf)
 * [ScaleChain - A customizable blockchain implementation for private blockchains](https://github.com/ScaleChain/scalechain)
 * [The Graph](https://thegraph.com/)
