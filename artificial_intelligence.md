@@ -7353,6 +7353,8 @@ Artificial Intelligence
   * StackBlitz의 AI 풀스택 웹 개발 도구. 프롬프트로 앱 생성·실행·편집·배포까지 브라우저에서 원스톱 처리. WebContainers 기반
 * [Caveman: Lithic Token Compression](https://juliusbrussee.github.io/caveman/)
   * [caveman](https://github.com/JuliusBrussee/caveman)
+  * [🪨 Caveman 5: 답을 줄이는 대신 읽는 양을 줄인 이유 | fornewchallenge](https://fornewchallenge.tistory.com/1950)
+    * 답변을 짧게 하는 스킬에서 출발해, 5.0부터 에이전트가 읽는 도구 출력(로그·코드·JSON)을 줄이는 로컬 런타임으로 확장했다는 정리. 질문과 관련된 줄만 남기는 trim-2와 요청마다 모델·추론 강도를 고르는 Auto가 축이고, 사용자 프롬프트는 압축하지 않음. 자체 벤치마크에서 32개 작업 세션 비용 42.9% 절감
 * [Caret: Your New AI Companion : Adding Cursor's Flexibility to Cline's Transparency](https://github.com/aicoding-caret/caret)
   * [클라인 보다 싸다! 국산 AI바이브 코딩 툴 .. : 네이버블로그](https://blog.naver.com/fstory97/223938886463)
 * Claude Conway
@@ -7982,6 +7984,10 @@ Artificial Intelligence
   * [awesome-claude-code-subagents: A collection of 100+ specialized Claude Code subagents covering a wide range of development use cases | VoltAgent](https://github.com/VoltAgent/awesome-claude-code-subagents)
     * 10개 카테고리 161개+ Claude Code 서브에이전트 모음(VoltAgent). 제품·회사 홍보가 주목적인 PR은 받지 않고 벤더 중립 유지, 노출은 스폰서십으로만
   * [awesome-claude-skills: The awesome collection of Claude Skills and resources.](https://github.com/VoltAgent/awesome-claude-skills)
+  * [Awesome-Journal-Skills: Journal-specific Claude Code/Codex skill packs for AER, QJE, Nature, Cell & 200+ more](https://github.com/brycewang-stanford/Awesome-Journal-Skills)
+    * [학술 논문 투고 전 과정을 자동화하는 AI 스킬 모음, Awesome Journal Skills | digitalbourgeois](https://digitalbourgeois.tistory.com/4808)
+      * 범용 글쓰기 도구와 달리 학술지마다 다른 편집 방향·방법론·심사 문화를 개별 Skill Pack으로 담는다는 점을 설명. 연구 주제 선정부터 투고, 수정 대응까지 논문 생명주기를 지원
+    * Stanford REAP과 CoPaper.AI가 관리하는 학술지별 스킬 팩 모음. 각 학술지가 주제 적합성·식별 전략·표 규격·심사 답변에서 요구하는 바를 담고, 투고 전 실제 원고 파일을 대상으로 분량·익명성·필수 선언·인용 대응·도표 번호를 점검하는 예비 검사를 제공
   * [awesome-llm-skills: A curated list of awesome LLM and AI Agent Skills, resources and tools for customising AI Agent workflows - that works with Claude Code, Codex, Gemini CLI and your custom AI Agents](https://github.com/0xSojalSec/awesome-llm-skills)
     * Prat011/awesome-llm-skills의 포크. LLM 스킬(특정 작업을 반복 가능·표준화된 방식으로 수행하게 가르치는 워크플로)의 개념, 프로젝트(`.claude/skills/`)·사용자 수준 스킬 폴더 만드는 퀵스타트, 스킬 목록, Claude Code·Claude Desktop·Codex CLI·Gemini CLI·OpenCode·Qwen Code 플랫폼별 안내, 공식 문서·커뮤니티 리소스
   * [awesome-novel-studio: AI Web Novel Creation Harness — A Claude Code Plugin · GitHub](https://github.com/MJbae/awesome-novel-studio)
