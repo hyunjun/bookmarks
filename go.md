@@ -758,6 +758,9 @@ Go
 * [Glide - Package Management for Go](https://glide.sh/)
 * [glsnip: copy and paste across machines](https://github.com/bradwood/glsnip)
 * [gnostic: A compiler for APIs described by the OpenAPI Specification with plugins for code generation and other API support tasks](https://github.com/google/gnostic)
+* [go-anything: Rewrite your app in Go, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Rust, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift](https://github.com/boracomet/go-anything)
+  * [Go Anything](https://go-anything.com)
+  * rust-anything의 Go 포트. `record`로 원본을 실제 실행해 호출별 반환값·예외·출력을 기록하고, 기록된 모든 케이스 일치와 gofmt·`go vet`·`go test`·stub 검사 등을 통과해야 `gate`가 열림. CLI·서버는 Go 진입점이 미이식 부분을 원본에 넘기는 front-door 방식으로 단위별 이전하며 웹훅·메일·DB 같은 부수 효과도 대조. README는 아직 개발 중이며 전체 설계를 설명한 것이라고 밝힘
 * [GoArm](https://github.com/golang/go/wiki/GoArm)
 * [go-authentication-api: An authentication API developed in Go language](https://github.com/Edmartt/go-authentication-api)
 * [goawk: A POSIX-compliant AWK interpreter written in Go](https://github.com/benhoyt/goawk)
