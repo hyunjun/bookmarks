@@ -980,6 +980,9 @@ Interview
 * [System Design Simplified | Gaurav Sen](https://get.interviewready.io/)
 * [Low Level Design - Machin Coding | Subhahu jain](https://lldcoding.com)
 * [talview.com](https://www.talview.com/)
+* [Tech-OA-Interview-Questions: Daily updated list of Tech Company OAs and Interview Problems](https://github.com/perixtar/Tech-OA-Interview-Questions)
+  * [Interview Problem Bank | FastPrep](https://www.fastprep.io/problems)
+  * 테크 기업의 온라인 코딩 테스트(OA)와 면접 문제를 회사별로 모아 계속 갱신하는 목록. 2026·2027년 문제를 Amazon, Google, Anthropic, Databricks 등 수백 개 회사 이름별로 정리
 * [testdome.com](https://www.testdome.com/)
 * [topcoder](http://www.topcoder.com/)
 * [uva.onlinejudge.org](https://uva.onlinejudge.org/)
