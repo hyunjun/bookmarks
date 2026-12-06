@@ -4707,6 +4707,13 @@ NLP
 * [mistral-community/pixtral-12b-240910 · Hugging Face](https://huggingface.co/mistral-community/pixtral-12b-240910)
   * [Mistral releases Pixtral 12B, its first multimodal model | TechCrunch](https://techcrunch.com/2024/09/11/mistral-releases-pixtral-its-first-multimodal-model/)
     * [Mistral, 첫 멀티모달 모델 Pixtral 12B 공개 | GeekNews](https://news.hada.io/topic?id=16747)
+* [mistral-multimodal-embed: Mistral Multimodal Embed - Clipstral - OSS Release | mistral](https://github.com/mistral/mistral-multimodal-embed)
+  * [Clipstral: Image, Video, and Multilingual Text Embedder](https://arxiv.org/html/2611.40240v1)
+  * [Mistral Multimodal Embed, aka Clipstral | Mistral](https://mistral.ai/news/mistral-multimodal-embed/)
+  * [🔍 Clipstral: 캡션 없는 사진 더미에서 문장 하나로 장면을 찾는 방법](https://fornewchallenge.tistory.com/1946)
+    * 공개 수치 정리와 무료 Colab(CPU) 실행 기록. 한국어 질의 3개와 예제 사진 2장의 유사도 행렬에서 정답 질의가 각각 1위(0.19~0.21)였고, 같은 종류끼리(사진↔사진, 문장↔문장)는 기준선이 0.6대로 높아 절대값만으로 판정할 수 없다는 점, 가중치 저장소 이름 끝의 `-1B`를 빼면 내려받기가 실패한다는 점을 짚음
+  * 이미지·영상·다국어 텍스트를 하나의 1,024차원 공간에 임베딩하는 1.24B 오픈웨이트 듀얼 인코더. 이미지는 원본 해상도·비율 그대로, 영상은 프레임별 ViT 뒤에 가벼운 시공간 인코더를 얹어 처리하고 텍스트는 길이 제한 없음. 검색·제로샷 분류·중복 제거에 사용
+  * 자체 평가(37개 벤치마크, 4B 이하 공개 인코더 13종 비교)에서 이미지·영상 검색 1위, 분류는 1.7~2배 큰 모델에 이어 2위라고 밝힘. 고해상도 이미지의 작은 세부를 묻는 제로샷 벤치마크 V*-classification도 함께 공개
 * [Mistral Small 3 | Mistral AI](https://mistral.ai/en/news/mistral-small-3)
   * [🔓Mistral Small 3: GPT-4o-mini를 대체할 오픈소스 언어 모델](https://fornewchallenge.tistory.com/entry/%F0%9F%94%93Mistral-Small-3-GPT-4o-mini%EB%A5%BC-%EB%8C%80%EC%B2%B4%ED%95%A0-%EC%98%A4%ED%94%88%EC%86%8C%EC%8A%A4-%EC%96%B8%EC%96%B4-%EB%AA%A8%EB%8D%B8)
 * [MLC LLM | Home](https://mlc.ai/mlc-llm/)
