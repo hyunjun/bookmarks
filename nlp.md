@@ -6232,6 +6232,12 @@ NLP
 * [251227_AI인터시스브랜드(온톨로지논문)](https://aibread.notion.site/251227_AI-2d58d9a8b46080089449e1fc48b42fff)
 * [Unconstrained Agent Ontologies Considered Harmful | Sigrid Jin](https://www.linkedin.com/pulse/unconstrained-agent-ontologies-considered-harmful-sigrid-jin-rpdzc)
   * LLM이 관계·속성을 자유롭게 만들게 두는 제약 없는 지식 그래프 구축은 "속성 폭발"로 이어져 작은 데이터셋에서도 정확도가 10% 아래로 떨어진다는 경험—①허용할 속성·관계를 처리 전에 모두 정의해 모델을 엄격히 제약하고 ②동적 쿼리 생성 대신 tool-calling으로 고정된 사전 정의 함수를 쓸 것. 성공한 온톨로지는 "전사 지식 그래프" 같은 범용 목표가 아니라 공급망 최적화·채용 목표·면접 준비·벤더 리스크 평가처럼 특정 비즈니스 질문을 푸는 것—난제는 기술이 아니라 전략이며 만들기 전에 정확히 어떤 질문에 답할지를 정해야 함
+* [온톨로지, 어디서부터 배워야 할까? | 판다스 스튜디오 - YouTube](https://www.youtube.com/playlist?list=PLD9lVvB6aFH0)
+  * [온톨로지와 지식 그래프 — 의미 모델링에서 운영·GraphRAG까지 - WikiDocs](https://wikidocs.net/book/20789)
+    * OWL 추론(의미)과 SHACL 검증(데이터 품질)의 경계를 익히는 것을 목표로, VIP 고객 조회라는 한 사례를 12개 장 내내 확장. 의미 모델링 → 추론·검증 → RDF 변환과 저장소 → Neo4j 운영과 GraphRAG 인계 순으로 구성되고, 서버 없이 rdflib·owlrl·pySHACL만으로 전 과정을 재현 가능
+  * [ontology-basic: 온톨로지 기초 — 실습 파일 | pandas-studio](https://github.com/pandas-studio/ontology-basic)
+    * 시리즈의 실습 노트북과 데이터. 교통 운행 기록(가상 데이터)을 RDF 트리플로 바꾸고, SPARQL로 질의하고, RDFS·OWL로 추론하고, SHACL로 검증하는 다섯 파트
+  * W3C 표준(RDF, SPARQL, RDFS, OWL, SHACL)을 바탕으로 표 데이터를 지식 그래프로 바꾸고 검증하는 과정을 다루는 다섯 파트 입문 시리즈. 이론 편과 파이썬 실습 편으로 구성
 * [Disease Ontology](http://www.disease-ontology.org/)
 * [distil-text2sql: Query your data in plain English with a fine-tuned Text2SQL model](https://github.com/distil-labs/distil-text2sql)
 * [nano-ontology: nano-onto — the action layer for AI agents](https://github.com/JayLZhou/nano-ontology)
