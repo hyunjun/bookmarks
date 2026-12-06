@@ -380,6 +380,9 @@ Network
 * [lcl.host](https://lcl.host/)
   * [anchor.dev/blog/introducing-lcl-host](https://anchor.dev/blog/introducing-lcl-host)
   * [Lcl.host: 로컬 개발 환경에서 빠르고 쉬운 HTTPS 구현 | GeekNews](https://news.hada.io/topic?id=13921)
+* [quantumcheck: Is your website quantum-ready? Scanner that checks if a domain supports post-quantum TLS key exchange](https://github.com/Dj-Shortcut/quantumcheck)
+  * [QuantumCheck: is je website quantum-ready?](https://quantumcheck.shortcut-computerguy.workers.dev)
+  * 도메인의 443 포트에 실제 TLS 핸드셰이크를 걸어 양자내성 하이브리드 키 교환(X25519MLKEM768 등) 지원 여부, 브라우저형 클라이언트가 PQ와 기존 그룹을 함께 제시할 때 서버가 고르는 그룹, 인증서 정보를 확인하고 ready·partial·not_ready로 판정
 
 # IP address
 * ifconfig.co [What is my IP address? — ifconfig.co](https://ifconfig.co/)
