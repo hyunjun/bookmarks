@@ -4965,6 +4965,8 @@ NLP
     * [Alibaba Models - Intelligence, Performance & Price Comparison | Artificial Analysis](https://artificialanalysis.ai/models/creators/alibaba)
     * [알리바바, 오픈웨이트 '큐웬4-35B-A3B' 공개… 토큰당 30억 활성으로 100만 문맥·영상 처리 | AI투데이](https://www.ai-today.kr/20261205007/)
       * Qwen4 시리즈의 첫 오픈웨이트 모델이라는 점과 구조·생태계 지원을 정리. 성능은 Qwen 자체 차트와 독립 평가가 갈리고, 기본 설정에서 추론이 길고 한자가 섞인다는 지적, 4비트 양자화본도 16GB 노트북에서는 돌지 않는다는 점을 함께 전함
+    * [Hika Maeng - 음 qwen4 35b 말인데...굉장히 쓸만함 충격적일 정도로 | Facebook](https://www.facebook.com/hika00/posts/pfbid036KR8QPF5GgGTSX8uXmqqAvsqmhx1BiHJEM72yXaWhjomj1ggjVMuLJZjX7keiNcil)
+      * 직접 써 본 평가. Qwen4는 선형 3 + 어텐션 1 구조는 유지하되 어텐션을 중요한 토큰만 고르는 희소 어텐션(SA)으로 바꿨고, 그 덕에 저사양 노트북에서도 속도가 나오고, 1M 컨텍스트에서 품질이 유지되며, KV 캐시가 줄어든다고 설명. 글쓴이 체감으로 100B 이하 모델 중 처음으로 코딩에 쓸 만하다는 평
     * Qwen4 오픈 모델 시리즈의 35B(토큰당 3B 활성) 멀티모달 MoE 모델. 선형 어텐션(Gated DeltaNet)과 희소 어텐션(QSA)을 섞은 구조로 긴 시퀀스에서 캐시 사용을 줄여 100만 토큰 컨텍스트를 지원하고, n-gram 임베딩을 더함. 장기 에이전트 작업과 토큰 효율 개선을 내세움
   * [Qwen-AgentWorld: Language World Models for General Agents](https://qwen.ai/blog?id=qwen-agentworld)
     * [Qwen-AgentWorld: 언어 모델이 환경을 이해하고 예측하는 새로운 접근 | digitalbourgeois](https://digitalbourgeois.tistory.com/3297)
@@ -6815,6 +6817,14 @@ NLP
     * [Introducing speech-to-text, text-to-speech, and more for 1,100+ languages](https://ai.facebook.com/blog/multilingual-model-speech-recognition/)
       * [Meta, 1100개 이상의 언어에 대한 음성-텍스트, 텍스트-음성 변환 모델 MMS(Massively Multilingual Speech) 공개 - 읽을거리&정보공유 - 파이토치 한국 사용자 모임](https://discuss.pytorch.kr/t/meta-1100-mms-massively-multilingual-speech/1618/1)
 * [gtbot - 구글 번역 API를 이용한 슬랙 번역 봇입니다](https://github.com/qodot/gtbot)
+* [Hy-MT3: Hy multilingual translation model family | tencent](https://huggingface.co/collections/tencent/hy-mt3)
+  * [Hy-MT3: More Accurate, Robust and Practical Multilingual Translation Models in the Wild](https://arxiv.org/html/2611.27673v2)
+  * [Hy-MT3 | Tencent-Hunyuan](https://github.com/Tencent-Hunyuan/Hy-MT3)
+  * [Hy-MT3: I Tested 102 Languages Locally with llama.cpp | Fahd Mirza - YouTube](https://www.youtube.com/watch?v=wNXzLh6LVDM)
+    * Hy-MT3-30B-A3B-GGUF를 llama.cpp로 띄워 속어·관용구, 깨진 OCR 텍스트, 게임 플레이스홀더, 브랜드명, 힌디어 지시문, 문맥·개인화 번역을 차례로 시험
+  * [🌏 Hy-MT3: 19.5GB를 내려받기 전에 웹에서 먼저 시험해 보는 이유](https://fornewchallenge.tistory.com/1924)
+    * 30B-A3B GGUF(IQ2 13.1GB·Q4_K_M 19.5GB·Q8_0 32.8GB)를 받기 전에 텐센트 AI Studio 웹 채팅에서 기본 번역·용어집·JSON 구조 보존·문맥 번역 네 건을 시험한 기록. 활성 3B여도 30B 가중치 전체를 메모리에 올려야 하고, llama.cpp는 `--jinja` 없이는 채팅 템플릿이 적용되지 않으며, 공식 점수는 텐센트 자체 도구 TransRubric 채점이라 독립 검증이 아니라는 점을 짚음
+  * 텐센트 Hunyuan의 3세대 다국어 번역 모델군(1.8B·7B·30B-A3B MoE). 논문에 따르면 Hy-MT2 대비 실사용 데이터에서 오역 43%·누락/첨가 74%·지시 준수 오류 40% 감소, 지원 언어는 38개에서 102개로 확대. 게임 현지화(왕자영요 팀 데이터·평가 체계)와 OCR 오류에 강한 이미지 번역에 맞춰 최적화했고, 루브릭 기반 번역 자동 평가 도구 TransRubric도 함께 공개
 * Interpretab [Chrome 확장 Interpretab 공개 — Gemini Live API 실시간 번역·자막 | Kazunori Sato](https://x.com/kazunori_279/status/2091334208719556749)
   * 브라우저 탭이 재생하는 음성이나 마이크 음성을 Gemini Live API로 실시간 번역해 읽어주고 자막 표시. 인터넷 동영상·방송·팟캐스트·온라인 미팅을 70개+ 언어로 듣고 읽기
 * [Kagi Translate - Kagi 검색엔진이 제공하는 번역 서비스 | GeekNews](https://news.hada.io/topic?id=17663)
