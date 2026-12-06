@@ -6024,6 +6024,10 @@ Artificial Intelligence
 * [METATRON: AI-powered penetration testing assistant using local LLM on linux (Parrot OS) · GitHub](https://github.com/sooryathejas/METATRON)
 * [Nexus: Structural verification system for AI agent commands](https://github.com/Mephisto1122/Nexus)
   * AI 에이전트 명령 실행 전 데이터 흐름 구조 분석으로 차단/경고 결정. 192개 도구 행동 DB, 1ms 이하 검사, Python 무의존성. Claude Code/OpenClaw/Codex CLI 지원
+* [NightFalcon: Agentic security review for Claude Code, Codex, and Cursor, with evidence-backed findings, adversarial validation, proof-of-concept testing, and actionable reports | intuit](https://github.com/intuit/NightFalcon)
+  * ["AI가 기업 소프트웨어 보안 취약점 찾아내고 교차 검증"…오픈AI·인튜이트, ‘나이트팔콘’ 오픈소스 공개 | 인공지능신문](https://www.aitimes.kr/news/articleView.html?idxno=43044)
+    * OpenAI와 Intuit가 공동 개발해 공개. 서비스·데이터·업무 흐름을 코드 그래프로 엮고 기업의 보안 정책·권한 규칙을 받아 여러 저장소에 걸친 비즈니스 로직 결함을 찾으며, 심각도 높은 건은 별도 에이전트가 반박하는 적대적 검토를 거침. Intuit 자체 운영에서 탐지 사례의 87%가 실제 취약점으로 확인됐다고 밝혔으나 전체 탐지율을 뜻하는 수치는 아님
+  * 9단계 강제 워크플로(초기화·클론→범위·인벤토리→데이터 흐름 추적→식별·P0~P4 등급→블라인드 Devil's Advocate 검토→의존성 권고 확인→PoC 생성과 블라인드 리뷰 2인→저장소별 보고서→통합 경영 보고서)를 오케스트레이터가 단계마다 게이트 검사로 진행. 결과는 Markdown·JSON·SARIF·HTML과 PoC 스크립트로 남고, 조직 정책 컨텍스트를 선택적으로 주입 가능
 * [onecli: Secret management gateway for AI agent security](https://github.com/onecli/onecli)
   * [AI 에이전트 보안을 위한 비밀 관리 게이트웨이, OneCLI 기술 정리](https://digitalbourgeois.tistory.com/2916)
 * [OpenShell: the safe, private runtime for autonomous AI agents | NVIDIA](https://github.com/NVIDIA/OpenShell)
@@ -7913,6 +7917,8 @@ Artificial Intelligence
     * [Claude Code로 반복 업무를 자동화하는 워크플로 5가지 | 이상선](https://www.linkedin.com/posts/soulai_claude-claudecode-aisuyrbvupi-share-7530485231003566081-Yscw/)
       * CLAUDE.md는 색인처럼 가볍게 두고 주제별 파일로 맥락을 분리, 3단계 이상 작업은 계획부터, 성공한 작업은 사후에 스킬·슬래시 명령으로 추출
     * 맥락 파일 만들기, SOP와 목표 기반 지시의 구분, 플랜 모드, 목표 프롬프트의 7요소, 재사용 스킬화까지 Claude Code 활용 순서를 안내
+  * [비개발자의 클로드 코드 앱 개발, 그때보다 쉬워진 4가지 | 요즘IT](https://yozm.wishket.com/magazine/detail/4061)
+    * 두 번째 앱(마이 테이스팅)을 만들 때와 비교해 쉬워진 점 정리. ①외부 서비스 CLI 연동—시크릿 키 발급까지 클로드 코드가 브라우저로 직접 진행 ②브라우저 연동—Playwright 대신 Claude in Chrome ③에이전트—필요 여부와 독립·병렬 실행을 스스로 판단 ④검토—HTML 문서 대신 아티팩트로 설명과 UI 예시 확인
   * [3dviz-pro-max: Agent skill for creative 3D visualization: turn an idea into a Three.js/Blender scene worth exploring](https://github.com/viettranx/3dviz-pro-max)
     * [3Dviz Pro Max — Turn an idea into a 3D scene worth exploring](https://3dviz.dev)
     * 한 문장의 아이디어를 탐색할 수 있는 3D 장면으로 만드는 에이전트 스킬—세계의 형태와 규칙을 잡고 상호작용을 넣은 뒤 실제 화면에 나온 결과를 확인하는 10단계 작업 흐름. 검색 가능한 레시피·지식 카탈로그, 실행 가능한 Three.js 템플릿·키트, 에이전트가 렌더링한 프레임을 직접 살펴보게 하는 캡처 도구 포함. 렌더러 선택이나 명세 작성 없이 기존 프로젝트 스택에 맞춰 시작
