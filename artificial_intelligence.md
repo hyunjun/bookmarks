@@ -6022,6 +6022,10 @@ Artificial Intelligence
   * [medusa](https://github.com/Pantheon-Security/medusa)
   * AI-first 보안 스캐너. 78개 분석기, 9,600+ 탐지 규칙. 프롬프트 인젝션, MCP 취약점, RAG 포이즈닝, 에이전트 공격 탐지. 오픈소스
 * [METATRON: AI-powered penetration testing assistant using local LLM on linux (Parrot OS) · GitHub](https://github.com/sooryathejas/METATRON)
+* [MINE: A Training-Free Defense against Indirect Prompt Injection via Mutual Information and Embedding Variance](https://arxiv.org/html/2611.34188v1)
+  * [RAG 환경의 간접 프롬프트 주입을 방어하는 새로운 접근법, MINE 기술 분석](https://digitalbourgeois.tistory.com/4835)
+  * Qualcomm AI Research. 공격을 탐지하는 대신 질의와의 관련성을 최대화해 RAG의 간접 프롬프트 주입을 막는 학습 불필요 필터—검색 문맥을 문장 단위 span으로 나눠 임베딩하고, 질의와의 상호 정보량은 크고 임베딩 분산은 작은 부분집합을 골라 상위 k개만 LLM에 전달. 추가 LLM 호출이 없고 질의 조건부 리랭커 역할도 겸함
+  * 논문 실험(Llama-3.1-70B, Inj-SQuAD)에서 정적 공격 5종 평균 정확도 91.93%·공격 성공률 0.55%, 적응형 공격에서는 85.45%·4.76%, 긴 문맥에서는 65.13%·23.20%. 평균 4,032단어 문맥의 벤치마크 LC-Inj-SQuAD도 함께 제안하고 에이전트 도구 호출(InjecAgent)로도 평가
 * [Nexus: Structural verification system for AI agent commands](https://github.com/Mephisto1122/Nexus)
   * AI 에이전트 명령 실행 전 데이터 흐름 구조 분석으로 차단/경고 결정. 192개 도구 행동 DB, 1ms 이하 검사, Python 무의존성. Claude Code/OpenClaw/Codex CLI 지원
 * [NightFalcon: Agentic security review for Claude Code, Codex, and Cursor, with evidence-backed findings, adversarial validation, proof-of-concept testing, and actionable reports | intuit](https://github.com/intuit/NightFalcon)
