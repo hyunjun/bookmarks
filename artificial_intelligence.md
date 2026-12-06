@@ -6761,6 +6761,8 @@ Artificial Intelligence
 * [IsolatedTester: AI-powered isolated app testing for macOS. Launch apps on virtual displays, control them with vision LLMs, and integrate with any code editor via MCP or REST API | AgewellEPM](https://github.com/AgewellEPM/IsolatedTester)
   * 비공개 CoreGraphics API로 보이지 않는 가상 디스플레이를 만들어 .app을 그 위에서 실행하고, Claude·GPT·Claude Code CLI가 스크린샷→추론→행동 루프로 UI를 조작해 동작을 검증하는 macOS 앱 테스트 도구. 실제 화면은 건드리지 않음. CGEvent로 입력 합성, ScreenCaptureKit로 캡처
   * `./install.sh` 한 번으로 MCP 서버를 Claude Code에 등록하고 `/test-app`·`/test-screenshot`·`/test-elements`·`/test-cleanup` 슬래시 명령 제공(화면 기록·손쉬운 사용 권한 필요). CLI·HTTP REST로도 사용
+* [Juice - Juice-1 is a new kind of LLM trained to behave and reason as a designer](https://tryjuice.ai/)
+  * 스스로를 최초의 Design Taste Model이라고 소개—일반 LLM처럼 디자인을 생성만 하는 것이 아니라 디자이너처럼 판단하고 작업하도록 학습했다고 함. Juice 측 벤치마크에서는 Opus·Fable·Astra·Gemini 4 같은 최상위 모델보다 디자인 작업 성능이 좋았다고 주장. 사이트 첫 화면은 juice-1에 준 프롬프트(랜딩 페이지·대시보드·iOS 앱 등)와 결과를 모은 갤러리
 * [Keploy | Open Source AI-Powered API, Integration, Unit Testing Agent for Developers](https://keploy.io/)
   * [keploy: API, Integration, E2E Testing Agent for Developers that actually work. Generate tests, mocks/stubs for your APIs!](https://github.com/keploy/keploy)
   * [AI 시대 개발자를 위한 필수 테스트 도구, Keploy 완전 정복](https://digitalbourgeois.tistory.com/1964)
@@ -6865,6 +6867,9 @@ Artificial Intelligence
 * [openchrome: Open-source browser automation MCP server for AI agents via CDP](https://github.com/shaun0927/openchrome)
   * [openchrome | GeekNews](https://news.hada.io/topic?id=27072)
   * 45개 도구, 20+ 병렬 작업, 세션 지속성 지원. AI 에이전트가 실제 Chrome 인스턴스 제어
+* [open-design: The 1st Collaborative AI Design Agent Workspace. Local-first and open source | nexu-io](https://github.com/nexu-io/open-design)
+  * [OpenDesign — Best Open Source Claude Design Alternative](https://open-design.ai)
+  * 브리프를 주면 자신의 코딩 에이전트나 OpenDesign Cloud가 디자인 시스템을 따르는 프로토타입을 만들고, 팀이 공유·피드백하면 같은 프로젝트에서 에이전트가 다듬는 디자인 워크스페이스. 프로토타입·슬라이드·이미지·영상을 다루며 스킬·디자인 템플릿·디자인 시스템·플러그인을 열어 보고 고쳐 쓸 수 있음
 * [open-notebook: An Open Source implementation of Notebook LM with more flexibility and features](https://github.com/lfnovo/open-notebook)
   * [What is Open Notebook? | Open Notebook](https://www.open-notebook.ai/)
   * [이상선 - 오픈소스 버전 NotebookLM 등장 — 학습과 연구를 위한 ‘Open Notebook’ 공개 Open... | Facebook](https://www.facebook.com/lsszz1/posts/pfbid02oWhkbPNGiszZhNRxvty8LfGPpu6PNRF6jR4xrc95RJZiAaC9fjK7YhByF611DvMl)
