@@ -156,6 +156,9 @@
 * [openpanel: All the goodies from both Mixpanel and Plausible combined into one tool](https://github.com/Openpanel-dev/openpanel)
   * [An open-source alternative to Mixpanel | Openpanel.dev](https://openpanel.dev/)
   * [OpenPanel - 오픈소스 Mixpanel 대체제 | GeekNews](https://news.hada.io/topic?id=15049)
+* [rybbit: Open-source and privacy-friendly alternative to Google Analytics](https://github.com/rybbit-io/rybbit)
+  * [Rybbit - Cookieless Google Analytics Replacement](https://rybbit.com)
+  * 오픈소스 웹·제품 분석 도구. 세션·순 사용자·페이지뷰·이탈률 같은 기본 지표에 세션 리플레이, 목표·리텐션·사용자 여정·퍼널 대시보드, 커스텀 이벤트를 제공하고 쿠키를 쓰지 않음. 호스팅 서비스로 쓰거나 자체 서버에 설치
 * [The Simple Guide to Building a Martech Stack](https://ahrefs.com/blog/martech-stack/)
   * [MarTech 스택 만들기 가이드 | GeekNews](https://news.hada.io/topic?id=6096)
 * Similarweb [Website Traffic - Check and Analyze Any Website | Similarweb](https://www.similarweb.com/)
