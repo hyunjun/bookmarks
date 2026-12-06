@@ -9769,6 +9769,9 @@ Artificial Intelligence
     * 설치부터 실전까지 19분—에이전트 여러 개를 '동시에 돌리는 것'과 '감독하는 것'의 차이, 오케스트레이션 필수 세팅 2가지, 복잡한 절차를 문장 하나로 줄이는 법
   * [그래프 엔지니어링? Orca orchestration 하나로 끝납니다. | 찐AI - YouTube](https://www.youtube.com/watch?v=-pk2umNC-18)
     * 19분—여러 에이전트 간 의존 관계가 있는 작업 흐름(그래프 엔지니어링)을 Orca 오케스트레이션으로 처리하는 데모
+  * [고영혁 - 에이전트 출력 스크롤 지옥의 근본 해법: 문서 산출물에 리뷰 메모를 달아 협업하기, Orca 문서 뷰어 | Facebook](https://www.facebook.com/Dylan.Y.Ko/posts/pfbid02CRNHYTEoYoFYyyCwjvgh5FXH52eaLjtKLDmT34CVBZc7J6QcrPYFFVGQ1iv156kLl)
+    * 에이전트가 쏟아낸 출력 속에서 자기 질문 위치를 찾느라 스크롤하고, 피드백을 치면 맨 아래로 끌려가는 문제. 1차 처방은 Claude Code `/config`에서 auto-scroll 끄기, 근본 해법은 중간 결과와 피드백을 문서로 만들게 하고 그 문서를 리뷰하는 것
+    * Orca 내장 문서 뷰어는 md 문서에서도 원하는 부분을 하이라이트해 메모를 달고, 메모별로 열려 있는 에이전트 탭이나 새 탭의 에이전트에 바로 보낼 수 있음. 보낸 메모가 문서에서 사라지는 점은 아쉬워 훅으로 문서 하단에 이력을 남기고 있다고 함. Herdr·Paseo에는 비슷한 기능이 있어도 이 수준은 아니라는 평가
 * [Osaurus — Own your AI. The native macOS harness for AI agents | osaurus-ai](https://osaurus.ai/)
   * [osaurus: Own your AI. The native macOS harness for AI agents -- any model, persistent memory, autonomous execution, cryptographic identity. Built in Swift. Fully offline](https://github.com/osaurus-ai/osaurus)
   * 어떤 모델이든 붙이고 영속 메모리·자율 실행·암호학적 신원을 제공하는 네이티브 macOS AI 에이전트 하네스—완전 오프라인, Swift. dinoki-ai/osaurus에서 osaurus-ai/osaurus로 이전
