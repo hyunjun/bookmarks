@@ -9414,6 +9414,9 @@ Artificial Intelligence
 * [OmniRoute — Never stop coding. Free MIT AI gateway](https://omniroute.online/)
   * [OmniRoute: One endpoint, 290+ providers (90+ free), 500+ models](https://github.com/diegosouzapw/OmniRoute)
   * [OmniRoute — 흩어진 무료/저가 AI 티어를 하나로 묶는 게이트웨이 | GeekNews](https://news.hada.io/topic?id=31710)
+  * [OmniRoute: a free, open-source AI gateway: one OpenAI-compatible endpoint for 412 providers and 1,430+ models | cheaper-inference](https://github.com/cheaper-inference/OmniRoute)
+  * [🆓 OmniRoute 무료 AI 게이트웨이: 394개 제공자·1,491개 모델을 0원으로 쓰는 방법](https://fornewchallenge.tistory.com/1976)
+    * v3.8.54 기준 소개와 실사용 기록. Claude Code를 OmniRoute에 붙여 Command Code의 무료 Beam 모델로 파일 쓰기·셸 실행이 동작하고 대시보드 로그에 200과 토큰 수가 남는 것까지 확인했고, 제공자를 넘나드는 자동 폴백은 한도가 남아 있어 직접 보지 못했다고 밝힘. Claude Code는 주소 뒤에 `/v1/messages`를 붙이므로 base URL에 `/v1`을 넣지 않는다는 점을 짚음
   * 하나의 로컬 엔드포인트(localhost:20128/v1)로 290+ 프로바이더(90+ 무료)·500+ 모델(Kimi/Claude/GPT/Gemini/GLM/DeepSeek) 연결. Claude Code/Codex/Cursor/Cline/Copilot 등 26개 코딩 툴 지원, 쿼터 인식 자동 폴백, RTK+Caveman 압축으로 토큰 15~95% 절감, MCP/A2A
 * [Omnirush: the $200-a-month AI, free. Desktop app and CLI](https://omnirush.ai/)
   * [omnirush-gui: A desktop coding agent with free access to frontier models](https://github.com/omnirush-ai/omnirush-gui)
