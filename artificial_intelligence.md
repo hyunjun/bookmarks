@@ -9994,6 +9994,9 @@ Artificial Intelligence
   * [GLM-5.2에 최적화된 공식 개발 하네스, ZCode 3.0 정리 | digitalbourgeois](https://digitalbourgeois.tistory.com/3319)
   * [ZCode: GLM-5.2용 공식 하네스 | GeekNews](https://news.hada.io/topic?id=31047)
   * Z.ai의 GLM-5.2 공식 개발 하네스 CLI. 장기 태스크 관리(Goal 기능), WeChat/Feishu/Telegram 원격 트리거, 추론·코딩·멀티 에이전트 협업에 GLM-5.2 심층 최적화. 계획→구현→검증→배포 엔드투엔드. Lite/Pro/Max($16.2~$144/월), macOS/Windows/Linux(베타)
+* [zeroshot: The software factory factory. Build your own software factory for Claude Code, Codex and other coding agents, as a graph the engine enforces. Runs locally on your subscription](https://github.com/the-open-engine/zeroshot)
+  * [zeroshot: the software factory factory](https://zeroshot.sh/)
+  * 누가 작성하고 누가 리뷰하며 무엇을 통과해야 하고 실패 시 어디로 돌아가는지를 그래프로 정의하면 엔진이 그 그래프를 강제해 어떤 에이전트도 단계를 건너뛰지 못하게 하는 도구. 코드를 쓴 에이전트가 아니라 새 컨텍스트로 시작한 별도 에이전트가 리뷰해야 한다는 전제이며, 단계마다 에이전트와 모델을 고를 수 있음. 자체 실험에서 스스로 검증하라고 시킨 100개 세션이 모두 빌드 한 번 뒤 멈췄다고 밝힘
 * [Zeude — Turn Your Organization into AI Natives](https://zep-us.github.io/zeude/)
   * [zeude: team harness for enterprise | zep-us](https://github.com/zep-us/zeude)
   * [Claude Code, Codex 같은 AI 코딩 도구를 팀에서 쓰기 시작하면 자연스럽게 드는 의문이 있습니다 — Zeude v1.0.0 오픈소스 공개 | JAEGYU LEE | LinkedIn](https://www.linkedin.com/posts/q00_claude-code-codex-%EA%B0%99%EC%9D%80-ai-%EC%BD%94%EB%94%A9-%EB%8F%84%EA%B5%AC%EB%A5%BC-%ED%8C%80%EC%97%90%EC%84%9C-%EC%93%B0%EA%B8%B0-%EC%8B%9C%EC%9E%91%ED%95%98%EB%A9%B4-share-7446946821605658624-RC11)
