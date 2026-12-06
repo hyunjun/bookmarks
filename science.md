@@ -78,6 +78,11 @@ Science
   * [microcosmos: Reimagining Artificial Life for the GPU Era | alife-institute](https://github.com/alife-institute/microcosmos)
   * 생명체를 점성 유체 속을 헤엄치는 탄성 필라멘트 사슬로 모델링한 GPU 네이티브·완전 미분 가능 인공 생명 엔진(JAX). 인공 생명이 자연 같은 개방형 진화 복잡성을 못 낸 이유를 도구에서 찾음—셀룰러 오토마타 같은 추상 세계는 진화시키기 싸지만 몸·유체·힘이 없고, 물리 기반 체화 시뮬레이터는 그럴듯하지만 대규모 진화에 비쌈. 편모·세포골격·근섬유·예쁜꼬마선충처럼 생물에 흔한 필라멘트는 최근접 연결뿐인 사슬이라 표현력과 확장성을 함께 얻는 구성 단위
   * 필라멘트(연속 공간의 늘어남·굽힘에 저항하는 이산 탄성 막대)와 장(유체 등 환경 격자, Lattice Boltzmann)을 겹쳐 하나의 동역학계로 진화시키고, 유전 부호가 형태와 행동을 함께 지정. 같은 프레임워크에서 경사 하강(필라멘트를 목표 글리프 모양으로 접기)과 진화 탐색(다양한 유영·먹이 찾기 행동)을 모두 수행하고 유체 결합이 실제 물리 제약을 따르는지 검증. 글에 필라멘트를 끌어 볼 수 있는 WebGPU 라이브 데모 포함
+* [CellGemma: Predicting cell responses to help accelerate cancer research | Google DeepMind](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/)
+  * [google/cellgemma-e4b · Hugging Face](https://huggingface.co/google/cellgemma-e4b)
+  * [🧬 CellGemma: 약물 1만 5천 개를 가상으로 먼저 시험하는 이유 | fornewchallenge](https://fornewchallenge.tistory.com/1953)
+    * 세포 기저 상태와 처치 정보를 받아 유전자 발현 변화를 예측하는 동작 원리를 개념도로 설명하고, Hugging Face 스튜디오에서 약물 하나를 실행한 결과와 로컬 설치 지시문을 제공
+  * 후보 치료에 대한 인간 세포의 반응을 예측하는 오픈 파운데이션 모델. Gemma 4 E4B 기반이라 워크스테이션 GPU 한 대에서 대규모 가상 스크리닝이 가능하고, 소분자 약물·사이토카인·CRISPR 교란·환자 종양 데이터 네 종류의 개입을 다룸. 발표에 따르면 학술 파트너와 함께 저항성 종양 세포를 CAR T 면역요법에 감작시키는 약물 후보를 찾아 실험실에서 검증
 
 # Biology
 * [영장류의 움켜잡기 능력에 대한 새로운 연구](http://newspeppermint.com/2015/04/28/primate-grip/)
