@@ -511,6 +511,9 @@ Network
   * [Backend Labs | AI Infra 네트워킹 관점에서 Congestion 완화 | Facebook](https://www.facebook.com/groups/backendlabs/posts/617746101135505/)
   * [Backend Labs | UEC version 1.0 spec | Facebook](https://www.facebook.com/groups/backendlabs/posts/599890196254429/)
   * [Backend Labs | Facebook](https://www.facebook.com/groups/backendlabs/posts/576265391950243/)
+* [OpenAI에서 발표한 MRC(Multi Reliable Connection) 기술로 인해 Segment Routing의 관심이 커진 것 같습니다 | Vibe coding(바이브 코딩) KR | Facebook](https://www.facebook.com/groups/553742511101523/permalink/1034257476383355/)
+  * MRC는 RoCEv2를 다중 경로로 확장하며 SRv6를 전송에 쓰는 기술이라며, 그 바탕인 Segment Routing의 원리를 설명. SR은 패킷을 처음 보내는 쪽이 경로를 정하는 Source Routing으로, 헤더에 지시서(segment, SID) 목록을 붙여 중간 라우터를 stateless하게 만듦. MPLS 레이블을 쓰면 SR-MPLS, IPv6 주소를 쓰면 SRv6
+  * MRC에서는 스위치가 아니라 호스트의 RNIC이 경로를 정하는 첫 노드가 되어 스위치는 포워딩만 하면 되고, packet spraying 등으로 RoCEv2의 혼잡 문제를 개선할 수 있다고 봄. Leaf-Spine-Leaf 경로를 uSID로 압축해 한 IPv6 주소에 담는 예시 포함
 * [Open Social — overreacted](https://overreacted.io/open-social/)
   * [Where It's at:// — overreacted](https://overreacted.io/where-its-at/)
     * [at://의 위치는 어디인가 | GeekNews](https://news.hada.io/topic?id=23438)
