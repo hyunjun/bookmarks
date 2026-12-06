@@ -2890,6 +2890,11 @@ App
 * [AudioMass - Free full-featured web-based audio & waveform editing tool](https://audiomass.co/)
   * [audiomass](https://github.com/pkalogiros/audiomass)
   * 설치·로그인 없이 브라우저에서 도는 무료 오디오·파형 편집기. 자르기·페이드·이펙트 등 풀기능, 프레임워크 의존성 없는 순수 JavaScript
+* [autoclip: The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions](https://github.com/zhouxiaoka/autoclip)
+  * [AutoClip](https://autoclip.tv/)
+  * [AutoClip: AI 기반 영상 분석과 자동 편집으로 숏폼 콘텐츠 제작하기 | digitalbourgeois](https://digitalbourgeois.tistory.com/4823)
+    * 링크·로컬 파일·라이브 녹화본을 입력받아 주요 장면 선별, 화자 추적, 자막, 커버, 제목까지 자동화하는 흐름을 설명. 영상 처리와 렌더링을 내 컴퓨터에서 하고 외부 AI API나 Ollama·LM Studio를 연결해 쓸 수 있음
+  * 팟캐스트·인터뷰·게임 스트림 같은 긴 영상이나 링크를 바로 올릴 수 있는 짧은 클립으로 만드는 로컬 우선 데스크톱 도구. 화면 재구성, 자막, 커버, 제목 생성을 지원하고 AI 에이전트용 MCP를 내장
 * [Auto-Editor — Automatically edit video and audio by analyzing where sections are silent or still and cut them out](https://auto-editor.com/)
   * [auto-editor: Effort free video editing!](https://github.com/WyattBlue/auto-editor)
   * 본 편집 전에 침묵 같은 "dead space"를 걷어내는 first pass를 자동화하는 CLI. `auto-editor video.mp4` 한 줄이 기본이고 `--edit` 방법으로 무엇을 기준으로 자를지 지정—기본은 오디오 음량(`audio:threshold=0.04`), 그 외 화면 움직임(`motion:threshold=0.02`)과 자막 기준. 트랙별로 다른 조건을 S-expression으로 조합 가능(`(or audio:stream=0 audio:threshold=10%,stream=1)`). `--margin`으로 컷 앞뒤에 여백을 넣어 편집 리듬을 조절(기본 0.2초, `0.3s,1.5sec`처럼 앞뒤 따로). CLI 외에 앱도 제공
