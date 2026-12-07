@@ -4969,6 +4969,9 @@ NLP
     * [Welcome Qwen 4: Cutting-edge intelligence on-device](https://huggingface.co/blog/qwen4)
     * [Qwen4-35B-A3B for Strata | strata-engine · Hugging Face](https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata)
       * Strata 앱용 양자화 팩. 쓰는 부분만 그래픽 카드에 두고 나머지는 메모리·디스크에 둬서 일반 게이밍 PC나 Mac에서 돌리도록 한 배포본
+    * [Qwen4-35B-A3B vs Qwen3.8-27B on one H200: vLLM and SGLang, benchmarked | Gurubase](https://gurubase.io/blog/2026/qwen4-35b-a3b-vs-qwen3-8-27b-h200-vllm-sglang-benchmark/)
+      * H200 한 장에서 두 모델 FP8 체크포인트를 실제 텍스트로 잰 자체 벤치마크. vLLM·MTP 3 기준 Qwen4가 단일 사용자 353 대 219 tok/s, 동시 128건에서 처리량 1.6~2.5배, 32k 프롬프트 첫 토큰 0.71초 대 2.04초
+      * 같은 카드에 담기는 KV 캐시가 4.29M 대 0.96M 토큰. MTP 이득은 Qwen4에서 작아 동시 128건에서는 끄는 편이 13% 더 빠름. 맞춘 구성 전부에서 vLLM이 SGLang보다 처리량이 높았음
     * [Alibaba Models - Intelligence, Performance & Price Comparison | Artificial Analysis](https://artificialanalysis.ai/models/creators/alibaba)
     * [알리바바, 오픈웨이트 '큐웬4-35B-A3B' 공개… 토큰당 30억 활성으로 100만 문맥·영상 처리 | AI투데이](https://www.ai-today.kr/20261205007/)
       * Qwen4 시리즈의 첫 오픈웨이트 모델이라는 점과 구조·생태계 지원을 정리. 성능은 Qwen 자체 차트와 독립 평가가 갈리고, 기본 설정에서 추론이 길고 한자가 섞인다는 지적, 4비트 양자화본도 16GB 노트북에서는 돌지 않는다는 점을 함께 전함
