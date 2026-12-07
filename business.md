@@ -3566,6 +3566,9 @@ Business
 * [올 해는 어떤 HR 분석을?! (2)](https://brunch.co.kr/@mind-ex/13)
 * [클라우드 HR 근태관리, 왜 Time & Attendance(T&A)인가](https://5240.cloud/%ED%81%B4%EB%9D%BC%EC%9A%B0%EB%93%9C-hr-%EA%B7%BC%ED%83%9C%EA%B4%80%EB%A6%AC-time-attendance/)
   * 내용도 있지만 근태관리가 영어로 Time & Attendance라는 점부터 기록을 위해 저장
+* [People Analytics 분석 방법론_261204_by GenAI | 오영삼](https://www.linkedin.com/posts/%EC%98%81%EC%82%BC-%EC%98%A4-00973924a_people-analytics-%EB%B6%84%EC%84%9D-%EB%B0%A9%EB%B2%95%EB%A1%A0261204by-genai-ugcPost-7535170359143190528-PnTF/)
+  * People Analytics 방법론 11가지를 HR 사례와 연결해 정리한 문서 공유 글. 방법론보다 문제 정의가 먼저이고, 실무에서는 기술통계·집단비교와 상관·중다회귀만 제대로 써도 보고의 질이 크게 오른다는 조언
+  * 생성형 AI로 조직 네트워크 분석과 텍스트 마이닝의 문턱이 낮아졌지만 작동 구조를 이해해야 의미 있는 결과가 나온다는 의견. 문서는 프롬프트와 Humanizer 스킬로 만들고 내용 오류만 사람이 검토
 
 # Product
 * [What is a Product Roadmap?](https://www.jibranelbazi.com/blog/what-is-a-product-roadmap)
