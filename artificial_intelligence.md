@@ -2415,6 +2415,9 @@ Artificial Intelligence
   * 멀티 에이전트 시스템을 위한 Byzantine fault-tolerant 합의 기반 검증 가능 기관 메모리 레이어. CometBFT 합의를 통해 에이전트가 지식을 축적, 검증, 공유
 * [safepilot: AI assistant that executes real work, safely](https://github.com/3DCF-Labs/safepilot)
   * 셀프호스팅 AI 어시스턴트. Telegram 기반 인터페이스, 체크포인트 승인 시스템으로 위험 작업 사전 차단, Slack/GitHub/Notion/Jira 등 연동. 서브프로세스 격리로 API 키 유출 방지
+* [sand3d: 3D modeling in Python, built for LLMs | Sandflow](https://github.com/Sandflow-ai/sand3d)
+  * Blender `bpy` 위에서 프로파일·솔리드·관절·조립체와 풀·이끼·나무·물·바위 같은 자연물을 짧은 프로그램으로 쓰는 라이브러리. 부품·모서리·면을 좌표 계산 없이 이름으로 가리키고 같은 프로그램은 같은 메시를 만듦
+  * README 측정으로 부품 하나가 Blender Python·CadQuery·FeatureScript보다 토큰 2~6배 적게 듦. GLB, URDF, USD, IFC, OBJ, STL로 내보내기
 * [sapienAI: Self-hosted academic chatbot, research workspaces and editor (LaTex, Typst, markdown, ...) leveraging local and leading AI models](https://github.com/Academic-ID/sapienAI)
   * [Academic ID](https://academicid.io/)
   * 셀프 호스팅 학술 챗봇 겸 연구 작업 공간(Docker Compose로 설치). OpenAI·Anthropic·Google 모델과 Ollama 로컬 모델을 한 인터페이스에서 바꿔 쓰고 실시간 음성 대화를 지원하며 메시지·파일은 내 기기에만 저장. 통합 검색으로 찾은 실제 논문에 답변을 근거 짓고, 대화와 업로드 문서 전체를 의미 검색(Zotero 라이브러리 연결 가능). Research Spaces에서는 Markdown·Typst·LaTeX 편집기로 글을 쓰고 프로젝트 문서를 올려 요약·질의하며 문헌 리뷰를 Word·Excel로 생성
@@ -3154,6 +3157,11 @@ Artificial Intelligence
   * Chejian Xu·Bo Li·Rajiv Mathews 외(Google 등). 자기진화 에이전트 연구가 가중치 업데이트(자기 생성 경험으로 학습)와 하네스 개선(프롬프트·도구·컨텍스트·실행 피드백 재작성)을 따로 다뤄 둘의 관계를 놓친다는 문제의식—가중치와 하네스를 공진화시키는 프레임워크 Evo²
   * 하네스 업데이트: 하나의 정책이 하네스 편집을 쓰는 Proposer와 그 효과를 진단해 수정 방향을 주는 Reflector 두 역할을 겸하는 통합 듀얼 롤 파이프라인. 가중치 업데이트: 하네스 수정과 실행 결과가 두 역할의 학습을 이끌고, EvoTIDE 파이프라인이 편집 추출·프리픽스 이어쓰기로 쓸 만한 trajectory를 복원한 뒤 SFT+두 역할 교차 GRPO로 학습
   * 코딩 벤치마크 3종에서 기존 자기진화 방법을 크게 앞섬—Polyglot 82.1%(최강 베이스라인 62.6%), SWE-bench Verified 48.3%(41.0%). 진화된 하네스는 추가 진화 없이 다른 과제로 전이되어 교차 벤치마크 1위, 프로프라이어터리 모델에도 적용 가능(GPT-5-mini 에이전트 24.4%→48.3%)
+* [2611.23476 GUARD: Stabilizing Recursive Self-Improvement with Regret Guidance](https://arxiv.org/html/2611.23476v1)
+  * [학습되는 파라미터가 숫자가 아니라 텍스트라면? | OS kim](https://www.linkedin.com/posts/os-kim-087a7a131_agenticai-harness-reinforcementlearning-share-7530654509744709632-qBff/)
+  * 가중치는 고정하고 프롬프트·스킬·도구 규칙·메모리로 된 하네스를 외부 채점기 없이 계속 고쳐 가는 폐루프 프레임워크. 작업 전 자기 점검 항목을 뽑아 실행 후 채점하고, 병렬 후보 수정안을 그룹 내 상대 적합도로 고름
+  * 실패를 직전 수정이 망가뜨린 것(hurt)과 원래 못 하던 것(gap)으로 나누고, 익힌 규칙은 잠그며, 이득이 퇴행보다 클 때만 수정을 반영하는 Soft-HURT 게이트로 망각과 메모리 비대를 막음
+  * LinkedIn 글은 강화학습(GRPO)과 닮은 점, 지표와 학습 데이터로 한 번 컴파일하는 DSPy와의 차이를 풀고 DSPy로 먼저 최적화한 뒤 운영 중 GUARD식으로 다듬는 2단계를 제안
 * [Agent Harness Engineering | AddyOsmani.com](https://addyosmani.com/blog/agent-harness-engineering/)
   * [하네스 엔지니어링: 모델보다 중요한 작업 환경 설계의 시대 | GeekNews](https://news.hada.io/topic?id=28966)
   * 모델보다 harness(프롬프트·도구·컨텍스트 정책·훅·샌드박스·피드백 루프)가 결과 좌우. 모델 비교 대신 작업 환경 설계가 핵심
@@ -4117,6 +4125,11 @@ Artificial Intelligence
     * [OpenManus: No fortress, purely open ground. OpenManus is Coming](https://github.com/FoundationAgents/OpenManus)
     * [자율에이전트 Manus 로컬로 써보기 - YouTube](https://www.youtube.com/watch?v=ZJzxje3rmnI)
 * [Mem – The AI Notes App That Keeps You Organized](https://get.mem.ai/) AI notepad
+* [MFlashKV: lets accelerator kernels read and write 4 KiB blocks on an NVMe SSD | MiniMax](https://github.com/MiniMax-AI/MFlashKV)
+  * [MFlashKV ; 어떻게 SSD를 쓰면서도 속도를 유지했는지를 구체적인 수치로 설명하면 이렇습니다 | Larry Kim](https://www.facebook.com/groups/9546662462016100/posts/30553318000923907/)
+    * [MFlashKV : KV 캐시를 SSD에 두고도 토큰 출력속도를 거의 그대로 유지하는 기술 | AI Agents KR](https://agentpla.com/channels/1572466922182672386/1579440267327438848)
+  * GPU(CUDA SM90+)나 Ascend 950 커널이 CPU를 거치지 않고 NVMe SSD의 4KiB 블록을 직접 읽고 쓰는 I/O 엔진. 대상 커널 모듈이 NVMe 컨트롤러를 독점 인수하므로 그동안 Linux는 해당 디스크에 접근하지 못하고, 쓰기는 파일시스템을 우회해 블록을 덮어씀
+  * Facebook 글이 전한 MiniMax 자체 측정: 모델이 쓸 KV 캐시 블록을 2레이어 앞서 골라 계산 중에 SSD에서 미리 읽는 방식으로, 세션 768개에서 38.5K 토큰/초로 전부 HBM에 둔 38.8K의 99.3%. 공개 코드는 입출력 엔진 부분이고 제3자 검증은 아직 없다는 지적 포함
 * [Microsoft Designer (1) 스마트폰 | Pega Devlog](https://jehyunlee.github.io/2024/06/19/General-55-microsoftdesigner/)
 * [MiniMax-Music3](https://github.com/MiniMax-AI/MiniMax-Music3)
   * [MiniMaxAI/MiniMax-Music3 · Hugging Face](https://huggingface.co/MiniMaxAI/MiniMax-Music3)
@@ -6843,6 +6856,10 @@ Artificial Intelligence
 * [omlx: LLM inference, optimized for your Mac](https://omlx.ai/)
   * [omlx](https://github.com/jundot/omlx)
   * [Mac에서 로컬 LLM을 효율적으로 운영하는 oMLX, 주요 기능과 사용 방법 | digitalbourgeois](https://digitalbourgeois.tistory.com/3605)
+  * [Why I Switched from Qwen3.8-27B to Qwen4-35B-A3B | duck blog](https://duckblog.dev/en/blog/ai/qwen4-35b-a3b-mac-studio-omlx-setup)
+    * [Why I Switched from Qwen3.8-27B to Qwen4-35B-A3B | Kim Deokgoo](https://www.linkedin.com/posts/kim-deokgoo-51b583155_localllm-mlx-applesilicon-share-7535494771679789056-54Eh/)
+    * 36GB Mac Studio(M5 Max)에서 oMLX 0.8.5로 Qwen4-35B-A3B(MoE, 활성 3B, 비전 내장)를 코딩 에이전트용으로 돌린 시행착오 기록. 20B짜리 PLE N-gram 임베딩 표를 SSD로 내리는 옵션으로 메모리를 약 21GiB에 맞춤
+    * Homebrew 설치본에는 커스텀 Metal 커널 5개가 빠져 있어 공식 DMG에서 복사해 넣은 뒤 속도가 올랐고, 글쓴이 측정으로 짧은 코딩 141~149 tok/s, 16K 문맥 118~129 tok/s. 모델 교체 데몬 mlx-swapper도 직접 제작
   * 연속 배치 처리와 SSD 기반 계층형 KV 캐싱으로 최적화된 Apple Silicon용 LLM 추론 서버. macOS 메뉴 바에서 관리
 * [omni: Workplace AI Assistant and Search Platform](https://github.com/getomnico/omni)
   * [omni | GeekNews](https://news.hada.io/topic?id=27390)
