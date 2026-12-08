@@ -403,6 +403,9 @@ Vision
 # Library
 * [Albumentations: fast and flexible image augmentations](https://albumentations.ai/)
   * [쉽게 Computer Vision 성능을 높여보자!](https://brunch.co.kr/@fermat39/108)
+* [anymove: Motion capture for any creature from one AI video: two cameras in one frame, a DINOv2 joint reader, the rig fitted in both views, a GLB out | patch-gg](https://github.com/patch-gg/anymove)
+  * AI 영상 하나로 리깅된 생물의 애니메이션을 만드는 파이프라인. 영상 모델이 한 프레임에 정면과 측면 두 카메라로 찍게 하고, 그 생물 전용으로 학습한 관절 판독기가 두 뷰에서 관절을 찾아 3D로 고정한 뒤 리그를 프레임마다 맞춰 GLB로 내보냄
+  * 포효·내려찍기 같은 큰 단일 동작과 두 발·네 발 보행에 강하고, 여덟 다리 보행·눕기·새 날개·꼬리 휘두르기는 약하다고 README가 밝힘. NVIDIA 카드와 Blender가 필요하며 README 기준 쓸 만한 동작 하나에 약 3달러, 캡처한 클립의 58%만 검사를 통과
 * [CLOUD VISION API](https://cloud.google.com/vision/)
   * [구글 클라우드 비젼 API 사용하기 (Google Cloud Vision API)](http://bcho.tistory.com/1075)
   * [Explore the Galaxy of images with Cloud Vision API](https://cloud.google.com/blog/big-data/2016/05/explore-the-galaxy-of-images-with-cloud-vision-api)
