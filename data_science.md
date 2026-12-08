@@ -680,6 +680,11 @@ Data Science
   * [How to generate mock data with faker.js | by Lucas Jellema | JavaScript In Plain English | Sep, 2020 | Medium](https://medium.com/javascript-in-plain-english/faker-js-npm-module-for-generating-fake-data-5dae437ec3a)
 * [GRID - Global Research Identifier Database Cataloging the world's research organisations](https://www.grid.ac/)
 * HEARTCOUNT [모든 현업을 위한 데이터 분석 솔루션 :: 하트카운트 HEARTCOUNT](https://www.heartcount.io/)
+  * [HEARTCOUNT Decision Layer: AI가 혼자서는 알 수 없는 것, 우리 회사의 숫자와 판단 기준](https://www.heartcount.io/ko/technology/decision-layer)
+    * [decision-layer: Give AI agents your team's analytical playbook | IDK2-HC](https://github.com/IDK2-HC/decision-layer)
+    * [사내 데이터를 분석하는 AI 에이전트, 어떻게 만들고 계시나요? | sidney yang](https://www.linkedin.com/posts/sidney-yang_%EC%82%AC%EB%82%B4-%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%A5%BC-%EB%B6%84%EC%84%9D%ED%95%98%EB%8A%94-ai-%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8-%EC%96%B4%EB%96%BB%EA%B2%8C-%EB%A7%8C%EB%93%A4%EA%B3%A0-%EA%B3%84%EC%8B%9C%EB%82%98%EC%9A%94-%EC%82%AC%EB%82%B4-db%EB%A5%BC-share-7534830728761729024-uo5d/)
+    * 시맨틱 레이어 위에 팀의 분석 절차를 재사용 가능한 Recipe로 등록해 AI 에이전트가 검토된 방법을 최신 데이터에 실행하게 하는 오픈소스 프레임워크. 정확한 숫자를 주는 Semantic Layer와 검증된 분석을 담는 Decision Graph로 구성되고, 실행 기록에서 쿼리·단계·결과를 확인
+    * LinkedIn 글 설명으로는 에이전트의 숫자가 대시보드 지표 정의와 맞고 기존 접근 권한을 지키게 하려는 것. 자주 쓰는 분석을 등록해 매번 코드를 새로 생성하지 않아 경량 모델로도 반복할 수 있고, 포함된 MCP 서버로 ChatGPT나 Claude에서 사내 데이터를 분석
   * [홈쇼핑의 취소율 데이터 시계열 분석](https://support.heartcount.io/blog/2)
   * [데이터에서 Signal(유의미한 차이)과 Noise(우연에 의한 차이) 분리하기](https://support.heartcount.io/blog/5)
   * [매체별 광고비가 매출에 미치는 영향, 회귀분석](https://support.heartcount.io/blog/6)
