@@ -1552,6 +1552,25 @@ NLP
   * [Microsoft GenAIScript - 생성형 AI 스크립팅 | GeekNews](https://news.hada.io/topic?id=17417)
 * [ChatGPT for students](https://chatgpt.com/use-cases/students)
 * [gpt-prompt-engineer](https://github.com/mshumer/gpt-prompt-engineer)
+* [최신 공식 프롬프트 쿡북과 실습 자료 모음 | Sujin Kang Ph.D.](https://www.linkedin.com/posts/sujin-prompt-engineer_promptengineering-llmcookbook-prompting-share-7533553123957649408-tZt3/)
+  * [Using GPT-6.2 | OpenAI API](https://developers.openai.com/api/docs/guides/latest-model)
+    * [Cookbook | OpenAI](https://developers.openai.com/cookbook)
+  * [Prompting best practices | Claude](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices)
+    * [Classification with Claude | Claude Cookbook](https://platform.claude.com/cookbook/capabilities-classification-guide)
+  * [Prompting strategies | Google AI Studio](https://aistudio.google.com/docs/prompting-strategies)
+    * [cookbook: Examples and guides for using the Gemini API | google-gemini](https://github.com/google-gemini/cookbook)
+  * [Best practices guide | Grok Docs](https://docs.grok.com/developers/model-capabilities/text/best-practices)
+    * [xai-cookbook: A collection of pragmatic, real-world examples guiding you from basic to advanced use of xAI's Grok APIs | xai-org](https://github.com/xai-org/xai-cookbook)
+  * [Cookbook | Meta Model API](https://dev.meta.ai/docs/cookbook)
+  * [qwen4-max (latest model) - Alibaba Cloud](https://www.alibabacloud.com/help/en/model-studio/qwen4-max)
+    * [Qwen3-Omni: Cookbooks for Usage Cases | QwenLM](https://github.com/QwenLM/Qwen3-Omni#cookbooks-for-usage-cases)
+  * [Best Practices for Prompts - Kimi API Platform](https://platform.kimi.ai/docs/guide/prompt-best-practice)
+    * [MoonshotAI-Cookbook: Yet another Cookbook | MoonshotAI](https://github.com/MoonshotAI/MoonshotAI-Cookbook)
+  * [Models & Pricing | DeepSeek API Docs](https://api-docs.deepseek.com/quick_start/pricing/)
+    * [JSON Output | DeepSeek API Docs](https://api-docs.deepseek.com/guides/json_mode/)
+  * [GLM-5.3 - Overview - Z.AI DEVELOPER DOCUMENT](https://docs.z.ai/guides/llm/glm-5.3)
+  * OpenAI, Anthropic, Google, xAI, Meta, Alibaba, Moonshot AI, DeepSeek, Z.ai 9곳의 공식 프롬프팅 가이드와 쿡북을 모으고 회사마다 해 볼 실습을 하나씩 추천한 글
+  * 글쓴이가 짚은 예: GPT-6.2는 더 짧게 답하니 "간결하게" 같은 기존 지시를 점검, Grok 쿡북에는 시스템 프롬프트 맨 위에 현재 시각을 넣자 비용이 2.2~2.9배가 된 캐싱 실험, DeepSeek은 JSON 형식 준수와 분류 정확도를 따로 채점
 * [GPT-5 prompting guide](https://cookbook.openai.com/examples/gpt-5/gpt-5_prompting_guide)
   * [GPT-5 Prompt Migration and Improvement Using the New Optimizer](https://cookbook.openai.com/examples/gpt-5/prompt-optimization-cookbook)
   * [최승준 - GPT-5 프롬프팅 가이드 "뭐 별거 있겠어?" 하고 큰 기대없이 읽어봤는데 내용이 무척 충실하고... | Facebook](https://www.facebook.com/seungjoon.choi/posts/pfbid0aAapVPKTr6A43pDNGSFbfoDHDoNejxHkimMVTo7M2ZLDkjWxKDH2xzm6HE9msvNyl)
@@ -2057,6 +2076,10 @@ NLP
 * [how_to_learn_LLM: 맞춤형 LLM 개발 학습 커리큘럼 — 24주 (Local LLM·Edge LLM for Beginners) | smileleft](https://github.com/smileleft/how_to_learn_LLM)
   * GPU를 쓰기 어려운 상황에서 LLM의 필수 구동 원리와 개발 파이프라인을 익히는 커리큘럼—실습 장비는 Apple Silicon Mac(M2 이상, 32GB)과 Raspberry Pi 4(4GB)만. 추가 하드웨어 없이 원리→모델 구축·훈련→Fine-tuning→평가→로컬 서빙→엣지 배포를 전부 실습하되 대규모 사전학습·수십억 파라미터 전체 학습은 장비상 비현실적이므로 목표별로 모델 규모를 구분. 도구는 PyTorch+MPS(Transformer 직접 구현·소형 모델 훈련), MLX/MLX-LM(기존 LLM 실행·LoRA), llama.cpp(C/C++ 추론 엔진 분석·양자화·Pi 배포)
   * 주당 10~12시간 24주 6단계—①PyTorch·Transformer 기초(Tokenizer·Attention·Decoder Block 직접 구현, 『밑바닥부터 시작하는 딥러닝』) ②LLM 구축과 사전학습 ③기존 LLM 활용·Fine-tuning ④양자화와 로컬 추론 ⑤LLM 서빙과 RAG ⑥Raspberry Pi 엣지 배포. 결과 프로젝트 A Mini GPT(직접 훈련한 소형 LM), B Domain LLM(산업용 QA 파인튜닝), C Edge LLM(Mac+Pi 로컬 AI 진단 서비스). 추천 도서·읽기 일정, 첫 주 Mac 개발환경 구성, 단계별 성취 기준 포함
+* [From unigrams to agent RL — a curriculum you learn by running it | Sungju Kim](https://goddoe.github.io/study/)
+  * [다크프로그래머 아시나요? LLM과 Agent RL 자료를 블로그에 정리했습니다 | Sungju Kim](https://www.linkedin.com/posts/sungju-kim-3b0406b0_%EB%8B%A4%ED%81%AC%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%A8%B8-%EC%95%84%EC%8B%9C%EB%82%98%EC%9A%94-%EC%BB%B4%ED%93%A8%ED%84%B0-%EB%B9%84%EC%A0%84%EC%9D%B4%EB%82%98-%EA%B3%B5%ED%95%99-%EC%88%98%ED%95%99-%EA%B3%B5%EB%B6%80%ED%95%A0-%EB%95%8C-%EA%B7%B8%EB%B6%84-%EB%B8%94%EB%A1%9C%EA%B7%B8%EB%A5%BC-ugcPost-7534966170987266048-x0Yf/)
+  * 손실 함수에서 시작해 역전파, Transformer, LLM 사전·사후 학습, GRPO, 멀티턴 에이전트 RL, 온폴리시 증류, 미국·중국 프런티어 랩 기술 보고서, 추론과 LLM 시스템 엔지니어링까지 가는 커리큘럼. 그림을 직접 조작하고 핵심 알고리즘을 NumPy로 구현해 브라우저에서 실행
+  * 글쓴이는 다크프로그래머 블로그처럼 지식을 나누고 싶어 만들었다고 밝힘. 입문자에게는 무엇을 모르는지 잡는 출발점, 연구자에게는 넘어간 기본기를 다시 짚는 자리로 소개
 * [Computational Linguistics](https://hpshin.github.io/ComputationalLinguistics/index.html)
 * [CS 20SI: Tensorflow for Deep Learning Research](https://web.stanford.edu/class/cs20si/)
 * [CS224d: Deep Learning for Natural Language Processing](http://cs224d.stanford.edu/)
