@@ -853,6 +853,11 @@ AWS
   * [Amazon Bedrock Runtime과 Mantle의 차이와 선택 기준 | Woo Hyung Choi](https://www.linkedin.com/posts/woohyungchoi_amazonbedrock-projectmantle-responsesapi-share-7529935888848519168-lzHy/)
   * bedrock-runtime과 bedrock-mantle은 같은 추론 엔진·같은 토큰 단가이고, 받는 API와 한쪽에만 있는 기능(Guardrails·배치는 runtime, 서버 측 도구·비동기 추론은 mantle), IAM 액션·할당량·지표, 모델과 리전이 다름
   * AWS 문서는 새 애플리케이션을 bedrock-runtime에서 시작하고 그곳에 없는 기능·모델이 필요할 때 bedrock-mantle을 쓰라고 권고
+* [Amazon Ergo를 AWS GPU에 직접 올리는 방법과 Amazon Bedrock과의 비교 | whchoi98.github.io](https://whchoi98.github.io/docs/techblog/aiml/amazon-ergo-self-hosting-vs-amazon-bedrock/)
+  * [Amazon Ergo를 AWS GPU에 직접 올리는 방법과 Amazon Bedrock과의 비교 | Woo Hyung Choi](https://www.linkedin.com/posts/woohyungchoi_amazoneks-spotinstance-karpenter-share-7535219652268916736-Zp38/)
+  * 오픈웨이트 모델 Amazon Ergo를 오리건 리전 EKS의 B200 8장 Spot 노드 한 대에 SGLang으로 올린 개인 테스트. 가중치를 같은 리전 S3에 한 번 적재하면 Karpenter 노드 풀과 서빙 Pod 적용 후 약 10분 만에 API 응답
+  * 글쓴이 측정으로 한국어 평가 CLIcK·KoBALT-700 정답률은 Bedrock과 0.3%p 안에서 같고, 출력 토큰당 비용은 동시 요청 150개 안팎을 넘어야 Bedrock보다 낮음. 요청 하나의 속도는 117 tok/s로 Bedrock 발표치에 못 미침
+  * LinkedIn 글은 비용 교훈을 덧붙임. 첫 적재가 NAT 게이트웨이를 지나 약 28달러가 나왔고 적재 Job을 퍼블릭 서브넷 노드로 옮겨 약 0.1달러로 줄였으며, NodePool에 노드 한 대 한도와 110분 만료를 걸어 둠
 * [신한카드, 온톨로지와 소형언어모델로 고효율 AI 챗봇 구축하기 | AWS 기술 블로그](https://aws.amazon.com/ko/blogs/tech/shinhan-card-ontology-based-decentralized-agentic-ai-chatbot/)
   * 51개 상담 인텐트를 Domain·Action·Tag로 분해한 인텐트 온톨로지를 만들고, sLLM은 속성만 추출한 뒤 규칙 기반 그래프 매칭으로 인텐트를 확정. 글의 실험에서 Qwen3 32B 정확도가 84.2%→91.0%로 올랐고, 역할별 sLLM 에이전트 분산 구조와 에이전트 간 대화를 통한 자율 업데이트도 다룸
 * [Amazon Bedrock AgentCore (Preview) - AWS](https://aws.amazon.com/ko/bedrock/agentcore/)
