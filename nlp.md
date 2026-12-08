@@ -4656,6 +4656,10 @@ NLP
     * [MiniMax M2.5 출시 - 실제 업무 생산성을 위해 설계된 모델 | GeekNews](https://news.hada.io/topic?id=26658)
   * [MiniMax M2.7](https://www.minimax.io/news/minimax-m27-en)
     * [MiniMax M2.7: 자기 진화를 시작한 차세대 에이전트 AI 모델의 기술적 의미와 활용 가능성](https://digitalbourgeois.tistory.com/2897)
+  * [MiniMax-M4 | MiniMax-AI](https://github.com/MiniMax-AI/MiniMax-M4)
+    * [MiniMax M4: 100만 토큰 컨텍스트를 SSD로 버티는 방법 | fornewchallenge](https://fornewchallenge.tistory.com/entry/%F0%9F%A7%A0-MiniMax-M4-100%EB%A7%8C-%ED%86%A0%ED%81%B0-%EC%BB%A8%ED%85%8D%EC%8A%A4%ED%8A%B8%EB%A5%BC-SSD%EB%A1%9C-%EB%B2%84%ED%8B%B0%EB%8A%94-%EB%B0%A9%EB%B2%95)
+    * 총 2.74조 파라미터에 토큰당 66B만 활성화하는 네이티브 멀티모달 MoE 모델로 컨텍스트는 100만 토큰. 희소 어텐션 MSA2와 MFlashKV로 KV 캐시를 SSD로 내리고, 여러 전문 모델을 다중 교사 온폴리시 증류(MOPD)로 하나로 합침. 가중치는 곧 공개 예정
+    * 해설 글이 전한 기술보고서 수치로 Agent Arena 1194, OSWorld v2.1 80.0, Terminal Bench 4.1 56.6이며 제조사 자체 측정이라 독립 재현은 아직 없음. API 가격은 100만 토큰당 입력 0.80달러, 출력 3.10달러
 * [MiniMind Project](https://jingyaogong.github.io/minimind/)
   * [minimind: 🧠 Train a 64M-parameter LLM from scratch in just 2h!](https://github.com/jingyaogong/minimind)
   * [GitHub - minimind | Hayejin](https://www.linkedin.com/posts/h4y3j1n_github-minimind-minimind-share-7502614647020204032-4Gbb/)
@@ -4972,6 +4976,13 @@ NLP
     * [Qwen4-35B-A3B vs Qwen3.8-27B on one H200: vLLM and SGLang, benchmarked | Gurubase](https://gurubase.io/blog/2026/qwen4-35b-a3b-vs-qwen3-8-27b-h200-vllm-sglang-benchmark/)
       * H200 한 장에서 두 모델 FP8 체크포인트를 실제 텍스트로 잰 자체 벤치마크. vLLM·MTP 3 기준 Qwen4가 단일 사용자 353 대 219 tok/s, 동시 128건에서 처리량 1.6~2.5배, 32k 프롬프트 첫 토큰 0.71초 대 2.04초
       * 같은 카드에 담기는 KV 캐시가 4.29M 대 0.96M 토큰. MTP 이득은 Qwen4에서 작아 동시 128건에서는 끄는 편이 13% 더 빠름. 맞춘 구성 전부에서 vLLM이 SGLang보다 처리량이 높았음
+    * [vllm-qwen-cjk-filter: vLLM logits processor (and llama.cpp logit_bias list) that blocks CJK, Cyrillic, Arabic tokens in Korean output | NotoriousH2](https://github.com/NotoriousH2/vllm-qwen-cjk-filter)
+      * [Qwen 4 의 다국어 믹싱 심플하게 방지하기 | Hyungho Byun](https://www.linkedin.com/posts/hyungho-byun-6b2588224_qwen-4-%EC%9D%98-%EB%8B%A4%EA%B5%AD%EC%96%B4-%EB%AF%B9%EC%8B%B1-%EC%8B%AC%ED%94%8C%ED%95%98%EA%B2%8C-%EB%B0%A9%EC%A7%80%ED%95%98%EA%B8%B0-qwen-%ED%8C%80%EC%9D%98-qwen-4-share-7534781819490189312-kx1m)
+      * 한국어 답변에 한자·가나·키릴·아랍 문자가 섞이지 않게 해당 토큰의 logit을 샘플링 직전에 `-inf`로 바꾸는 플러그인. 서버 시작 때 토크나이저 어휘를 바이트열로 복원해 차단 목록을 만들고, 문자가 여러 토큰으로 쪼개진 경우와 MTP 추측 디코딩 검증 단계도 처리
+      * 글쓴이는 Qwen4-35B-A3B를 DGX Spark에서 FP8로 서빙해 보니 전작보다 언어 섞임이 잦아 만들었다고 설명. 어색한 띄어쓰기와 맞춤법 문제는 필터에 약간의 파인튜닝이 더 필요하다고 봄
+    * [Qwen4-35B-A3B-Uncensored-GGUF · OpenUncensored](https://huggingface.co/OpenUncensored/Qwen4-35B-A3B-Uncensored-GGUF)
+      * 거절을 제거한 Qwen4-35B-A3B의 llama.cpp용 GGUF. ggml-org의 Qwen4 GGUF와 같은 방식으로 만든 Q8_0, Q6_K, Q4_K_M과 비전 인코더, 추측 디코딩용 MTP 헤드 파일을 제공
+      * llama.cpp가 20B n-gram 임베딩 표를 디스크에서 필요할 때 읽어 Q4_K_M은 32GB Mac, Q6_K는 48GB, Q8_0은 64GB에서 실행된다고 안내. 원본 모델에 얹는 LoRA도 따로 있음
     * [Alibaba Models - Intelligence, Performance & Price Comparison | Artificial Analysis](https://artificialanalysis.ai/models/creators/alibaba)
     * [알리바바, 오픈웨이트 '큐웬4-35B-A3B' 공개… 토큰당 30억 활성으로 100만 문맥·영상 처리 | AI투데이](https://www.ai-today.kr/20261205007/)
       * Qwen4 시리즈의 첫 오픈웨이트 모델이라는 점과 구조·생태계 지원을 정리. 성능은 Qwen 자체 차트와 독립 평가가 갈리고, 기본 설정에서 추론이 길고 한자가 섞인다는 지적, 4비트 양자화본도 16GB 노트북에서는 돌지 않는다는 점을 함께 전함
@@ -7000,6 +7011,15 @@ NLP
   * [코히어, 한국어 지원하는 기업용 2B 오픈소스 음성 모델 출시 - AI타임스](https://www.aitimes.com/news/articleView.html?idxno=208459)
   * 2B 파라미터 Conformer 기반 오픈소스 ASR. 14개 언어(한국어 포함), WER 5.42%로 Open ASR 리더보드 1위, 1분에 525분 오디오 처리
   * 하나의 .m4a이긴 했지만 실제로 테스트해봤을 때 성능은 whisper에 비해 크게 좋다고 하긴 어려웠음
+* [cohere-transcribe-2.0 · CohereLabs](https://huggingface.co/CohereLabs/cohere-transcribe-2.0)
+  * [Introducing Transcribe 2 — the new frontier for open-weight speech recognition | Cohere](https://cohere.com/blog/transcribe-2)
+  * [Transcribe: Accurate speech recognition, built for enterprise workloads | Cohere](https://cohere.com/transcribe)
+  * [Cohere Transcribe 2.0 Space | CohereLabs](https://huggingface.co/spaces/CohereLabs/cohere-transcribe-2.0)
+  * [음성인식 오픈소스 풀림.. 한국어까지 공짜로 받아쓰는 미친 모델.. ㄷㄷ | 성공지식백과 - YouTube](https://www.youtube.com/watch?v=hAYKLC6L5Og)
+    * 영상이 전한 수치로 영어 7개 데이터 평균 오류율 4.39%(Whisper large-v3 7.84%), Nano 5.22%, 한국어 문자 오류율 2.28%, 시끄러운 회의실 녹음 13.26%(ElevenLabs 21.5%, Whisper 20.29%). 대부분 Cohere가 직접 측정한 값이라고 밝힘
+    * 써 보는 방법은 Hugging Face 데모, 무료 앱 Handy, Cohere API 체험 키 세 가지. 녹음 파일용이라 실시간 자막은 기본 지원하지 않고 화자 구분 기능은 없음
+  * cohere-transcribe-03-2026의 후속인 2B 오픈웨이트 ASR(14개 언어)과 450M짜리 Transcribe 2 Nano 공개. 단어 단위 타임스탬프, 자동 언어 감지, 말한 그대로와 정돈된 전사 모드를 내장하고 강제 정렬기로도 동작
+  * Cohere 발표로는 Open ASR Leaderboard에서 가장 정확한 오픈웨이트 모델이고 Nano는 4분의 1 크기로 원래 Transcribe의 정확도에 맞춤. 가중치는 Hugging Face에, 관리형 추론은 Cohere API와 Model Vault로 제공
 * [Confucius4-R2T2: A Low Latency and High Accuracy Real-Time Speech Recognition Model | NetEase Youdao](https://github.com/netease-youdao/Confucius4-R2T2)
   * [netease-youdao/Confucius4-R2T2 · Hugging Face](https://huggingface.co/netease-youdao/Confucius4-R2T2)
   * [#중국AI미래지도 에이전트를 위한 동시통역기, 오픈소스로 개발되다 — 경청하고 사고하는 음성인식·통역 모델 | 임선영 | Facebook](https://www.facebook.com/seonyoung.im.10/posts/pfbid02GRcms6aD54kgZPCpPn1VXjpbJehtreTFawfUuhNmpUrVXY5ZUNW4MMWSYFFXokxil)
