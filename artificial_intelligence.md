@@ -2041,6 +2041,12 @@ Artificial Intelligence
   * 다중 LLM 프로바이더·에이전트 간 영구·감사 가능한 메모리. PostgreSQL+pgvector / SQLite+sqlite-vec 다중 백엔드, GRAEAE 추론 버스(합의 점수+서킷 브레이커), 압축 콘테스트(APOLLO vs ARTEMIS), DAG 버전 관리(git-like 분기·머지·감사 로그), 페더레이션·웹훅·OAuth/OIDC. REST API + MCP + OpenAI 호환 게이트웨이
 * [MobiAgent: The Intelligent GUI Agent for Mobile Phones](https://github.com/IPADS-SAI/MobiAgent/)
 * [Mobile-use: 자연어로 스마트폰을 자동화하는 AI 에이전트](https://www.facebook.com/groups/9546662462016100/posts/27061598440095898/)
+* [MolmoWeb 2: Advancing open visual web agents with reinforcement learning | Ai2](https://allenai.org/blog/molmoweb2)
+  * [molmoweb | allenai](https://github.com/allenai/molmoweb)
+  * [MolmoWeb 2: 스크린샷으로 웹을 탐색하는 AI 에이전트 | fornewchallenge](https://fornewchallenge.tistory.com/2014)
+  * 긴 브라우징 작업을 수행하는 공개 시각 웹 에이전트로 4B부터 27B까지 세 크기. Qwen3.5 기반으로 SFT 두 단계 뒤 실제 웹사이트에서 강화학습을 하고, 모델 심사자가 브라우징 시도 전체를 한 번의 호출로 평가. 가중치·학습 데이터·학습 코드·평가 하네스를 함께 공개
+  * Ai2 발표 수치로 27B는 Online-Mind2Web 성공률이 SFT 뒤 64.8%에서 RL 뒤 75.3%로, Odysseys 완전 수행률이 37.8%에서 46.0%로 올랐고 유해 요청의 95.5%를 거절
+  * 해설 글은 스크린샷 한 장과 최근 30스텝 기록을 보고 생각 한 줄과 행동 하나를 내는 루프, 고정된 행동 공간(클릭·입력·키·스크롤·URL 이동 등)을 설명하고 영어 중심이며 로그인·결제 흐름은 학습 초점이 아니라고 짚음
 * [Motifcode: A coding agent harness built specifically for Motif-3](https://github.com/TaewoooPark/Motifcode)
   * [Motif-code를 공개합니다. 여러분의 도움이 필요합니다 | Taewoo Park](https://www.linkedin.com/posts/taewoo-park-427a05352_motif-code%EB%A5%BC-%EA%B3%B5%EA%B0%9C%ED%95%A9%EB%8B%88%EB%8B%A4-%EC%97%AC%EB%9F%AC%EB%B6%84%EC%9D%98-%EB%8F%84%EC%9B%80%EC%9D%B4-%ED%95%84%EC%9A%94%ED%95%A9%EB%8B%88%EB%8B%A4-%EC%A7%80%EB%82%9C-8%EC%9B%94-share-7507348585722585088-ctQx/)
   * Motif Technologies가 2026년 8월 말 독자파운데이션모델(독파모) 사업 2차 평가에서 "사용성"을 이유로 탈락한 것을 계기로, 사용성은 가중치가 아니라 UI/UX·활용 방법론의 문제이니 한국 오픈소스 빌더들이 나설 때라며 공개한 Motif-3(314B-A13B, 256K 컨텍스트) 전용 코딩 에이전트 하네스—알려진 Motif-3 특성과 직접 라우팅하며 알게 된 특징들에 맞춰 최적화. Infron 무료 API 키로 사용, `npx motifcode`. 알파
