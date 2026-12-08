@@ -911,6 +911,10 @@ AWS
     * [Claude Desktop Chat + Web Search on AgentCore — AWSome AI Gateway - YouTube](https://www.youtube.com/watch?v=LC821HxkMYA)
     * 사내 Claude Code·Codex·Cowork 사용자용 통합 LLM 게이트웨이 샘플—OIDC(Cognito) 인증으로 Virtual Key 자동 발급, 클라이언트별로 Bedrock native/Mantle 백엔드를 `routing_profiles` 테이블로 데이터 드리븐 분기, 팀·사용자·앱별 예산·Rate Limit·모델 접근 제어·사용량 추적(ROI). 서울 리전 EKS Fargate에서 구동, 3개 AWS 계정 Bedrock으로 분기. 해외 배포판은 us-west-2·Bedrock 직결·공개 https·영문 UI(문곤수)
     * Server-side Web Search on AgentCore 최적화: Claude Desktop(Cowork·Chat)과 Claude Code에서 최신 정보를 물으면 PC에 아무것도 설치하지 않고 게이트웨이가 Web Search on Amazon Bedrock AgentCore로 서버에서 검색해 Anthropic web search tool 형식으로 반환—검색 동시 2개 Fan-out 실행, 한 번 검색한 내용은 대화에 남아 재검색 없이 이어 답함, 검색과 파일 저장 같은 앱 도구가 함께 동작, 검색은 요청당 최대 6건으로 비용 통제. 데모: 삼성 HBM4·HBM4E 발표 요약→같은 자료에서 수치 추출→SK하이닉스·마이크론 비교표→임원 보고용 1페이지 저장(Sonnet 5 xhigh, Cowork 한국어 $0.58 vs Chat 영어 $0.36)
+  * [claude-managed-agent: It shows how to use claude managed agent | kyopark2014](https://github.com/kyopark2014/claude-managed-agent)
+    * [AWS Bedrock에 Claude Managed Agents, Managed agents by OpenAI가 추가 되었어요 | Kyoungsu Park](https://www.linkedin.com/posts/kyoungsu-park-9b9a1068_claude-anthropic-aws-share-7533612166151766017-qS7Z/)
+    * 로컬 FastAPI + React 웹 UI에서 Skill과 MCP를 고르고 에이전트 루프는 Amazon Bedrock의 Claude Managed Agents 세션으로 실행하는 예제. 루프·세션·도구 오케스트레이션을 직접 구현하지 않고 IAM·CloudTrail·CloudWatch 통제는 유지하며 도구는 고객 계정에서 실행
+    * 글쓴이는 anthropic-self-hosted 구성으로 cold start 없이 빠르게 동작한다고 전함. README 기준 프리뷰 기간에는 서비스 추가 요금 없이 모델 사용량과 AWS 리소스만 과금
   * [harness-work: A full application based on Managed Harness Agent and ECS | kyopark2014](https://github.com/kyopark2014/harness-work)
     * [SKILL/MCP 애플리케이션 PoC에 한 달 넘게 걸리던 것을 managed harness agent로 | Kyoungsu Park](https://www.linkedin.com/posts/kyoungsu-park-9b9a1068_harness-strand-aws-ugcPost-7491429860767162369-fSHb/)
     * 에이전트 내부 동작을 고민하지 않고 비즈니스 로직에 집중—Managed Harness Agent + ECS 풀스택 예제. Python
