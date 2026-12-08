@@ -708,6 +708,9 @@ Vision
 * [Docling - Docling](https://docling-project.github.io/docling/)
   * [docling: Get your documents ready for gen AI](https://github.com/docling-project/docling)
   * [Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion | IBM Granite](https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models)
+    * [Granite Docling V2 2B: 페이지 한 장을 구조로 바꾸는 문서 파싱 모델 | fornewchallenge](https://fornewchallenge.tistory.com/2019)
+      * 144 DPI로 렌더한 페이지 이미지를 SigLIP2 비전 인코더, 커넥터, Granite 4.0 디코더로 처리해 요소 종류·512 격자 좌표·읽기 순서가 담긴 DocLang을 내는 구조를 해설. 표는 OTSL 셀 토큰, 수식은 LaTeX로 표현하고 태그로 표·수식만 뽑을 수도 있음
+      * 모델 카드 수치로 10개 벤치마크 20,502쪽에서 2B 95.8, 500M 94.0이며 bf16 기준 약 6GB로 실행. 한국어 문서 정확도는 카드에 언어별 수치가 없어 단정하지 않는다고 적음
     * SmolDocling, Granite Docling 258M의 후속. 페이지 전체를 한 번에 구조화 문서로 바꾸는 공개 모델 2종으로, 2B는 10개 벤치마크에서 최고 정확도, 500M은 H100 한 장에서 초당 18.49쪽이라고 IBM이 발표
     * 출력은 DocLang(IBM·NVIDIA·Red Hat·ABBYY·HumanSignal이 LF AI & Data 아래 만든 개방형 문서 형식)으로 요소 유형·위치·읽기 순서를 보존하고 Docling으로 Markdown·HTML·JSON 변환. Transformers, vLLM, MLX-VLM, Docling에서 실행
 * [EasyOCR: Ready-to-use OCR with 40+ languages supported including Chinese, Japanese, Korean and Thai](https://github.com/JaidedAI/EasyOCR)
