@@ -492,6 +492,10 @@ Artificial Intelligence
   * Block의 Jack Dorsey가 인력 40%(4,000명+) 해고를 발표하며 "지능 도구+더 작고 평평한 팀이 회사를 만들고 운영하는 방식을 근본적으로 바꿨다"고 한 트윗, Citrini Research의 연쇄 해고 예측, Matt Shumer의 "Something Big Is Happening"("원하는 걸 영어로 말하고 4시간 뒤 돌아오면 완성돼 있다", 컴퓨터로 하는 일은 6개월 안에 거의 완벽해진다)을 놓고 기자가 직접 프로그래머들을 인터뷰한 글. 결론: Shumer는 진척 속도를 과장함—한 프롬프트로 프로덕션 소프트웨어가 나오는 건 사실이 아니고 아키텍처 결정·상세 지시·검증에 사람이 여전히 필요—하지만 "뭔가 큰 일이 벌어지고 있다"는 건 맞음. 전 Google 매니저 Jim Muller는 Claude Code를 "무모하고 엉뚱한 엔지니어"라 부르면서도 생산성이 극적으로 올랐다고 하고, 비영리 20명 팀 매니저는 1년 사이 PR 수 기준 2배 이상 생산성 증가와 함께 단점도 짚음(이후 유료 구간)
 * [에이전트, 개념부터 같이 정리해봐요 - 워크플로우·하네스·Context/Memory·MCP/A2A | NAVER D2](https://d2.naver.com/helloworld/8118359)
   * 에이전트 개념을 워크플로우, 하네스, Context/Memory, MCP/A2A로 나눠 정리한 NAVER D2 입문 글
+* [에이전트, 개념부터 같이 정리해봐요 - 워크플로와 하네스, 도구 | NAVER D2](https://d2.naver.com/helloworld/3643442)
+  * 자세하게 잘 설명한 좋은 글. 박슬기(NAVER 광고 프로덕트)가 쇼핑몰 환불 문의 예시 하나로 용어를 맞춤. 다음 실행 순서를 코드가 소유하면 워크플로, 모델이 소유하면 에이전트이고, 실행 경로를 미리 그릴 수 있으면 에이전트를 쓰지 않는다는 기준
+  * 하네스는 모델 바깥의 루프·도구·상태·대화 이력·장기 기억·도메인 지식이며 "모델은 생각하지만, 하네스는 일하게 만든다". 요소가 빠지면 생기는 일을 표로 보이고, 모델을 보조하던 절차는 얇아지고 권한·승인 같은 통제 층은 두꺼워진다고 정리
+  * 도구 집합이 곧 행동 범위이고 도구의 이름·설명·스키마·응답·오류는 모델의 다음 행동을 정하는 프롬프트의 일부. 기존 API와의 차이는 호출자가 모델이라는 점이며 MCP와 A2A의 구분도 다룸
 * [운영자의 시간을 아끼는 AI 에이전트 2부 - MCP 부터 Agent 설계까지 | NAVER D2 - YouTube](https://www.youtube.com/watch?v=DRghWwm3dt8)
   * [운영자의 시간을 아끼는 AI 에이전트 1부 - RCA·Q&A 운영 지식 그래프 | NAVER D2 - YouTube](https://www.youtube.com/watch?v=0Ed8CUSrZgo)
     * 운영자의 장애 분석 시간을 줄이려고 흩어진 RCA와 Q&A를 운영 지식 그래프로 구축·운영한 경험—기존 운영 문의 대응 방식, 문의 속에 숨은 구조인 RCA, 대화를 그래프로, 더 정확하게 찾기, 진단이 아닌 질문(Q&A), 최종 구조와 Care AI, 성과와 향후 계획
@@ -8111,6 +8115,10 @@ Artificial Intelligence
   * [ClaudeAgents: Agents I've created with and for Claude Code](https://github.com/lelandg/ClaudeAgents)
   * [claude-agent: It show how to develop an agent based on Claude Agent SDK and MCP.](https://github.com/kyopark2014/claude-agent)
     * [Claude Code가 Claude Agent SDK로 업그레이드 #claude #mcp #aws #streamlit #agent | Kyoungsu Park](https://www.linkedin.com/posts/kyoungsu-park-9b9a1068_claude-mcp-aws-ugcPost-7379510994848501760-DLqh)
+  * [claude-animated-shorts: Free Claude skill: viral animated story shorts (2D characters in a 3D world) with three.js + Remotion | mromidev](https://github.com/mromidev/claude-animated-shorts)
+    * [클로드 코드로 55~70초 세로 애니메이션 쇼츠를 뽑는 무료 스킬이 공개됐습니다 | 이상선](https://www.linkedin.com/posts/soulai_tmmrxgrgutgkrgu-aistatao-sjkqwirhqstwsps-share-7534501917998297088-cwZ1/)
+    * 2D 캐릭터가 3D 세계를 걷는 55~70초 세로 쇼츠를 AI 영상 생성기 없이 three.js와 Remotion으로 내 PC에서 렌더링하는 스킬. `SKILL.md`가 주제와 사실 확인, 대본, 음성, 샷 플랜, 스틸, 렌더 순서를 정하고 효과음과 행진곡도 합성
+    * 참고 쇼츠 20편을 측정한 스타일 바이블, 모션·심도·조명 등 리포트 7종, 참고 프레임 38장을 포함. 이야기·캐릭터·음성은 직접 만들고 참고 자료는 화풍 확인용으로만 쓰라고 안내
   * [claude-canvas: Give Claude Code an external monitor](https://github.com/dvdsgl/claude-canvas)
     * [Claude Canvas Turns Claude Code Into a Visual Terminal App! - YouTube](https://www.youtube.com/watch?v=M_iCVJSZsu0)
   * [claude-forge: oh-my-zsh for Claude Code — 16 agents, 35 commands, 32 skills, 21 safety hooks in one install. v4.0 adds an adversarial review loop: a second agent that never sees the first one's reasoning](https://github.com/sangrokjung/claude-forge)
