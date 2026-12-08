@@ -783,6 +783,9 @@ Finance
 * [**가상환경 파이썬 아나콘다 32비트 가상환경 만들고 키움 증권 API 연동 - 로스카츠의 AI 머신러닝**](https://losskatsu.github.io/it-infra/conda32)
 * [키움증권 클로드 연결하기 (키움증권 REST API) | 채널K by 키움증권 - YouTube](https://www.youtube.com/watch?v=w_Dff2p0gjg)
   * 키움증권 공식 3분 안내—REST API로 내 주식계좌를 Claude에 연결해 AI와 트레이딩하는 방법
+* [Kiwoom-REST-API: 키움증권 공식 REST API SDK · CLI · MCP 서버 (국내·미국 주식 337 API) | Kiwoom-Securities](https://github.com/Kiwoom-Securities/Kiwoom-REST-API)
+  * 국내·미국 주식 337개 API를 Python, CLI(`kiwoomcli`), MCP로 쓰는 공식 저장소. 영웅문 설치 없이 macOS·Linux·Windows에서 동작하고 MCP는 API를 따로 감싸지 않고 공식 CLI를 그대로 실행
+  * `kiwoom-spec-mcp`는 앱키 없이 스펙 검색과 예제 코드를 주고, `kiwoom-exec-mcp`는 시세·계좌 조회를 실행. 앱키는 OS 키체인에 저장되며 AI 주문은 기본으로 막혀 있고 켠 뒤에도 미리보기와 확인을 거쳐야 전송
 * [삼성전자 주가 예측 - 미완성의신](https://unfinishedgod.netlify.app/2021/04/21/python-%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90-%EC%A3%BC%EA%B0%80-%EC%98%88%EC%B8%A1/)
 * [Ehang 주가 분석 with 파이썬](https://seethefuture.tistory.com/63)
 * [How to Create a Mean Reverting Trading Algorithm - YouTube](https://www.youtube.com/watch?v=0PfgqNYTl4Q)
