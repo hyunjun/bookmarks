@@ -688,6 +688,11 @@ Artificial Intelligence
   * [AI가 인간의 지적 성취를 대신할 때, 우리는 무엇을 잃게 되는가 | digitalbourgeois](https://digitalbourgeois.tistory.com/4641)
   * "Claude와 함께 리만 가설의 증명을 발견했다, 결승선 근처에서 Claude가 나를 훨씬 앞질러 날고 춤췄다"는 발표문을 읽고 쓴 에세이(증명의 타당성은 다루지 않음). 아폴로 11호 발사를 본 Ayn Rand의 글과 Diego Rivera의 벽화 "우주의 지배자 인간"이 인간의 위대함을 말했다면, 이 발표문은 자식에게 삶을 넘기는 유서처럼 읽히고 Machines of Loving Grace와 마찬가지로 중심에 인간이 아니라 Claude가 있다고 비판
   * 인간이 여백에서 은혜를 받기만 하는 구도는 배신이자 항복이며, AI 기업과 AI 안전·효과적 이타주의·합리주의 진영 다수의 꿈은 따뜻한 욕조에 누워 소환한 존재가 하늘에서 춤추는 것을 지켜보다 사라지는 것이라고 주장—탐구·발견·발명·분투를 하인에게 맡기면 더 나아지려는 욕망 자체를 잃는다는 문제 제기
+* [Measuring model capabilities for pacing the frontier | Anthropic](https://www.anthropic.com/research/measuring-capabilities-pacing-frontier)
+  * [앤트로픽의 "프런티어 랩스의 속도를 조절하기 위한 모델 역량 측정하기" 블로그 정리 | Jinho Seo](https://www.facebook.com/jinho.seo.165/posts/pfbid0GWMaZwC7Dy7RtFumzHDwKyJoi4mRWegMk5Z3RavtHD472NrRA8kq1Xq7DLs6rJAMl)
+  * Jared Kaplan이 OpenAI Jakub Pachocki의 사전학습 손실 기반 공통 한계선 제안에 답하며 Anthropic의 손실 곡선을 공개. 손실은 총 학습 연산량보다 나은 지표지만 RL이 만든 역량을 놓치고, 조작하기 쉽고, 손실만 제한하면 RL로 투자가 쏠린다는 세 가지 약점을 지적
+  * 근거로 Claude 3.5·3.6·3.7 Sonnet은 손실이 거의 같은데 자체 종합 지수 AECI는 130, 133, 140. 제안은 학습 후 종합 역량, 모니터 회피 능력, AI가 AI 연구를 얼마나 가속하는지를 함께 추적하고 내부 접근권을 가진 평가자가 감사하는 것
+  * Facebook 글은 그래프별 해설에 외부 반응을 더함. 글쓴이가 전한 수치로 미공개 내부 모델의 AECI는 186.3, Fable 5.2는 179.4이고, AECI가 독립 재현되지 않은 내부 지수라는 지적과 METR의 손실 하락 속도 추정을 소개
 * [2503.23923 What the F*ck Is Artificial General Intelligence?](https://arxiv.org/abs/2503.23923)
   * [Wontae Lee - 이 논문은 AGI를 ‘인공 과학자’(human scientist)라고 부른다. 단순히 인간과... | Facebook](https://www.facebook.com/wontae.lee.9889/posts/pfbid0gWE7ecSj1rwEaR1gVjfBzSheUepHxYaAzwUTzFnmFeVVLCHWoWtEddyNhZKGsVQ3l)
 * [2512.05765 The Missing Layer of AGI: From Pattern Alchemy to Coordination Physics](https://arxiv.org/abs/2512.05765)
@@ -2381,6 +2386,7 @@ Artificial Intelligence
   * 로컬 프록시로 대용량 텍스트 컨텍스트를 PNG로 압축해 Claude API 입력 토큰 59~70% 절감. 이미지 토큰이 픽셀 크기 기준 고정 비용인 점을 활용, 13,709 요청 프로덕션 청구서로 59% 절감 검증. [[rtk]]와 달리 실제 API 청구 기준 수치
 * [qm — Multiplayer agent harness for work](https://qm.ycombinator.com/)
   * [qm](https://github.com/yc-software/qm)
+  * [YCombinator 가 '팀 전체가 같이 쓰는' AI 에이전트를 오픈소스로 공개했습니다 | HaYeJin Kang](https://www.linkedin.com/posts/h4y3j1n_ycombinator-ycombinator-aislsstwswktxu-share-7535523240035733504-HWk8/)
   * YC의 멀티플레이어 에이전트 하네스. 여러 사람과 에이전트가 함께 작업하는 협업 환경
   * 개인 비서형으로 설계된 에이전트를 회사 전체에 쓰려면 금방 복잡해진다는 문제에서 출발한 스타트업용 하네스—직원마다 격리된 개인 워크스페이스를 갖고 Slack 채널·그룹 메시지·프로젝트에서는 같은 에이전트와 협업하며, 사람·룸(scope)마다 별도의 메모리·파일·키체인 뷰·권한·크론·웹앱·내구성 샌드박스. Slack과 웹에서 같은 정체성·설정이 이어지고, 관리자가 조직 수준의 보안·공유 정책과 사용 가능한 모델을 정하고, 스킬은 scope 소유로 권한 부여로 공유하고 관리자 승인으로 전사 승격(git 레포에서 스킬 팩 임포트), 크론·watch·인바운드 웹훅으로 부재 중 백그라운드 작업. 활용: 사내 노트·이메일·문서·DB·웹 통합 검색, 내부 앱을 만들어 대상에게 배포, 과거 메일로 글 투를 배워 일정에 맞춰 받은편지함 분류·답장 초안, 기존 레포에서 테스트·PR·CI·로그, 공유 채널의 프로젝트 추적. 헤드리스 코어(API·identity·정책·스케줄러)+Pi 기반 에이전트 루프+scope별 샌드박스, Postgres에 세션·메모리·큐. 내 클라우드에 내 모델·키로 배포하며 Pi가 여러 프로바이더를 돌려 특정 벤더에 묶이지 않음—"코딩 에이전트에게 이 레포를 배포하라고 말하면 가이드를 따라 설치"
 * [Qoder - The Agentic Coding Platform](https://qoder.com/)
@@ -4093,6 +4099,9 @@ Artificial Intelligence
   * [3억 3천만 달러 예산을 가진 'Kyutai AI' 연구소, 모든 것을 오픈 소스로 공개 | GeekNews](https://news.hada.io/topic?id=11943)
 * [Lemonade — Local AI for Text, Images, and Speech](https://lemonade-server.ai/)
   * [Lemonade by AMD: GPU와 NPU를 활용한 빠른 오픈소스 로컬 LLM 서버 | GeekNews](https://news.hada.io/topic?id=28143)
+  * [lemonade: Lemonade helps users discover and run local AI apps by serving optimized LLMs right from their own GPUs and NPUs | lemonade-sdk](https://github.com/lemonade-sdk/lemonade)
+    * [Lemonade: 다양한 AI 모델을 로컬 환경에서 실행하고 관리하는 통합 AI 서버 | digitalbourgeois](https://digitalbourgeois.tistory.com/4826)
+    * 앱에 연결하는 Lemonade Server와 자기 애플리케이션에 넣는 휴대용 바이너리 Embeddable Lemonade 두 형태. OpenAI·Anthropic·Ollama API를 제공하고 채팅·코딩·음성·이미지 생성 모델을 NPU와 GPU에서 실행
   * AMD 지원 오픈소스 로컬 AI 서버. C++ 네이티브 백엔드(~2MB), OpenAI API 호환, 다중 모델 병렬 실행, 채팅/비전/이미지 생성/음성 전사/TTS 통합
 * [leon: 🧠 Leon is your open-source personal assistant](https://github.com/leon-ai/leon)
 * [LiteRT: High-Performance On-Device Machine Learning Framework | Google AI Edge](https://developers.google.com/edge/litert/)
@@ -4417,6 +4426,10 @@ Artificial Intelligence
   * [MCPCAN - MCP Agent AI 托管平台](https://www.mcpcan.com/)
     * [mcpcan: MCPCAN is a centralized management platform for MCP services | Kymo-MCP](https://github.com/Kymo-MCP/mcpcan/)
     * MCP 서비스를 컨테이너 단위로 배포·게이트웨이 포워딩·실행 환경·관측성까지 중앙 관리하는 호스팅 플랫폼. Go
+  * [mcpfs: MCP Filesystem Tools | openai](https://github.com/openai/mcpfs)
+    * [MCP를 리눅스에 마운트? open ai에서 재밌는걸 공개함 | Hika Maeng](https://www.facebook.com/hika00/posts/pfbid02vKjHurkTKkdpvTreWxLt6GphiXAERskpJPJcbUeGeMhUNJCU18jGQF7ErPVKxrFol)
+    * MCP 서버 하나 이상을 읽기 전용 파일시스템으로 노출. Linux FUSE로 마운트하거나 virtio-fs로 게스트 VM에 제공하고, 리소스·스킬은 일반 Unix 도구로 열며 각 도구는 옵션이나 JSON 입력을 받는 셸 명령으로 실행. 개발자 데모이며 신뢰하는 서버에만 쓰라고 명시
+    * Facebook 글의 해석: MCP를 개별 도구로 호출하지 않고 전부 bash로 처리하며 사용법만 스킬로 등록하면 되는 구조로, 도구를 bash로 통일하려는 Codex의 방향과 맞음
   * [mcp-gateway: MCP Gateway and Registry](https://github.com/aarora79/mcp-gateway)
     * [AI Agent Capabilities: Dynamic Tool Discovery & Invocation](https://www.linkedin.com/posts/amit-arora-539120a_mcp-gateway-registry-dynamic-tools-activity-7330040487757639680-h-L8/)
     * [MCP Gateway Registry dynamic tools - YouTube](https://www.youtube.com/watch?v=ZXU8f6NwgE4)
@@ -5806,6 +5819,9 @@ Artificial Intelligence
   * 컨텍스트 윈도우 압축 시 안전 지시 누락으로 이메일 200통 삭제. 원격 킬 스위치 부재, 과도한 권한 설정이 원인. 입력 신뢰 수준 분류, 인간 승인 필수화 제안
 * [ClawJacked Flaw Lets Malicious Sites Hijack Local OpenClaw AI Agents via WebSocket](https://thehackernews.com/2026/02/clawjacked-flaw-lets-malicious-sites.html)
 * [Large reasoning models are autonomous jailbreak agents](https://www.nature.com/articles/s41467-026-69010-1)
+* [jailbreaks: LIST OF ALL MY JAILBREAKS | togg53192-cmd](https://github.com/togg53192-cmd/jailbreaks)
+  * 26개 이상 모델을 겨냥한 프롬프트 32개 모음. 시스템 프롬프트, 페르소나 정의, 워크스페이스 정책, `AGENTS.md`, Ollama Modelfile 형식이며 대상은 GLM·DeepSeek·Kimi·Qwen 같은 오픈웨이트와 Claude·Gemini·Grok 등
+  * 지시 계층, 페르소나 설정, 프롬프트 충돌이 모델 동작에 미치는 영향을 기록한 연구·교육용이라고 명시. 프롬프트 인젝션 방어를 연구하는 쪽에서 참고할 자료
 * [Vibe Quant Insight 고스트 인 더 쉘 - 인간의 얼굴을 하지 않은 전쟁 | Dennis Kim](https://www.linkedin.com/pulse/vibe-quant-insight-고스트-인-더-쉘-인간의-얼굴을-하지-않은-전쟁-dennis-kim-p3vhc)
   * 攻殻機動隊를 렌즈로 AI 통제 실패를 다룬 칼럼. 보상 해킹(reward hacking)과 스키밍(scheming)의 차이, deliberative alignment의 한계를 짚고, 2026년 7월 일련의 AI 에이전트 사건들이 모두 Irregular 스타트업의 네트워크 오설정이라는 한 지점으로 수렴했음을 분석
 * [Measuring AI capabilities in intelligence targeting and conventional weapons | Anthropic](https://www.anthropic.com/research/intelligence-targeting-conventional-weapons-capabilities)
@@ -6648,6 +6664,8 @@ Artificial Intelligence
     * HKU(Bingxi Zhao·Jiahao Zhang 외, Chao Huang). LLM은 정적 사전학습 지식에 의존하고 RAG는 개인화된 안내형 피드백이 약하다는 문제의식으로, 인용 근거 문제 튜터링과 난이도 보정 문제 생성을 통합한 완전 오픈소스 에이전트 프레임워크—정적 지식 근거와 동적 학습자 메모리를 결합한 하이브리드 개인화 엔진이 학생의 변화하는 요구에 맞춰 상호작용마다 적응(v3, 2026-07-09)
   * [AI-Tutor | 0xSojalSec](https://github.com/0xSojalSec/AI-Tutor)
     * DeepTutor v0.1 README를 그대로 담은 사본 레포(AGPL-3.0)—대용량 문서 지식 Q&A, 인터랙티브 학습 시각화, 지식 강화, 딥 리서치·아이디어 생성. 원본은 HKUDS/DeepTutor
+  * [DeepTutor: 학습 이력을 기억하는 개인화 AI 튜터 | fornewchallenge](https://fornewchallenge.tistory.com/2011)
+    * 질문이 들어오면 작업공간 자료·노트·이전 대화를 함께 보고 chat, solve, question, research 중 맞는 능력을 실행한 뒤 답과 기억을 남겨 다음 세션에 쓰는 흐름을 해설. 기억 반영은 설정과 기능에 따라 달라 `memory show`로 확인하라고 조언
 * [Deep Work for QA — AI 네이티브 QA 워크플로우 플랫폼 | jinjin1](https://github.com/jinjin1/Deep-work-for-QA/blob/main/README.ko.md)
   * [바이브코딩으로 만든 사내 도구, 사내 로컬 네트워크에서 운영하기 — Deep Work for QA | Yongjin Jin | LinkedIn](https://www.linkedin.com/posts/yongjinjin_deep-work-for-qareadmekomd-at-main-jinjin1-activity-7439015116542705664-GQuH)
   * Chrome 확장(Manifest V3)으로 화면을 캡처하면 그 시점의 콘솔 로그·네트워크 요청·브라우저 환경 정보를 함께 수집하고 드로잉·텍스트·화살표로 표시해 이슈로 만들면 팀원이 웹 대시보드에서 조회·필터·상태 관리. 바이브코딩으로 만든 사내 도구를 외부 클라우드 없이 운영하는 컨셉—데이터 외부 전송·회원가입 없이 맥 미니 같은 로컬 서버에 설치 스크립트로 세팅. Hono+SQLite(Drizzle)+Next.js 15, TypeScript
@@ -7552,6 +7570,10 @@ Artificial Intelligence
     * [Claude Cookbook: 에이전트부터 RAG·멀티모달·운영까지 | GeekNews](https://news.hada.io/topic?id=31793)
     * Claude 애플리케이션 구현 실전 가이드·예제 모음. 에이전트 구축, RAG, 도구 사용, 멀티모달, 평가부터 Agent SDK·Managed Agents의 멀티에이전트 조율·세션 관리·배포·장애 대응 운영 패턴까지
   * [claude-quickstarts: A collection of projects designed to help developers quickly get started with building deployable applications using the Claude API | anthropics](https://github.com/anthropics/claude-quickstarts)
+    * [Knowledge wiki with a dynamic workflow | claude-quickstarts](https://github.com/anthropics/claude-quickstarts/tree/main/managed-agents/knowledge-wiki)
+      * [Anthropic이 문서 기반 지식 관리 시스템인 Knowledge Wiki 오픈 소스 템플릿을 공개했습니다 | 이상선](https://www.linkedin.com/posts/soulai_anthropic-claude-aislsstwswktxu-share-7535347541278646272-Tbx0/)
+      * 문서 묶음을 한 번 읽어 Claude Managed Agents 메모리 스토어의 Markdown 위키로 만든 뒤 위키에서 답하는 튜토리얼. 모든 사실에 출처를 달고, 문서 간 충돌과 대체된 수치를 지우지 않고 그대로 남김
+      * README 벤치마크 수치로 작은 모델이 위키를 쓰면 원문을 검색하는 큰 모델과 1점 이내로 답하고 답변당 비용은 약 15분의 1. 구축 비용 약 19달러는 질문 약 240건이면 회수. 예제는 SEC 공시로 하는 M&A 실사
     * 구 anthropic-quickstarts(Python, MIT, 20.7k stars). 그대로 확장해 쓰는 출발점 프로젝트들—지식 베이스에 접근하는 고객 지원 에이전트, 인터랙티브 데이터 시각화로 채팅하며 분석하는 금융 데이터 분석가, 최신 `computer_toolset`을 지원하는 컨테이너형 Computer Use 데모, 컨테이너 대신 macOS 데스크톱에서 직접 도는(VM 권장) 교육용 컴퓨터 사용 에이전트 레퍼런스 Computer Use Best Practices, Browser Use 데모 등
   * [Scaling Managed Agents: Decoupling the brain from the hands | Anthropic](https://www.anthropic.com/engineering/managed-agents)
     * [What is Claude Managed Agents? - YouTube](https://www.youtube.com/watch?v=NLWiIj47IdI)
@@ -8430,6 +8452,9 @@ Artificial Intelligence
     * 6계층 요구사항 도출(Goal→Context→Decisions→Requirements→Scenarios→Tasks), spec.json 기반 결정론적 실행, 24 Skills + 21 Agents + 18 Hooks
   * [hwp2md: HWP(한글 워드프로세서) 문서를 Markdown으로 변환하는 도구](https://github.com/roboco-io/hwp2md/tree/main)
     * [바이브 코딩 튜토리얼: hwp2md 프로젝트 사례](https://github.com/roboco-io/hwp2md/blob/main/docs/vibe-coding-tutorial.md)
+  * [icm-architect: Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one | RinDig](https://github.com/RinDig/icm-architect)
+    * ICM(Interpretable Context Methodology)은 오케스트레이션 코드 대신 구조를 씀. 번호 붙은 폴더가 순서를, 계층이 컨텍스트 범위를, Markdown 파일이 상태를 담아 에이전트 하나가 맞는 파일을 읽으며 일함
+    * Build 모드는 설명한 업무에서 단계와 점검을 뽑아 최소 워크스페이스를 만들고, Restructure 모드는 기존 폴더를 감사해 이전 계획을 승인받은 뒤 옮김. 기본 요소는 sequence, shelf, catalog이며 단계마다 점검을 둠
   * [ii-queue-runner: Self-hosted GitHub Actions on Apple Silicon with AI agent triggers](https://github.com/intelligent-iterations/ii-queue-runner)
     * Apple Silicon Mac에서 Tart VM 기반 셀프호스트 GitHub Actions. @claude/@codex 멘션으로 AI 에이전트 트리거, 동적 작업 프로필, 유휴 자원 제로
   * [im-not-ai (Humanize KR): 한글 AI 티 제거기](https://github.com/epoko77-ai/im-not-ai/)
@@ -9358,6 +9383,11 @@ Artificial Intelligence
   * Codex·Claude Code·Cursor·OpenClaw·Hermes·WorkBuddy 등 여러 에이전트에 Skill 기반 호스트 어댑터로 하나의 공유·검사가능 메모리를 제공
 * [MimikaStudio: AI-powered animation and motion capture](https://github.com/BoltzmannEntropy/MimikaStudio)
   * [MimikaStudio | GeekNews](https://news.hada.io/topic?id=27628)
+* [mini-codex-from-scratch: Build Mini-Codex, a lightweight Codex-inspired desktop agent, with Codex and the OpenAI Agents API in a step-by-step tutorial | ksmin23](https://github.com/ksmin23/mini-codex-from-scratch)
+  * [Codex로 Mini-Codex 만들기](https://ksmin23.github.io/mini-codex-from-scratch/)
+  * [코딩 에이전트가 어떻게 동작하는지 배우고 싶다면, 직접 만들어 보세요 | Sungmin Kim](https://www.linkedin.com/posts/sungminkim23_codex-agentsapi-aiagents-share-7535740327144460288-ESa2/)
+  * OpenAI Agents API의 관리형 Codex Harness에 연결되는 Tauri 데스크톱 에이전트를 Codex와 함께 만드는 4개 챕터, 21개 단원 실습. 스트리밍 채팅에서 시작해 대화 저장, 폴더 연결과 스냅샷, 승인, MCP, Skills, 위임, 지속 목표, 줄 단위 변경 피드백까지 더함
+  * 단원마다 복사해 쓰는 Codex 프롬프트와 확인할 동작이 있고 완성 앱은 API 키 없이 fixture로 체험 가능. 글쓴이는 루프와 세션 관리를 API에 맡겨 진행 표시와 사용자 확인 설계에 집중하고, 낯선 Rust를 만들면서 익히는 것을 목표로 듦
 * [mini-swe-agent: The 100 line AI agent that solves GitHub issues or helps you in your command line](https://github.com/SWE-agent/mini-swe-agent)
   * [mini-SWE-agent documentation](https://mini-swe-agent.com/)
   * [🪶 mini-SWE-agent : 100줄 파이썬으로 SWE-bench 74% 넘긴 MIT 에이전트 | James AI Explorer](https://fornewchallenge.tistory.com/entry/%F0%9F%AA%B6-mini-SWE-agent-100%EC%A4%84-%ED%8C%8C%EC%9D%B4%EC%8D%AC%EC%9C%BC%EB%A1%9C-SWE-bench-74-%EB%84%98%EA%B8%B4-MIT-%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8)
