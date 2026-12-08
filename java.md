@@ -180,6 +180,10 @@ Java
 * [How Netflix Really Uses Java - YouTube](https://www.youtube.com/watch?v=BaUrpq_7KMk)
   * [VidiGo How Netflix Really Uses Java.mp4](https://vidigo.ai/share/summary/58b210aaa708)
   * [넷플릭스가 실제로 자바를 사용하는 방법 | 완벽한 영상요약, 릴리스에이아이 | Lilys AI](https://lilys.ai/digest/531301)
+* [Evolving the Java Language: An Inside Perspective | Java - YouTube](https://www.youtube.com/watch?v=fJP3s1A5jGY)
+  * [Java는 기존 코드를 깨뜨리지 않고 어떻게 진화하는가 | GeekNews](https://news.hada.io/topic?id=38571)
+  * JavaOne 2026 기조연설. Java 언어 아키텍트 Brian Goetz가 람다, 레코드, 패턴 매칭 등을 사례로 새 기능을 넣을 때 무엇을 검토하고 어떤 제안을 포기하는지 설명. 해결책보다 문제 이해가 먼저이고 목표는 새 기능이 처음부터 언어의 일부였던 것처럼 느껴지게 하는 것
+  * 예: 메서드 매개변수를 기본 final로 바꾸면 기존 코드가 깨지고, 람다에만 적용하면 선언 위치마다 규칙이 달라져 오히려 복잡해짐. 람다는 단일 메서드 인터페이스에 연결해 기존 라이브러리에서 쓰게 했고, 패턴 매칭은 익숙한 instanceof에서 시작해 switch로 넓힘
 * [Devoxx Greece 2024 - Java Language Update -- a look at where the language is going by Brian Goetz - YouTube](https://www.youtube.com/watch?v=bKwzONOGLxs)
   * [VidiGo Devoxx Greece 2024 - Java Language Update -- a loo](https://vidigo.ai/share/summary/9e4184b9e8d6)
   * [Devoxx Greece 2024 - Java 언어 업데이트 - Brian Goetz의 언어가 나아갈 방향 살펴보기 | 완벽한 영상요약, 릴리스에이아이 | Lilys AI](https://lilys.ai/digest/585507)
