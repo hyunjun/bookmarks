@@ -414,6 +414,8 @@ Algorithm
 * [Tutorial Summary: Paxos Explained from Scratch](http://www.ux.uis.no/~meling/papers/2013-paxostutorial-opodis.pdf)
 * [Patterns of Distributed Systems • Unmesh Joshi & James Lewis • GOTO 2024 - YouTube](https://www.youtube.com/watch?v=Dq7TLlnhSyc) Raft vs. Paxos
 * [The Raft Consensus Algorithm](https://raft.github.io/)
+  * [이해하기 쉬운 RAFT 알고리즘 | 쵸오비 - YouTube](https://www.youtube.com/shorts/yr8o84aeVJo)
+    * 2014년 USENIX ATC 논문 요약. Paxos가 너무 어려워 다시 설계한 합의 알고리즘으로, 리더·팔로워·후보 역할과 임기(term), 무작위 타임아웃 선거, 과반 복제 후 커밋되는 로그, 로그 불일치 복구, 뒤처진 후보에게 표를 주지 않는 규칙을 설명
 * [**Raft 분산 합의 알고리즘과 Python에서의 활용**](https://d2.naver.com/helloworld/5663184)
 * [Co-Designing Raft + Thread-per-Core Execution Model for the Kafka-API](https://www.infoq.com/presentations/raft-kafka-api/)
 * [Raft Engine: a Log-Structured Embedded Storage Engine for Multi-Raft Logs in TiKV](https://www.infoq.com/articles/raft-engine-tikv-database/)
