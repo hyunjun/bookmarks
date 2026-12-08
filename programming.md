@@ -8229,6 +8229,10 @@ Programming
   * [Netboot.xyz - 당신이 좋아하는 OS를 한 곳에 | GeekNews](https://news.hada.io/topic?id=16403)
 * [Operating Systems: Three Easy Pieces](https://pages.cs.wisc.edu/~remzi/OSTEP/)
 * [PureDarwin | Moving the Darwin community in the right direction!](http://www.puredarwin.org/)
+* [RenkuMobileOS: RenkuOS (Haiku) on the iPhone X (D221, A11 / T8015) | rainygirl](https://github.com/rainygirl/RenkuMobileOS)
+  * [RenkuOS를 개조하여 iPhone X 에서 구동되도록 한 RenkuMobileOS를 공개합니다 | JunHaeng Lee](https://www.linkedin.com/posts/rainygirl_renkuos%EB%A5%BC-%EA%B0%9C%EC%A1%B0%ED%95%98%EC%97%AC-iphone-x-%EC%97%90%EC%84%9C-%EA%B5%AC%EB%8F%99%EB%90%98%EB%8F%84%EB%A1%9D-%ED%95%9C-renkumobileos%EB%A5%BC-share-7535990598546178049-GkuY/)
+  * Haiku 포크인 RenkuOS를 iPhone X에서 돌리는 프로젝트. 터치 홈 화면, Wi-Fi, 블루투스 오디오, 스피커, 측면·볼륨 버튼, R World Radio 앱이 동작. checkm8(palera1n)과 PongoOS로 테더드 부팅해 RAM에서 실행하므로 iOS는 그대로이고 재부팅하면 iOS로 돌아옴
+  * 글쓴이는 BeOS 스타일 모바일 UI를 바닥부터 새로 짰고 작업은 Claude가 했다고 밝힘. 최신 iPhone에서는 안 되고 시험한 기기는 iPhone X뿐
 * [Think OS: A Brief Introduction to Operating Systems (PDF)](https://greenteapress.com/thinkos/thinkos.pdf)
   * Allen Downey의 무료 OS 입문서. 프로세스·가상 메모리·파일시스템·스레드·동기화 등 운영체제 핵심 개념을 C 프로그래밍 관점에서 간결하게 설명
 * [winix: A UNIX-style Operating System for the Waikato RISC Architecture Microprocessor (WRAMP)](https://github.com/halfer53/winix)
@@ -8237,6 +8241,11 @@ Programming
   * [진짜 되네요.. 리눅스에서 macos띄우기 | Larry Kim, AI Agents KR](https://www.facebook.com/groups/9546662462016100/posts/30480285818227126/)
     * 공개된 XNU를 리눅스 커널 모듈로 올려 리눅스에서 macOS를 띄웠다는 후기. 로컬 LLM Qwen 3.8 flash next에 프롬프트 하나를 주고 continue만 몇 번 쳐서 이틀쯤 걸렸다고 함
   * XNU(X is Not Unix)는 Mach 커널에 FreeBSD 구성 요소와 드라이버용 C++ API인 IOKit을 결합한 하이브리드 커널. x86_64와 ARM64를 지원하며 소스 트리 구조와 빌드 방법을 README에서 안내
+* [xnulinux: XNU as a loadable kernel module inside Linux (macOS personality for arm64 Linux) | AFK-surf](https://github.com/AFK-surf/xnulinux)
+  * [XNU Linux: Linux에서 완전한 OS X GUI 사용자 공간 실행 | GeekNews](https://news.hada.io/topic?id=37700)
+  * [이게 되네요. 리눅스에서 XNU 커널로 macos올리고 맥용 소프트웨어 빌드 및 dmg패키징까지 성공 | Larry Kim, AI Agents KR](https://www.facebook.com/groups/9546662462016100/posts/30544118358510538/)
+  * Apple 공개 소스로 빌드한 XNU를 수정하지 않은 arm64 Linux 커널에 `xnu.ko` 모듈로 올려 macOS 27 데스크톱과 Safari·Chrome까지 실행. XNU가 CPU와 MMU를 직접 다루고 하이퍼바이저 없이 macOS와 Linux 프로세스가 같은 CPU에서 동작
+  * Linux는 인터페이스 모듈 `fki.ko`로 메모리·타이머·파일·네트워크·GPU를 빌려줌. GeekNews 요약에 따르면 AMFI 패치와 SIP 완화가 필요하고 macOS 설치본은 사용자가 준비. Facebook 글은 amd64 리눅스에서 맥용 앱 빌드와 dmg 패키징에 성공했다는 후기
 * [Xv6, a simple Unix-like teaching operating system](https://pdos.csail.mit.edu/6.828/2019/xv6.html)
 
 # Paper
