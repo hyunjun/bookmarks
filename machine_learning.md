@@ -894,6 +894,13 @@ Machine Learning
 * [Understanding K-means Clustering in Machine Learning](https://towardsdatascience.com/understanding-k-means-clustering-in-machine-learning-6a6e67336aa1)
 * [Introduction to K-Means Clustering | Pinecone](https://www.pinecone.io/learn/k-means-clustering/)
 * [K-means Clustering From Scratch in Python Beginner Tutorial - YouTube](https://www.youtube.com/watch?v=lX-3nGHDhQg)
+* [2611.09501 e-means: outperforming k-means (in one-tenth the epochs)](https://arxiv.org/html/2611.09501v1)
+  * [e-means: 10x faster k-means at equal loss - Blog](https://e-means.github.io/)
+  * [e-means - 같은 테스트 오차에 약 10배 빠른 k-means | GeekNews](https://news.hada.io/topic?id=36907)
+  * [(PAPER CREW) 75년 묵은 K-means 알고리즘이 10배 빨라졌다는데 | CODER X DOX 코더엑스독스 - YouTube](https://www.youtube.com/watch?v=ffl0ASYQ50U)
+  * Meta FAIR가 낸 Lloyd k-means 대체 알고리즘. 미니배치로 클러스터별 합계와 개수를 지수이동평균으로 갱신하고, 데이터 수·클러스터 수에 따른 스케일링 법칙으로 감쇠율과 배치 크기를 정해 하이퍼파라미터 탐색이 필요 없음. Faiss `contrib/e_means`로 공개
+  * 논문 초록 기준 Lloyd의 25에포크 손실을 0.7~1.6에포크에 밑돌아 GPU 실행 시간이 12~102배 단축되고, 100억 개 DINO 임베딩을 1,600만 클러스터로 1.5에포크에 분할. 블로그와 GeekNews 요약은 큰 클러스터를 쪼개 비활성 클러스터를 복구하는 방식도 설명
+  * 영상은 매 반복 전체 데이터를 훑는 Lloyd 방식과 초반 이후 정체하는 미니배치 방식의 한계를 짚은 뒤 e-means의 원리와 벤치마크, RAG·Faiss 적용을 해설
 
 ## Clustering Python
 * [RFMT Segmentation Using K-Means Clustering](https://medium.com/@blaizh/rfmt-segmentation-using-k-means-clustering-76bc5040ead5)
