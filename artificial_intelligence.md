@@ -4147,6 +4147,12 @@ Artificial Intelligence
 * [MFlashKV: lets accelerator kernels read and write 4 KiB blocks on an NVMe SSD | MiniMax](https://github.com/MiniMax-AI/MFlashKV)
   * [MFlashKV ; 어떻게 SSD를 쓰면서도 속도를 유지했는지를 구체적인 수치로 설명하면 이렇습니다 | Larry Kim](https://www.facebook.com/groups/9546662462016100/posts/30553318000923907/)
     * [MFlashKV : KV 캐시를 SSD에 두고도 토큰 출력속도를 거의 그대로 유지하는 기술 | AI Agents KR](https://agentpla.com/channels/1572466922182672386/1579440267327438848)
+  * [MFlashKV — SSD에 둔 KV 캐시로 HBM급 속도, MiniMax의 모델·저장소 공동 설계 | Codedeck - YouTube](https://www.youtube.com/watch?v=Hbe0eGb2Ct8)
+    * 기존 프리페치 방식 Janus는 추측이 빗나가면 다시 읽느라 시간의 23.4%를 읽기 대기에 썼는데, 각 층이 두 단계 앞서 읽을 블록을 확정하는 룩어헤드로 1.7%까지 줄였다고 설명. 인덱스를 블록당 4,096바이트에서 288바이트로 압축하고 토큰 16개의 KV를 SSD 읽기 단위 4KiB에 맞춤
+    * 영상이 전한 MiniMax 자체 측정으로 Janus 대비 처리량 1.5~1.8배, 토큰 생성 시간 48~52% 감소. 모델을 학습 단계부터 함께 설계해야 해 아무 모델에나 붙일 수 없고 공개 코드는 GPU가 SSD를 직접 읽는 전송 부분뿐이라고 짚음
+  * [2606.09079 FlashMemory-DeepSeek-V4: Lightning Index Ultra-Long Context via Lookahead Sparse Attention](https://arxiv.org/html/2606.09079v3)
+    * DeepSeek-V4 구조 위에 Neural Memory Indexer를 얹어 앞으로 필요할 문맥을 예측하고 질의에 중요한 KV 청크만 GPU 메모리에 남기는 Lookahead Sparse Attention. 인덱서는 거대한 백본을 올리지 않고 듀얼 인코더로 따로 학습
+    * 논문 초록 기준 KV 캐시 점유를 전체 문맥 대비 평균 13.5%로 줄이면서 정확도는 유지하거나 평균 0.6%p 상승. 1M 문맥에서 GPU KV 캐시가 3.73GB에서 0.37GB로 줄고 H20 8장 서빙에서 처리량 2.8배
   * GPU(CUDA SM90+)나 Ascend 950 커널이 CPU를 거치지 않고 NVMe SSD의 4KiB 블록을 직접 읽고 쓰는 I/O 엔진. 대상 커널 모듈이 NVMe 컨트롤러를 독점 인수하므로 그동안 Linux는 해당 디스크에 접근하지 못하고, 쓰기는 파일시스템을 우회해 블록을 덮어씀
   * Facebook 글이 전한 MiniMax 자체 측정: 모델이 쓸 KV 캐시 블록을 2레이어 앞서 골라 계산 중에 SSD에서 미리 읽는 방식으로, 세션 768개에서 38.5K 토큰/초로 전부 HBM에 둔 38.8K의 99.3%. 공개 코드는 입출력 엔진 부분이고 제3자 검증은 아직 없다는 지적 포함
 * [Microsoft Designer (1) 스마트폰 | Pega Devlog](https://jehyunlee.github.io/2024/06/19/General-55-microsoftdesigner/)
