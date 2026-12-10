@@ -3054,6 +3054,10 @@ Docker
     * 폐쇄망 베어메탈 IDC에서 수백 대 규모 멀티클러스터·멀티테넌트 K8s를 관리형 네트워크 없이 직접 설계—kube-proxy 완전 제거, Cilium eBPF+BGP+EVPN
   * [Cilium-ClusterMesh 완전 정리: Kubernetes etcd, Sidecar etcd, KVStoreMesh, Global Service까지 | djdakf1234](https://djdakf1234.tistory.com/entry/Cilium-ClusterMesh-%EC%99%84%EC%A0%84-%EC%A0%95%EB%A6%AC-Kubernetes-etcd-Sidecar-etcd-KVStoreMesh-Global-Service%EA%B9%8C%EC%A7%80)
     * Cilium 1.16~1.19 기준 ClusterMesh 정리
+  * [한 몸에서 이웃으로: Cilium에서 분리해 eBPF로 다시 만든 n3r Egress Gateway | NAVER D2 - YouTube](https://www.youtube.com/watch?v=2_rpxkn_8ls)
+    * NAVER Engineering Day 10th 발표. 네이버 컨테이너 플랫폼은 Cilium의 Egress Gateway HA가 유료 기능이라 포트 샤딩과 BGP/ECMP로 자체 HA를 구현했고, 응답만 NAT 노드를 거치는 reverse DSR로 대역폭을 아낌. Cilium 포크는 버전 추적 비용과 eBPF 검증기의 명령어 한도 때문에 독립 eBPF 스택으로 분리해 Cilium보다 먼저 패킷을 가로채는 multi-prog 방식으로 재구현
+    * 설계 결정 넷: NAT 엔트리는 살아 있는 세션까지 지울 수 있는 LRU 대신 일반 해시 맵, 삭제 시점과 주체, 빈 포트 탐색은 최악의 경우를 보장하는 무작위 시작점 뒤 선형 탐색, 이벤트 전달은 perfbuf와 ringbuf 측정 비교
+    * 장시간 부하에서 드물게 나온 RST의 원인이 재전송 때 처리 CPU가 바뀌는 동시성 문제였고, 검증 도구를 만드는 데 구현보다 더 많은 노력이 들었다는 교훈. 분리한 덕에 Cilium의 GC 경쟁 조건 버그도 찾아냄
   * [Kubernetes Network & Cilium](https://www.notion.so/Kubernetes-Network-Cilium-1d4371f562ea4acdb5e679e376a7c992)
   * [Network Policy Editor for Kubernetes](https://editor.cilium.io/)
   * [Detecting a Container Escape with Cilium and eBPF](https://isovalent.com/blog/post/2021-11-container-escape)
