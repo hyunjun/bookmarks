@@ -2107,6 +2107,12 @@ Artificial Intelligence
   * [🐙 Octop : 한 대의 컴퓨터에서 여러 사용자·여러 에이전트를 돌리는 셀프호스팅 AI | fornewchallenge](https://fornewchallenge.tistory.com/entry/%F0%9F%90%99-Octop-%ED%95%9C-%EB%8C%80%EC%9D%98-%EC%BB%B4%ED%93%A8%ED%84%B0%EC%97%90%EC%84%9C-%EC%97%AC%EB%9F%AC-%EC%82%AC%EC%9A%A9%EC%9E%90%C2%B7%EC%97%AC%EB%9F%AC-%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8%EB%A5%BC-%EB%8F%8C%EB%A6%AC%EB%8A%94-%EC%85%80%ED%94%84%ED%98%B8%EC%8A%A4%ED%8C%85-AI)
   * Tencent Cloud의 오픈소스 셀프호스팅 AI 비서. 팀·가족·개인이 한 머신에서 여러 사용자가 여러 에이전트를 병렬로 돌리는 멀티 에이전트 구조로, 단일 프로세스 실행에 웹 콘솔·CLI·IM 연동(Feishu·DingTalk·QQ·WeChat·Telegram·Discord·WeCom)과 HTTP/SSE/WebSocket API. 운영 엔지니어·기자·육아 도우미처럼 장면별 전문가를 바꿔 쓰는 전문가 라이브러리·마켓, 전문가·스킬·서브에이전트 공유, MBTI 16종 페르소나, 코디네이터가 여러 전문가를 조율하는 AgentTeams(베타)
   * JWT 다중 사용자 격리·도구 승인·셸 명령 가드레일·PII 마스킹, OAuth·MCP 커넥터(Tencent Docs·Meeting 등), 로컬 디스크·Docker 샌드박스·PostgreSQL·COS/S3 중 고르는 워크스페이스 백엔드, Octop Memory 기반 이동 가능한 메모리, 문서 RAG 지식 베이스, 플러그인, IDE용 ACP 연동. 컴퓨터 조작(터미널 명령·웹 폼 작성·스크린샷). Python 3.12+
+* [OPCT OS: Multi-Resource · Multi-Agent · Human Life | CONNECT AI LAB](https://opct.ai/)
+  * [아깝지만 공개합니다, 8년 만에 완성한 AI 1인 기업 OS | CONNECT AI LAB - YouTube](https://www.youtube.com/watch?v=_seqtZ44BvU)
+  * [ELDO: AI Browser for Multi-Agents](https://eldobrowser.com/)
+    * 한 번 로그인한 세션을 여러 AI Space가 나눠 쓰며 Claude Code, Codex, Cursor를 병렬로 돌리는 로컬 전용 Chromium 브라우저. 메인 탭을 뺏지 않는 Live Monitor, 은행·2FA·승인 때 사람이 넘겨받는 Take Over, QR로 연결하는 모바일 승인을 제공하고 텔레메트리가 없다고 밝힘
+  * 흩어진 맥과 여러 AI 모델의 한도를 묶어 자동 분산하고, 직렬·병렬로 연결한 에이전트 팀을 워크플로와 시간표 루틴으로 24시간 돌리는 AI 1인 기업용 데스크톱 앱(macOS, Windows). 이름은 강화학습의 optimal policy에서 왔다고 설명
+  * 영상은 모델과 머신 연결, 도구·스킬·지식 설정을 거쳐 에이전트 셋(레딧 리서치, 스레드 글쓰기와 게시, 이미지 생성)을 만들어 워크플로로 엮고 루틴으로 등록하는 과정을 시연. 목표만 던지는 방식보다 워크플로로 쪼개야 에이전트 수와 토큰 사용을 예측할 수 있다는 주장
 * [OpenAgent: The Web3 AI Agent Solution](https://github.com/webisopen/OpenAgent)
   * A new framework for deploying verifiable AI agents on the open network, built for DeFAI and DeSci innovation
   * It brings compute verification for high stakes operations and lightning fast agent deployment
