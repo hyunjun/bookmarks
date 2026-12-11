@@ -746,6 +746,8 @@ Algorithm
 * [진정한 남자는 DB 안쓰고 이거 씀 - YouTube](https://www.youtube.com/watch?v=rIl5G2aVfMQ)
 * [Bloom Filters: Theory, Engineering Trade-offs, and Implementation in Go - InfoQ](https://www.infoq.com/articles/bloom-filters-practice-go-recommender/)
   * 추천 시스템 성능 최적화를 위한 Go Bloom 필터 구현. 아키텍처, Bloom 필터 메커니즘, 파라미터 튜닝, 프로덕션 제약 하 실전 교훈
+* [Bloom Filters by Example](https://llimllib.github.io/bloomfilter-tutorial/)
+  * 문자열을 입력하면 fnv·murmur 해시가 비트 벡터의 어느 칸을 켜는지, 포함 여부 검사와 거짓 양성 확률이 어떻게 바뀌는지 직접 눌러 보며 익히는 튜토리얼. 뒤쪽에서 해시 함수 선택 기준 등 심화 주제를 다룸
 
 # Problems
 * [**A collection of algorithms**](https://github.com/williamfiset/algorithms)
