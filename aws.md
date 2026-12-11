@@ -851,6 +851,7 @@ AWS
   * AWS MCP를 Claude 앱 커넥터로 붙이면 콘솔에서 하던 작업을 Claude 앱에서 실행 가능. 설정: 커넥터 메뉴→"aws" 검색→AWS MCP 선택·"+"→계정 호스팅 리전(us-east-1) 선택→Claude 접근 승인→커넥터 목록에서 확인. 테스트 프롬프트 예: "Lightsail 인스턴스 보여줘", "자동 스냅샷 정보 상세하게", "최근 6개월 사용 요금 보여줘", "그래프로 보여줘"
 * [Amazon Bedrock Runtime과 Mantle의 차이와 선택 기준 | whchoi98.github.io](https://whchoi98.github.io/docs/techblog/aiml/bedrock-runtime-vs-mantle/)
   * [Amazon Bedrock Runtime과 Mantle의 차이와 선택 기준 | Woo Hyung Choi](https://www.linkedin.com/posts/woohyungchoi_amazonbedrock-projectmantle-responsesapi-share-7529935888848519168-lzHy/)
+  * [Amazon Bedrock Runtime과 Mantle의 차이와 선택 기준 | AWS 기술 블로그](https://aws.amazon.com/ko/blogs/tech/bedrock-runtime-mantle/)
   * bedrock-runtime과 bedrock-mantle은 같은 추론 엔진·같은 토큰 단가이고, 받는 API와 한쪽에만 있는 기능(Guardrails·배치는 runtime, 서버 측 도구·비동기 추론은 mantle), IAM 액션·할당량·지표, 모델과 리전이 다름
   * AWS 문서는 새 애플리케이션을 bedrock-runtime에서 시작하고 그곳에 없는 기능·모델이 필요할 때 bedrock-mantle을 쓰라고 권고
 * [Amazon Ergo를 AWS GPU에 직접 올리는 방법과 Amazon Bedrock과의 비교 | whchoi98.github.io](https://whchoi98.github.io/docs/techblog/aiml/amazon-ergo-self-hosting-vs-amazon-bedrock/)
