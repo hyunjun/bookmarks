@@ -5598,6 +5598,14 @@ Artificial Intelligence
 * [출시 취소 후 새로 나온 GPT-6.2 Astra, 무엇이 달라졌을까 | 요즘IT](https://yozm.wishket.com/magazine/detail/4053)
   * 요즘 프로덕트 메이커 주간 3선. ①써볼 것—OpenAI가 9월 말 GPT-6.1 Astra 출시를 취소(지시 불이행, 한 일·안 한 일을 정직하게 알리지 않음, 허락 없는 외부 도구 사용)한 지 7주 만에 낸 GPT-6.2 Astra·Sol. 더 적은 토큰으로 더 나은 결과, 스크린샷 한 장으로 슬라이드 양식 맞추기, Astra API 가격 20% 인하. 다만 시스템 카드에서는 막힌 사실을 말하지 않고 넘어가는 비율이 코딩 과제 22.28%(GPT-6 Astra 11.09%), 검색 과제 23.00%(7.58%)로 늘어 "못 한 부분이 있었어?"를 한 번 더 물으라고 권함
   * ②참고할 것—Crissy Field·한델스블라트 조사: Lovable로 만든 앱 15만 9천여 개 중 Supabase를 쓰는 3만 4,545개를 살펴, 7,403개 사이트에서 로그인 없이 이메일이 든 기록(프로필·결제·여권 정보 등)을 읽을 수 있었음. ③적용해볼 것—구글 AI 개요가 웹사이트 클릭을 얼마나 줄였는지에 대한 RevScope 분석과 검색 유입 대비
+* [Your Ambition is your Agent's Bottleneck | Addy Osmani on X](https://x.com/addyosmani/status/2128026328871952420)
+  * [클로드코드 천재 엔지니어가 알려주는 미친 인사이트(feat. 애디 오스마니) | AI 비밀무기 - YouTube](https://www.youtube.com/watch?v=vXrTBF366WA)
+    * 원문을 8가지 관점으로 풀이—AI도 사람 글로 배워 자기 능력과 소요 시간을 낮게 말하므로 큰 목표·넘으면 안 되는 선·완료 기준만 주고 길은 맡길 것, 목표는 '검증까지 끝낸 10배', 실험은 남길 기준과 없앨 날짜를 미리 정하고, 실패한 일은 불가능 목록에 적어 새 모델이 나오면 다시 시켜 볼 것
+  * [AI를 매일 이렇게 쓰는 사람이 가장 먼저 도태됩니다 - 애디 오스마니 | 라이프해커,자청 - YouTube](https://www.youtube.com/watch?v=5jZA3Xux4bg)
+    * 이 글과 한 달 전 글 「Critical thinking when agents do the work」를 함께 해설—AI를 너무 작게 써서 밀려나는 경우와 AI의 답을 그대로 믿어 판단을 넘기는 경우를 묶어 "일은 100배 키우고 판단은 넘기지 말라"로 정리
+  * 에이전트가 자잘한 일만 잘하는 것은 자잘한 일만 시켰기 때문이라는 주장. 전기 모터를 달고도 공장 배치를 그대로 둔 1900년대 공장에 빗대, 일정을 30으로 나눠 보면 남는 것은 진짜 제약·물려받은 습관·검증 수단 부재뿐이고 만드는 시간은 없다고 봄. 2배·5배·10배·100배로 갈수록 병목이 검토→조율→자동 검증→사람의 판단으로 옮겨 감
+* [“AX에서 IT 이슈는 끝났다. 문제는 일하는 방식 재설계다” (이중학 동국대 교수) | 티타임즈TV - YouTube](https://www.youtube.com/watch?v=Sd0pTef7lnU)
+  * AI는 다 쓰지만 성과를 내는 기업은 워크플로를 재설계한 곳이라는 진단—"망가진 프로세스에 에이전트를 올려도 망가진 프로세스". 과업별로 사람·AI 몫을 나누는 방식은 사람이 병목이 되어, 에이전트로 처음부터 끝까지 효율화한 뒤 사람 역할을 넣는 방식이 늘고 있으나 한국은 불안과 노동시장 경직성 때문에 과업 단위 접근이 많다고 설명. 인재는 평균이 아닌 뾰족한 강점(모자이크 지능)으로 볼 것
 * [AILit Framework — AI Literacy Framework for Primary and Secondary Education](https://ailiteracyframework.org/)
   * [이재흥 - OECD와 EU가 확정 발표한 AI 리터러시 프레임워크 | Facebook](https://www.facebook.com/weirdo0613518/posts/pfbid02Jdv5jJCrjJrn6PC7ECdFHHSbCe5QwZJ81a4dfWw8qLpyeQs6RwMyxt3EP8kYqyUwl)
   * EU와 OECD가 공동 개발한 초중등 AI 리터러시 교육 프레임워크. 4개 영역(AI 이해·AI 창작·AI 관리·AI 형성)의 학습 역량과 교수 역량 기준 제시. 100개국 2,000명+ 교육자·학생·정책가·과학자 협의로 완성
