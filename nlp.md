@@ -7088,6 +7088,8 @@ NLP
   * [~PYRASIS.COM: 내 목소리를 TTS로 만들기(FastSpeech2)~](https://pyrasis.com/tts/2023/02/05/FastSpeech2-My-Voice-TTS)
   * [Korean-FastSpeech2-Pytorch: Implementation of Korean FastSpeech2](https://github.com/HGU-DLLAB/Korean-FastSpeech2-Pytorch)
 * [FireRedTTS2: Long-form streaming TTS system for multi-speaker dialogue generation](https://github.com/FireRedTeam/FireRedTTS2)
+* [Fish Audio S3 Pro: 세계 1위 텍스트 음성 변환 모델 | Fish Audio](https://fish.audio/ko/s3-pro/)
+  * 음성 에이전트용 TTS 모델—약어·금액·날짜·확인 코드·이름·주소처럼 틀리기 쉬운 표기를 문맥에 맞게 읽는 것을 내세움. 자사 페이지 기준 Artificial Analysis 발음 정확도 95.8%로 1위, 첫 소리까지 약 100ms, 68개 언어 지원(그중 40개는 유창)
 * [Free Text to Speech Online Converter Tools](https://www.text-to-speech.online/)
 * Frill [텐서플로우 라이트 이용한 혁신적인 음성 임베딩... 음성 AI모델, 온 디바이스로 구현하는 'FRILL' 오픈 소스로 공개](https://www.aitimes.kr/news/articleView.html?idxno=21321)
 * [g2pK: g2p module for Korean](https://github.com/Kyubyong/g2pK) 발음 생성 모듈. TTS의 전처리 모듈로 흔히 사용
