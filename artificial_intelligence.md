@@ -7486,6 +7486,8 @@ Artificial Intelligence
       * [awesome-claude-skills: A curated list of Claude Skills](https://github.com/BehiSecc/awesome-claude-skills)
       * [awesome-claude-skills: A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows — particularly Claude Code](https://github.com/travisvn/awesome-claude-skills)
       * [Skill_Seekers: Convert documentation websites, GitHub repositories, and PDFs into Claude AI skills with automatic conflict detection](https://github.com/yusufkaraaslan/Skill_Seekers)
+        * [Skill Seekers: 기술 문서와 소스 코드를 AI Skill 및 RAG 지식 자산으로 변환하는 오픈소스 솔루션 | digitalbourgeois](https://digitalbourgeois.tistory.com/5013)
+          * v3.9.0 기준 소개—문서 사이트·GitHub 저장소·PDF·영상·노트북·위키 등 18개 유형의 소스를 수집→분류→AI 보강→패키징→업로드 5단계로 처리해, 한 번 준비한 지식을 AI Skill(SKILL.md), RAG 청크, 벡터 DB, AI 코딩 어시스턴트용 컨텍스트 파일로 내보내는 구조. SPA 문서는 sitemap.xml·llms.txt·헤드리스 브라우저 3단계로 탐색하고 코드는 AST로 분석
     * [Claude Skills.. 앤트로픽에 $200를 내야하는 이유 - YouTube](https://www.youtube.com/watch?v=jxzpitU9YBg)
     * [Improving frontend design through Skills | Claude](https://www.claude.com/blog/improving-frontend-design-through-skills)
       * [Frontend design skills improvement | Claude](https://claude.ai/share/0ae73f21-ffd8-4b9a-96da-73f87d1afa0a)
