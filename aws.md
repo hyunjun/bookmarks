@@ -3306,6 +3306,10 @@ AWS
   * [AWS Certificate Manager(ACM) ACME 프로토콜 지원 | 동현김 | LinkedIn](https://www.linkedin.com/posts/%EA%B9%80-%EB%8F%99%ED%98%84-00b73a138_automate-public-tls-certificate-issuance-share-7478064653651222528-PsIe/)
   * CA/Browser Forum이 공개 인증서 최대 유효기간을 2027-03부터 100일, 2029년까지 47일로 줄이므로 수동 갱신은 불가능해짐—ACM이 Let's Encrypt와 같은 ACME 프로토콜의 완전관리형 서버 엔드포인트를 제공해 Certbot·Caddy·Traefik 등 ACMEv2 클라이언트로 EC2·컨테이너·온프레미스 워크로드의 공개 TLS 인증서를 자동 발급·갱신. 관리자는 중앙 거버넌스·IAM 접근 제어·도메인 범위 지정
   * 주의점(동현김): ACME 인증서 유효기간은 최대 45일(일반 ACM 관리형 198일), ELB·CloudFront·API Gateway 같은 AWS 통합 서비스에 바인딩 불가, 개인 키를 클라이언트가 보관해 키 관리 책임도 따라옴. 발급·갱신마다 도메인 단위 과금—FQDN 첫 1,000개 $1.00, 다음 1,000개 $0.50, 와일드카드 첫 500개 $5.00
+* [AI가 바꾼 공격의 경제학, 클라우드가 바꾸는 방어 비용 :: ROBOCO](https://roboco.io/posts/ai-cloud-security)
+  * 정도현(로보코). AI로 공격자는 취약점을 엮고 사람을 속이는 수고가 줄었는데, 방어 쪽은 경보를 받아도 서비스를 내려도 되는지 답할 담당자를 찾는 데 시간이 든다는 진단—행사 뒤 방치된 경품 신청 서버를 예로 듦
+  * AWS의 11월 업데이트와 re:Invent 2026 보안 자동화 정리: 취약 프로그램이 실제 실행 중이면 심각도를 올리는 Security Hub, Inspector의 실행 경로 도달 가능성 분석, GuardDuty 경보를 조사하고 사전 허용 범위에서 격리하는 Continuum for threats(제한 공개, 서울 리전 미지원) 등
+  * 결론은 아키텍처 검토 때 "새벽 두 시에 경보가 울리면 우리 팀이 직접 할 일은 무엇인가"를 함께 적어 보라는 것—Lambda 같은 서버리스는 운영체제·런타임 패치를 AWS에 맡겨 애플리케이션과 접근 권한에 집중하게 해 주지만, 과도한 권한 회수와 데이터 보관·삭제는 여전히 고객 몫
 * [cloudfox: Find exploitable attack paths in cloud infrastructure](https://github.com/BishopFox/cloudfox)
   * [Introducing CloudFox | Bishop Fox](https://bishopfox.com/blog/introducing-cloudfox)
   * AWS(34개)/Azure(4개)/GCP(60개) 커맨드로 클라우드 인프라 공격 경로 탐색. IAM 권한 분석, 노출 엔드포인트 발견, 크로스 계정 접근 벡터 매핑
