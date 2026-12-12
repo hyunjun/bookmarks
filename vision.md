@@ -406,6 +406,11 @@ Vision
 * [anymove: Motion capture for any creature from one AI video: two cameras in one frame, a DINOv2 joint reader, the rig fitted in both views, a GLB out | patch-gg](https://github.com/patch-gg/anymove)
   * AI 영상 하나로 리깅된 생물의 애니메이션을 만드는 파이프라인. 영상 모델이 한 프레임에 정면과 측면 두 카메라로 찍게 하고, 그 생물 전용으로 학습한 관절 판독기가 두 뷰에서 관절을 찾아 3D로 고정한 뒤 리그를 프레임마다 맞춰 GLB로 내보냄
   * 포효·내려찍기 같은 큰 단일 동작과 두 발·네 발 보행에 강하고, 여덟 다리 보행·눕기·새 날개·꼬리 휘두르기는 약하다고 README가 밝힘. NVIDIA 카드와 Blender가 필요하며 README 기준 쓸 만한 동작 하나에 약 3달러, 캡처한 클립의 58%만 검사를 통과
+* [BEN3: Background Erase Network | PramaLLC · Hugging Face](https://huggingface.co/PramaLLC/BEN3)
+  * [Background Removal API for Developers | BackgroundErase](https://backgrounderase.com/)
+  * [ComfyUI-BEN3: ComfyUI custom nodes for BEN3 (Background Erase Network) with safetensors support](https://github.com/yebisu0529-ship-it/ComfyUI-BEN3)
+    * `.safetensors`·`.pth` 체크포인트를 불러오는 모델 로더와 배경 제거 노드. 정밀도(fp16·bf16·fp32) 선택, 이미지 배치·영상 프레임 묶음 처리, 투명 RGBA 또는 단색 배경 합성과 마스크 출력 지원
+  * 다중 가설 분할과 DINOv3 인코더 기반의 이미지·영상 배경 제거 모델. 공개본은 다중 가설 생성기까지이고, 경계 보정을 맡는 융합 네트워크가 든 전체 모델은 backgrounderase.com 웹 데모·API·라이선스로만 제공
 * [CLOUD VISION API](https://cloud.google.com/vision/)
   * [구글 클라우드 비젼 API 사용하기 (Google Cloud Vision API)](http://bcho.tistory.com/1075)
   * [Explore the Galaxy of images with Cloud Vision API](https://cloud.google.com/blog/big-data/2016/05/explore-the-galaxy-of-images-with-cloud-vision-api)
