@@ -130,6 +130,10 @@ Monitoring
     * 크기를 다르게 배치
     * 중요한 패널은 색상을 사용해서 사용자의 시선 유도 가능
   * 목적에 맞는 올바른 메트릭을 사용해야 하는데 RED나 USE 방법론이 도움
+* [Grafana Labs Introduces Specialized Open Weight and Decision Models for Observability to Help Teams Run and Trust AI Agents | Grafana Labs](https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/)
+  * [Grafana, Observability를 위한 특화 AI 모델 공개 | GeekNews](https://news.hada.io/topic?id=38788)
+  * O11y-1 Flash는 Qwen3.8-27B를 Grafana Assistant 작업 세션 11,976건으로 미세 조정한 오픈 웨이트 모델로, 자체 인프라에서 대시보드 작성·쿼리·장애 조사를 수행. 자사 공개 벤치마크 o11y-bench에서 64개 과제 중 52개를 세 번 모두 성공했다고 발표(같은 순위표의 Qwen3.8-27B 최고 기록은 41개)
+  * Gavel-1은 에이전트 대화를 읽고 사용자 요청의 실패·부분 성공·성공 확률을 매겨 사람이 검토할 대화를 골라내는 판정 모델군. Flash·Nano는 가중치 공개, 가장 큰 모델은 Grafana Cloud 비공개 프리뷰
 * [Amazon Managed Grafana](https://aws.amazon.com/ko/grafana/)
   * [Amazon Managed Grafana 사용기. 미국 동부(버지니아 북부) 및 유럽(아일랜드) 리전에서 평가판으로… | by 송지혜 | Cloud Villains | Sep, 2021 | Medium](https://medium.com/ctc-mzc/amazon-managed-grafana-%EC%82%AC%EC%9A%A9%EA%B8%B0-956bb5bace32)
   * [Visualizing Time-Series Data with Snowflake and Amazon Managed Grafana (AMG) | by James Sun | Snowflake | Medium](https://medium.com/snowflake/visualizing-time-series-data-with-snowflake-and-amazon-managed-grafana-amg-40a043c275fd)
