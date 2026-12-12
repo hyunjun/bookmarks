@@ -3250,6 +3250,10 @@ App
 * [stacknotes.io](http://www.stacknotes.io/home)
 * [Standard Notes | A Simple And Private Notes App](https://standardnotes.org/)
 * [Stormah: Own Your Data](https://stormah.com/) your notes, stored in your git repo
+* [tela: Open-source, self-hostable markdown team wiki with a built-in MCP server — so AI agents read, write, and search your docs as first-class teammates](https://github.com/zcag/tela)
+  * [tela — the agent-native team wiki your AI reasons over](https://telawiki.com)
+  * [tela: MCP와 AI 문서 자동화를 지원하는 오픈소스 마크다운 팀 위키 | digitalbourgeois](https://digitalbourgeois.tistory.com/5009)
+  * 사람이 브라우저에서 편집하는 위키를 에이전트도 내장 MCP 서버(`/api/mcp`)로 검색·읽기·쓰기 하도록 만든 팀 위키—도구별 쓰기 권한 지정 가능. 문서 원본은 항상 마크다운으로 저장하고, Yjs 실시간 공동 편집, PostgreSQL 전문 검색과 pgvector 시맨틱 검색, 소스에서 위키 페이지를 초안 작성·유지하는 문서화 엔진 Atlas를 제공
 * [Thunk Notes | The Modern Daily Thinking Tool](https://www.thunknotes.com/)
 * [Transno - Outlines, Notes, Mind Map](https://transno.com/)
   * [Transno 트랜스노 생각 정리하기 끝판왕](https://www.howtodo.kr/2020/11/transno.html)
