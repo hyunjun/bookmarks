@@ -449,6 +449,9 @@
   * [NoteCalc - 사용하기 편한 노트형 계산기 | GeekNews](https://news.hada.io/topic?id=3452)
 * [Nucleon is a dynamic TCP load balancer written in Rust](https://github.com/NicolasLM/nucleon)
 * nushell [Introducing nushell](http://www.jonathanturner.org/2019/08/introducing-nushell.html)
+* [ohmyrust: AI coding agent skill & zero-dep CLI toolkit for Rust build caching, fast iteration, strict Clippy lints, GPU GUI (rune), and verified porting](https://github.com/agnogad/ohmyrust)
+  * [ohmyrust: Pure-Rust AI-Agent Toolkit and MCP Server](https://agnogad.github.io/ohmyrust/)
+  * 코딩 에이전트가 쓴 Rust가 컴파일은 돼도 생기는 문제(여러 `RUSTC_WRAPPER` 중첩, `./target` 비대화, `.unwrap()` 남발, 건너뛴 검사를 통과했다고 보고)를 막는 단일 바이너리. `doctor`로 래퍼 충돌 감지, `init`으로 엄격한 clippy·lints·deny 설정 생성, `gate`로 모든 검사를 돌리고 빠진 도구는 degraded로 표시하는 audit→scaffold→build→gate 루프 제공
 * [ox: An independent Rust text editor that runs in your terminal!](https://github.com/curlpipe/ox)
 * packem [Introducing Packem: a super fast experimental bundler written in Rust](https://medium.freecodecamp.org/introducing-packem-a-super-fast-experimental-bundler-written-in-rust-e981af875517)
 * [pirate - A command-line arrrrguments parser, written in Rust](https://github.com/zcdziura/pirate)
