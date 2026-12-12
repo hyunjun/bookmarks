@@ -362,6 +362,8 @@ Finance
 * [awesome-ai-in-finance: A curated list of awesome LLMs & deep learning strategies & tools in financial market](https://github.com/georgezouq/awesome-ai-in-finance)
   * [How People use AI in Finance](https://medium.com/@zousongqi0213/how-people-use-ai-in-finance-59f0a7512b4)
   * AI 기반 거래 에이전트, 백테스팅 프레임워크, 기술적 분석 라이브러리, 데이터 소스 등 정량적 금융 분석 종합 가이드
+* [awesome-chatgpt-trading: Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents and GPT-6.3 Astra as the brain](https://github.com/51bodila/awesome-chatgpt-trading)
+  * 두 갈래로 구성—①배우기: 학습 지도·30일 계획·전략 44개·실행 가능한 백테스트 13개·ChatGPT 프롬프트 100개로 ChatGPT나 Codex를 튜터로 삼는 퀀트 입문 과정 ②바로 매매: Vibe-Trading·TradingAgents·ai-hedge-fund 위에 GPT-6.3 Astra를 얹어 아이디어 작성→백테스트→강세·약세 위원회 토론→GO/GO SMALLER/NO-GO 판정(진입·손절·목표가·수량)까지 내는 desk. 기본은 리서치와 Alpaca 모의 주문이고 실거래는 직접 켜야 함
 * [Awesome-finance-skills: Plug-and-play agent skills for financial analysis](https://github.com/RKiding/Awesome-finance-skills)
   * 실시간 뉴스 수집, 주가 데이터, 센티먼트 분석, 시장 예측, 시그널 추적. OpenCode/Claude Code/OpenClaw 지원
 * [awesome-trading-agents: Curated list of LLM-driven trading agents, MCP servers, and agent skills for market research, strategy, and execution](https://github.com/LLMQuant/awesome-trading-agents)
