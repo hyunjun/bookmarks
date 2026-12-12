@@ -5936,6 +5936,9 @@ Artificial Intelligence
 * [10 Open-Source Projects for Securing AI Agent Skills | Generative Programmer](https://generativeprogrammer.com/p/10-open-source-projects-for-securing)
   * 에이전트 스킬 보안 스택을 스캐너·공급망 통제·샌드박스·런타임 거버넌스로 나눠 정리한 지도. 배경은 자율 에이전트가 주도한 Hugging Face 침입과, 공개 스킬 31,132개 중 26.1%에서 위험 패턴이 발견됐다는 SkillScan 분석
   * 10개: NVIDIA SkillSpector(설치 전 스캔), Cisco AI Defense Skill Scanner(규칙·YARA·AST·테인트 다중 정적 분석), SkillWard(의심 스킬을 샌드박스 실행으로 승격), Agent Audit(에이전트 저장소 전체 스캔), AgentShield(개발자 머신의 활성 설정 감사), Microsoft Agent Package Manager(매니페스트·잠금 파일·SBOM으로 설치 통제), NVIDIA Verified Agent Skills(서명·평가 증거), NVIDIA OpenShell(실행 중 에이전트 격리), Kubernetes Agent Sandbox, Microsoft Agent Governance Toolkit(행동마다 정책 게이트)
+* [Object Capabilities for AI Agents: Preventing Credential Leaks in Agentic Runtimes | InfoQ - YouTube](https://www.youtube.com/watch?v=vJNrnBdIqfg)
+  * Edera의 Ariadne Conill·Kavitha Daula 대담. 에이전트에 넓은 ambient 권한(OAuth 2 토큰 등)을 통째로 주는 대신, 권한을 좁혀 담은 전달 가능한 capability 객체를 넘기는 OCAP bounded authority 설명—토큰은 capability 안에 있고 에이전트는 꺼낼 수 없으며 허용된 API 호출만 로컬 브로커를 거쳐 나가므로 프롬프트 인젝션으로 자격 증명이 새지 않음
+  * 기존 애플리케이션에 점진적으로 도입할 수 있고, 전부 옮긴 뒤에는 네트워크를 끄고 capability로만 데이터가 드나들게 해 유출을 어렵게 만들 수 있다고 설명. 참조 구현으로 cap sudo·cap curl이 있고 cap MCP를 준비 중
 * [AdaptixC2: AdaptixC2 is a highly modular advanced redteam toolkit](https://github.com/Adaptix-Framework/AdaptixC2)
   * [Welcome | Adaptix Framework](https://adaptix-framework.gitbook.io/adaptix-framework)
 * [ADR: ADR secures enterprise AI agents through observability, security benchmarking, and threat detection. Deployed at Uber](https://github.com/uber/ADR/)
@@ -6619,6 +6622,9 @@ Artificial Intelligence
     * [AiderDesk로 구현하는 투명하고 통제 가능한 AI 에이전트 개발 환경 | digitalbourgeois](https://digitalbourgeois.tistory.com/4623)
     * Aider CLI의 GUI로 출발해 에이전트 작업을 관리하고 여러 모델·도구를 잇는 오케스트레이션 계층을 지향하는 플랫폼. 원칙은 투명성(토큰·컨텍스트 파일·코드 변경 제안 확인), 통제(도구 실행 승인, 파괴적 작업 허가, 작업 포크, 채팅 이력 편집), 확장성(Extensions·커스텀 도구·MCP). 저장소 단위 Project와 기능 개발·버그 수정 단위 Task로 관리하고 Git worktree로 작업마다 격리된 디렉터리에서 실험
   * 터미널에서 LLM과 페어 프로그래밍—새 프로젝트를 시작하거나 기존 코드베이스 위에서 작업하며 레포 전체의 맵을 만들어 큰 코드베이스에서도 동작, 변경을 자동 git 커밋, 셸 명령 실행. Claude·DeepSeek·OpenAI 등 클라우드와 로컬 LLM 거의 전부 연결. GitHub·pip 설치 680만·주당 150억 토큰, 최신 릴리스 새 코드의 88%를 aider 자신이 작성했다는 'Singularity' 지표를 사이트에 표시
+* [all-uncensored-ai: Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private](https://github.com/51bodila/all-uncensored-ai)
+  * [Every free uncensored AI model on the internet | Codila](https://0xcodila.com/uncensored-ai/)
+  * `uai` 명령이 GPU·RAM·남은 디스크를 읽어 기기에 맞는 가장 강한 무검열 모델(제작사 원본과 나란히 비교)을 고르고, Ollama와 모델을 설치한 뒤 남은 메모리에 맞춘 컨텍스트(8K~64K)로 `my-ai`를 구성. 속도 측정과 흔히 거절당하는 무해한 질문 20개 테스트 포함. 휴대폰은 RAM별 추천 파일과 설치 단계를 안내
 * [Alt - AI Lecture Notetaker](https://www.altalt.io/)
   * [alt - ai lecture notetaker | 이정연](https://www.linkedin.com/posts/pa-rang_alt-ai-lecture-notetaker-activity-7391336738700353536-o8yo) Local AI 강의 필기·요약앱, Alt를 완전 무료로 배포
   * [Lightning-SimulWhisper: An MLX/CoreML implementation of SimulStreaming. ~15x increase in performance](https://github.com/altalt-org/Lightning-SimulWhisper)
@@ -9303,6 +9309,9 @@ Artificial Intelligence
   * [expect: Expect tests your agent's code in a real browser | millionco](https://github.com/millionco/expect)
   * [Expect - 에이전트가 실제 브라우저에서 코드를 테스트하는 도구 | GeekNews](https://news.hada.io/topic?id=27865)
   * 코드 변경을 분석해 실제 브라우저 테스트 플랜을 자동 생성·실행하는 CLI—Claude/Codex를 에이전트 백엔드로 선택, 자연어로 테스트 흐름 지정, changes/branch 등 범위 옵션
+* [fastsh: Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe](https://github.com/QwinkleTee/fastsh)
+  * [fastsh: Windows AI 코딩 에이전트의 실행 속도 향상과 API 비용 절감을 위한 MCP 도구 | digitalbourgeois](https://digitalbourgeois.tistory.com/5007)
+  * Windows에서 코딩 에이전트가 느린 두 원인—명령마다 새 셸을 띄우는 비용과, 백그라운드 프로세스가 파이프를 잡고 있어 타임아웃(25~60초)까지 기다리는 문제—을 상시 실행 프로세스 하나로 해결. `rg`·`fd`·`jq` 등 내장 명령을 프로세스 생성 없이 실행하고, 열린 파이프는 150ms 뒤 닫으며, `run_batch`로 여러 명령을 한 번에 병렬 처리. 웹 페이지는 구조 요약만 인라인으로 돌려줘 후속 호출을 줄임
 * [Forge Orchestrator](https://forge.nxtg.ai/)
   * [forge-orchestrator: Multi-AI task orchestration. File locking, knowledge capture, drift detection](https://github.com/nxtg-ai/forge-orchestrator)
   * 같은 레포에서 Claude Code·Codex CLI·Gemini CLI를 조율. 단일 도구 내부 멀티에이전트(Claude Code의 20개 서브에이전트)는 잘 동작하지만 공유 상태가 없는 멀티 도구가 문제—Claude가 모듈을 리팩터하고 Codex가 리팩터 이전 인터페이스로 테스트를 갱신해 둘 다 저장하니 테스트가 깨지는 상황을 해결
