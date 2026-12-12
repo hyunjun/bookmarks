@@ -4083,6 +4083,9 @@ Programming
 * [Language Benchmark · 바이브 코딩 백엔드 언어 비교 | ROBOCO](https://roboco.io/language-benchmark)
   * 바이브 코딩 백엔드에는 어떤 언어가 맞을까—Claude Code(Sonnet 5.5·Opus 5.5)가 같은 RealWorld 백엔드를 TypeScript(Fastify·Prisma)·Python(FastAPI·SQLAlchemy)·Go(Gin·GORM)·Rust(Axum·SQLx)·C++(Drogon)로 언어·모델별 3회씩 구현(30/30 합격). 언어 런타임이 아니라 에이전트가 만든 코드를 구현 속도·성능·유지보수 24개 지표로 비교하고 가중치를 직접 조정 가능. 런타임은 AWS Fargate Spot ARM64(2 vCPU·1 GiB) 동일 조건에서 측정, 비용은 API 정가 환산
   * 사전 등록한 균등 가중치 기준 Sonnet 5.5 종합: Rust 78(5.1분·3,283 req/s·41 MB)·Go 75(4.3분)·TypeScript 63·C++ 60(처리량 최고 4,469 req/s지만 구현 13.9분·기능 추가 성공률 67%)·Python 60(구현 3.4분·합격당 $0.48로 가장 싸지만 511 req/s). Opus 5.5에서는 Go 74·C++ 64·Rust 62 순. 과제 1개·3회 반복이라 보편적 최상위 언어의 근거는 아니라고 명시, 자매 벤치마크는 모델·에이전트 조합을 비교하는 coding-agent-benchmark
+* [Zig, C, Rust and Go: Which One for Which Job · Mihalis Tsoukalos](https://www.mtsoukalos.eu/2026/12/zig-c-rust-and-go-which-one-for-which-job/)
+  * [Zig, C, Rust, Go 비교: 개발 목적과 프로젝트 환경에 따른 프로그래밍 언어 선택 기준](https://digital-lifelog.tistory.com/163)
+  * 네 언어를 고르는 개인 기준—C는 기존 C 프로젝트에 들어가는 코드나 C 컴파일러만 있는 하드웨어, Rust는 신뢰할 수 없는 입력을 읽어 메모리 버그가 곧 보안 문제인 프로그램, Go는 오래 유지할 네트워크 서비스와 하위 명령이 있는 CLI, Zig는 작은 도구·메모리를 직접 통제할 코드·C 라이브러리 호출. Zig는 1.0 전이라 릴리스마다 코드가 깨져 오래 손대지 않을 프로그램에는 쓰지 않는다고 함
 
 # Book
 * [My Top 100 Programming, Computer and Science Books: Part One](http://www.catonmat.net/blog/top-100-books-part-one/)
@@ -7910,6 +7913,7 @@ Programming
   * [11월 3주 소식(개발 + 인공지능 통합) | 컴퓨터 vs 책](https://jhrogue.blogspot.com/2026/11/b-11-3.html)
   * [11월 4주 소식(개발 + 인공지능 통합) | 컴퓨터 vs 책](https://jhrogue.blogspot.com/2026/11/b-11-4.html)
   * [12월 1주 소식(개발 + 인공지능 통합) | 컴퓨터 vs 책](https://jhrogue.blogspot.com/2026/12/b-12-1.html)
+  * [12월 2주 소식(개발 + 인공지능 통합) | 컴퓨터 vs 책](https://jhrogue.blogspot.com/2026/12/b-12-2.html)
 * [ByteByteGo Newsletter | Alex Xu | Substack](https://blog.bytebytego.com/)
 * [GN#114 신입 웹개발 커리큘럼과 SaaS 스타트업 부트스트래핑 도구 | GeekNews](https://news.hada.io/weekly/202137)
 * [goQuality-dev-contents: { 고퀄리티 개발 컨텐츠 모음 }](https://github.com/Integerous/goQuality-dev-contents)
