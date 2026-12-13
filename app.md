@@ -85,6 +85,9 @@ App
 * [blisk - Develop and test websites that look great and work fine on any device](https://blisk.io/)
 * [Bonsai | Web Browser for Research](https://bonsaibrowser.com/)
   * [Bonsai - 개발자 워크플로우를 도와주는 웹브라우저 | GeekNews](https://news.hada.io/topic?id=4976)
+* [bookorbit: BookOrbit: Your Reading Space](https://github.com/bookorbit/bookorbit)
+  * [BookOrbit - Your reading space](https://bookorbit.app)
+  * 전자책·PDF·오디오북·만화를 위한 셀프 호스팅 서재 겸 리더. iPhone·iPad·Apple Watch·웹·Kobo·KOReader 사이에서 읽은 위치·하이라이트·상태를 동기화. 전자책과 오디오북을 묶은 read-along, 새 책을 받아 정리해 주는 도서 요청, 스포일러 없는 AI 독서 도우미, OPDS·Send-to-Kindle, 다중 사용자와 OIDC/SSO, Hardcover·Readwise·StoryGraph 연동 제공
 * [Browsh](https://www.brow.sh/) a fully-modern text-based browser
 * [budget_tracker_tui: A simple TUI budget tracker app built in rust. Designed to track income and expenses and help visualize and gather basic insights from your transactions](https://github.com/Feromond/budget_tracker_tui) CLI 가계부
 * [calcure: Modern TUI calendar and task manager with minimal and customizable UI](https://github.com/anufrievroman/calcure)
