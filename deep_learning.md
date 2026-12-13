@@ -1725,6 +1725,10 @@ Deep Learning
   * [2601.11514 ShapeR: Robust Conditional 3D Shape Generation from Casual Captures](https://arxiv.org/abs/2601.11514)
   * [ShapeR: Code for the ShapeR research paper](https://github.com/facebookresearch/ShapeR)
   * Meta Reality Labs. 일상적으로 촬영한(casual capture) 이미지 시퀀스에서 조건부 3D 오브젝트 메시 생성. 기존 방법이 요구하는 깨끗한·가려짐 없는·잘 분할된 입력 없이, SLAM 포인트·이미지·VLM 캡션을 오브젝트별 멀티모달 조건으로 추출해 rectified flow transformer로 메시 생성
+* [Vega: Introducing Vega | Niantic Spatial](https://www.nianticspatial.com/blog/vega)
+  * [Niantic Spatial의 Vega: 피지컬 AI를 위한 3D 공간 재구성 및 시각적 위치 추정 기술](https://digital-lifelog.tistory.com/165)
+  * 생성 모델이 그럴듯한 세계를 상상한다면 Vega는 실제 현장을 미터 단위 축척의 3D(가우시안 스플랫·메시)로 재구성하고 그 안에서 기계의 위치·방향을 찾는 피지컬 AI용 파운데이션 모델. 장면별 최적화 대신 피드포워드로 예측하며, 공간 작업별 전문가 모듈이 장소마다 몇 MB짜리 neural map을 공유하는 구조를 지향
+  * 자사 발표 수치: 기존 자사 파이프라인 대비 재구성 평균 15배, 도시 규모는 500배 이상 빠르고, 360° 영상 1분을 1분에 처리. 야간·극단적 시점·수년 뒤 촬영 이미지도 한 지도에 맞춰 위치를 추정. 용도는 현장 점검, GPS가 안 되는 곳의 측위, 로봇 학습용 real-to-sim
 
 # Neural Network
 * [Google's AI Chief Geoffrey Hinton - How Neural Networks Really Work](https://www.youtube.com/watch?v=l2dVjADTEDU)
