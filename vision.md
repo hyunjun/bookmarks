@@ -529,6 +529,11 @@ Vision
   * [UniMate: SIGGRAPH Asia 2026 UniMate: One Unified Model to Animate Diverse Skeletons](https://github.com/Friedrich-M/UniMate)
   * Princeton·UC Berkeley·MIT·NTU. 리깅된 3D 에셋과 텍스트 프롬프트만으로 골격 구조가 제각각인 캐릭터를 하나의 모델로 애니메이션—카테고리 템플릿, 골격별 재학습, 추론 시 참조 모션이 필요 없음. 위상 인식 diffusion transformer가 골격 위상을 어텐션에 넣는 3가지 장치: 관절 쌍 관계·측지 거리 기반 그래프 어텐션 바이어스, 그래프 라플라시안으로 RoPE를 임의 운동학 트리로 일반화한 spectral RoPE, rest-pose 골격에서 어텐션 풀링한 전역 위상 조건
   * 두발·네발·조류·해양·곤충·뱀형 생물과 관절 강체까지 13,006개 모션 시퀀스를 통일 정규화·텍스트 쌍으로 묶은 UniML3D 데이터셋 공개(Truebones·Mixamo·Objaverse). 품질·일반화·효율에서 기존 방법을 앞서고 zero-shot 교차 위상 전이·중간 프레임 생성·확장·텍스트 편집 지원. 학습·추론 코드, Hugging Face 체크포인트, 임의의 리깅 GLB·glTF·FBX를 넣는 rig_preprocess, 3D 인터랙티브 데모 제공
+* [Unlimited-SVG: Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything | baidu](https://github.com/baidu/Unlimited-SVG)
+  * [Unlimited SVG Works · Trace On](https://unlimited-svg.github.io/)
+  * [🖼️ Unlimited-SVG: 이미지를 벡터로 다시 그리는 모델 | fornewchallenge](https://fornewchallenge.tistory.com/1992)
+    * 동작 구조(2048 캔버스 맞춤→비전 토큰 인코딩→SVG 텍스트 생성→`svg` 구간 추출·XML 파싱 검증)와 온도 설정 기준, transformers·vLLM 두 설치 경로를 정리. 출력 상한(예제 30,000토큰)에 닿으면 SVG가 중간에 끊겨 파일이 열리지 않으므로 검증 단계가 필요하다는 점을 짚음
+  * 어떤 이미지든 구조를 가진 편집 가능한 SVG로 다시 그리는 멀티모달 모델. DeepSeek-OCR 기반으로, DeepEncoder가 2048×2048 이미지를 비전 토큰 1024개로 압축하고 MoE 디코더가 토큰당 약 0.5B 파라미터만 활성화해 1만 토큰이 넘는 긴 SVG 출력도 로컬에서 감당한다는 설명. 도면·차트는 온도 0~0.3, 사진은 0.5~0.8 권장
 * [vatic is a free, online, interactive video annotation tool for computer vision research that crowdsources work to Amazon's Mechanical Turk](http://web.mit.edu/vondrick/vatic/)
 * [VICAR Open Source - We are pleased to announce that the VICAR Core is now available in Open Source form!](http://www-mipl.jpl.nasa.gov/vicar_open.html)
 * [VTK - The Visualization Toolkit (VTK) is an open-source, freely available software system for 3D computer graphics, image processing, and visualization](http://www.vtk.org/)
