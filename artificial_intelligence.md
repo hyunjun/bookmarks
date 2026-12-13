@@ -5614,6 +5614,11 @@ Artificial Intelligence
   * 에이전트가 자잘한 일만 잘하는 것은 자잘한 일만 시켰기 때문이라는 주장. 전기 모터를 달고도 공장 배치를 그대로 둔 1900년대 공장에 빗대, 일정을 30으로 나눠 보면 남는 것은 진짜 제약·물려받은 습관·검증 수단 부재뿐이고 만드는 시간은 없다고 봄. 2배·5배·10배·100배로 갈수록 병목이 검토→조율→자동 검증→사람의 판단으로 옮겨 감
 * [“AX에서 IT 이슈는 끝났다. 문제는 일하는 방식 재설계다” (이중학 동국대 교수) | 티타임즈TV - YouTube](https://www.youtube.com/watch?v=Sd0pTef7lnU)
   * AI는 다 쓰지만 성과를 내는 기업은 워크플로를 재설계한 곳이라는 진단—"망가진 프로세스에 에이전트를 올려도 망가진 프로세스". 과업별로 사람·AI 몫을 나누는 방식은 사람이 병목이 되어, 에이전트로 처음부터 끝까지 효율화한 뒤 사람 역할을 넣는 방식이 늘고 있으나 한국은 불안과 노동시장 경직성 때문에 과업 단위 접근이 많다고 설명. 인재는 평균이 아닌 뾰족한 강점(모자이크 지능)으로 볼 것
+* [Charts of the Week: Agents Take Cache | Moses Sternstein, a16z](https://www.a16z.news/p/charts-of-the-week-agents-take-cache)
+  * [Tae Hyung Kim - 에이전트가 이미 사람보다 10배 가까운 토큰을 쓰고 있다 | Facebook](https://www.facebook.com/socialego/posts/pfbid02pmtcqF2LJBpSRZmPg9iWKRvTmJvg1e3uAmbocK8PqxBGVEu7VkFoZZj3JmK7vLGnl)
+    * 자기 팀(Nexus Co-Scientist)에서도 에이전트가 사람의 10배 넘는 토큰을 쓰고 있고 이 추세면 내년 50배, 2~3년 안에 500배가 될 것 같다면서, "토큰을 50배, 500배 더 쓰면 과학적 발견도 그만큼 늘어날까"를 묻는 글
+  * OpenRouter의 State of AI 2026 자료 인용—에이전트로 분류된 API 키가 2월에 사람의 주간 토큰 사용량을 넘어섰고 지금은 약 10배, 전체 토큰의 약 80%를 쓰지만 지출 비중은 5월 이후 50% 안팎. 에이전트 입력 토큰의 93%가 캐시에서 읽히고(사람은 약 28%), 연초 대비 에이전트 토큰 단가는 거의 90% 하락
+  * 해석: 토큰 가격 하락은 모델 계층의 악재라기보다 캐싱으로 싸진 토큰이 에이전트라는 새 수요를 연 제번스 역설. 뒤쪽은 JPMorganChase의 중소기업 AI 도입 효과(도입 18개월 시점 초과 매출 성장 약 7%) 소개
 * [AILit Framework — AI Literacy Framework for Primary and Secondary Education](https://ailiteracyframework.org/)
   * [이재흥 - OECD와 EU가 확정 발표한 AI 리터러시 프레임워크 | Facebook](https://www.facebook.com/weirdo0613518/posts/pfbid02Jdv5jJCrjJrn6PC7ECdFHHSbCe5QwZJ81a4dfWw8qLpyeQs6RwMyxt3EP8kYqyUwl)
   * EU와 OECD가 공동 개발한 초중등 AI 리터러시 교육 프레임워크. 4개 영역(AI 이해·AI 창작·AI 관리·AI 형성)의 학습 역량과 교수 역량 기준 제시. 100개국 2,000명+ 교육자·학생·정책가·과학자 협의로 완성
@@ -7014,6 +7019,9 @@ Artificial Intelligence
     * 두 레포는 프롬프트 열거가 아니라 최전선에서 제품을 만드는 사람들의 **일하는 순서**—같은 모델을 써도 첫 결과를 그대로 받는 사람과 확인·검토를 거치는 사람의 결과가 다르기 때문. Pstack(Lauren Tan)은 검증에 무게: 핵심 `/create-verification-skill`이 프로젝트 전용 검증 스킬과 기능 점검표를 만들고, 에이전트는 작업 후 점검표대로 실제 앱을 실행해 확인(컴파일 성공·정적 검사·"다 됐다" 보고는 증거로 안 침), 앱이 바뀌면 점검표도 갱신. Tstack(Theo Browne)은 반영에 무게: `full-send`라고 말하면 변경 하나를 리뷰(다른 모델과 의견이 일치할 때까지 반복)→PR 작성→CI·리뷰 봇 지적 중 타당한 것 수정→조건 충족 시 머지까지 작은 스킬들을 차례로 불러 끝냄(머지 직전 멈추는 버전도). 둘을 이으면 확인→합의 리뷰→PR·CI→머지→점검표 갱신 하나의 워크플로. 공통점은 AI의 첫 결과를 믿지 않는 태도를 마음가짐이 아니라 순서 안에 넣어 둔다는 것
   * [요즘 자꾸 뜨는 pstack 어설프게 말고 제대로 파헤쳐 보기 | 김플립 - LLM 코딩 - YouTube](https://www.youtube.com/watch?v=u2oDdU6z4Bw)
     * X·유튜브에서 계속 보이는데 실제로 뭘 하는지 보여주는 곳이 없어 직접 뜯어본 영상—Lauren Tan(@poteto)은 누구인가, 먼저 "회사를 흉내 내는 스킬" gstack, pstack의 본질은 결국 SKILL.md, 원래는 Grok용이었다는 배경, Claude Code에 설치·설정하기. 『에이전틱 코딩 완성의 기술』 저자
+  * [자연어 사양을 어떻게 검증할까? RealWorld로 실험한 AI 코딩 하네스와 형식검증 :: ROBOCO](https://roboco.io/posts/pstack-formal-verification)
+    * 정도현(로보코). 9년 넘게 다듬어진 RealWorld 공식 사양에서도 자연어 설명과 스키마의 판정이 갈림—"최소 한 필드"라는데 빈 `user` 객체가 스키마를 통과. 권한 테스트를 TLA+로 모델링해 pstack의 `/statechart`(TLC)로 검사하니, 수정 요청에 403을 돌려주면서 본문은 바꿔 버리는 서버도 공식 테스트를 통과하는 6단계 반례가 나왔고 모의 서버로 재현(본문 재조회를 추가하면 실패)
+    * 권고: 자연어를 형식언어로 옮기는 단계에는 최상위 추론 모델을 쓰고 사람이 해석과 검증 범위를 확인할 것, 규칙·상태전이 대응표·반례와 대조군·재검사 조건을 하네스에 남겨 사양과 테스트가 바뀔 때마다 같은 검사를 돌릴 것. 에이전트가 "모든 테스트 통과"라고 하면 "가장 중요한 규칙을 일부러 어겼을 때 어느 테스트가 실패하는지"를 물어보라는 결론
 * [Qodo - AI Code Review: Deploy with confidence](https://www.qodo.ai/)
   * 엔터프라이즈 review-first AI 코드 리뷰 플랫폼(코파일럿 아닌 거버넌스). PR 리뷰(GitHub/GitLab/Bitbucket/Azure DevOps), Qodo CLI, Context Engine(코드베이스+의존성+PR 히스토리 인덱싱), Rules System, IDE 통합(VS Code/JetBrains). 15+ 전문 리뷰 에이전트(버그·테스트 커버리지·문서·체인지로그), 멀티 모델(Anthropic/OpenAI/Gemini/NVIDIA), 멀티 레포 컨텍스트. Zero retention·SOC 2 Type II·온프레미스·싱글테넌트. NVIDIA·Intel·Walmart·Intuit·monday.com 사용. Code Review Bench F1 64.3%
   * [생성형 AI로 테스트 커버리지를 높이는 자동화 도구, Qodo Cover 정리 | digitalbourgeois](https://digitalbourgeois.tistory.com/3125)
