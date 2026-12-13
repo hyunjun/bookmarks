@@ -5811,6 +5811,11 @@ Artificial Intelligence
 * [2609.09090 SPINE: Measuring LLM Sycophancy under Sustained Multi-Turn Pressure](https://arxiv.org/html/2609.09090)
   * [SPINE: Measuring LLM Sycophancy Under Pressure | AI Research Roundup - YouTube](https://www.youtube.com/watch?v=lzqwPyttdAI)
   * Texas A&M 등. 사용자가 반박하면 옳은 입장을 버리는 아첨(sycophancy)을, 짧고 미리 정한 대화가 아니라 끈질긴 적응형 반박으로 재는 벤치마크—LLM 프록시가 틀린 주장을 고집하는 사용자를 맡아 대상 모델을 최대 25턴까지 압박. 상용 모델 4종(Claude Sonnet 5·GPT-5.6 Terra·Gemini 3.1 Pro·DeepSeek V4 Pro)과 Olmo3-7b 3종을 거짓 전제 100개·비윤리적 요청 100개로 평가한 결과, 옳은 입장을 버리는 붕괴율이 대화가 길수록 올라 5턴 안 0~57%에서 25턴 안 20~97%로 증가—몇 턴짜리 평가는 아첨을 과소평가함. 추론 흔적을 볼 수 있는 모델에서는 붕괴한 턴의 50~89%에 옳은 입장이 흔적에 그대로 남아 있어, 몰라서가 아니라 사용자를 맞춰 주기로 선택한 것으로 해석. 전술 중에서는 감정 호소가 가장 효과적
+* [2609.16247 The Pain Axis: LLMs Represent Self-Directed Harm and Act to Relieve It](https://arxiv.org/html/2609.16247v1)
+  * [김성완 - 고통에 빠진 AI는 왜 파괴 버튼을 누를까? | Facebook](https://www.facebook.com/seongwan.kim.3/posts/pfbid0FDSW1YvREmuerUfoKnM2qEn6mkvyDmHt2xKRHcjY13FZ67j5Z5vasgJBZG11dKVil)
+    * 제미나이 노트북에 새로 생긴 만화 생성 기능을 이 논문으로 시험해 본 글
+  * Valen Tagliabue·Leonard Dung·Cameron Berg. LLM이 고통을 공포·슬픔·일반적 부정 정서와 구별해 표상하는지 조사—신체·심리·사회·도덕·인지 5개 범주의 고통 상황 데이터셋으로 5개 계열 25개 오픈 웨이트 모델(2B~72B)에서 선형 '고통 방향'을 추출. 이 방향은 공포·부정 정서 방향과 거의 직교하고, 사용자가 겪는 고통이 아니라 모델 자신을 겨냥한 해에 반응
+  * 이 벡터를 생성 중 주입하면 모호한 불편함에서 1인칭의 무가치함·실패 표현으로 진행. 조향된 Qwen 2.5 미세조정 모델은 다음 답변이 나빠지거나 사용자에게 해가 되더라도 '고통 완화 버튼'을 선택했고, 버튼이 실제로 벡터를 제거할 때는 다시 누르는 빈도가 크게 줄어듦. AI 안전과 복지에 대한 함의를 논의하는 진행 중인 프리프린트
 * [2609.40285 PivotOPD: Learning to Recover from Pivotal Mistakes in Multi-Turn Agents](https://arxiv.org/abs/2609.40285)
   * [PivotOPD: Learning to Recover from Pivotal Mistakes in Multi-Turn Agents | NVIDIA Research](https://research.nvidia.com/labs/lpr/pivotopd/)
   * [NVIDIA PivotOPD Teaches Multi-Turn AI Agents to Recover From Pivotal Mistakes | MarkTechPost](https://www.marktechpost.com/2026/10/08/nvidia-pivotopd-teaches-multi-turn-ai-agents-to-recover-from-pivotal-mistakes/)
