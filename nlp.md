@@ -3832,6 +3832,12 @@ NLP
   * kanana o
     * [이미지와 음성을 아우르는 카카오의 멀티모달 언어모델 Kanana-o 알아보기 - tech.kakao.com](https://tech.kakao.com/posts/702)
     * [더욱 똑똑하게 답하며, 더욱 풍부한 감정표현을 향한 Kanana-o의 진화 과정 - tech.kakao.com](https://tech.kakao.com/posts/802)
+    * [자체 멀티모달 기술을 하나로, 온디바이스 옴니모달 AI 모델 Kanana-2-o-1.3b 개발기 - tech.kakao.com](https://tech.kakao.com/posts/853)
+      * [kanana-2-o-1.3b · Hugging Face](https://huggingface.co/kakaocorp/kanana-2-o-1.3b)
+      * [🦁 Kanana-2-o: 영수증 사진에 음성으로 물었더니 1초 안에 합계를 답했습니다 | fornewchallenge](https://fornewchallenge.tistory.com/entry/Kanana-2-o-13b)
+        * 1.53B 구성(언어모델 1.29B+비전 인코더 98.7M+오디오 인코더 122M+프로젝터)을 정리하고, RTX 4060 Laptop 8GB에서 vLLM 0.34.0으로 영수증 읽기·한국어 받아쓰기·도구 호출을 실측. 공식 `serve.sh`는 8GB에서 메모리 부족으로 멈춰 W4A16 브랜치와 `--enforce-eager`·동시 요청 수 축소로 맞춤. 벤치마크 점수는 카카오 자체 측정임을 명시
+      * 카카오 Multimodal Model Training팀. 텍스트·이미지·음성을 기기 안에서 처리하는 온디바이스 옴니모달 모델로, 자체 언어모델과 비전·오디오 인코더를 합침. 멀티모달 학습으로 떨어진 텍스트 성능은 기반 언어모델을 교사로 한 오프폴리시 지식 증류(offKD)로 회복—자체 평가에서 텍스트 벤치마크 15개 중 13개 상승(GSM8K 69.0→77.3)—하고, 글과 음성으로 물었을 때의 정확도 차이(modality gap)를 좁히는 학습을 이어서 적용
+      * 발화가 끝나기 전부터 받아쓰고 번역하는 스트리밍 기능을 지원하며, 원본(BF16)·4비트 양자화(W4A16)·DFlash2 draft 모델을 함께 공개
   * kanana-2-v-decide
     * [AI 에이전트를 위한 멀티모달 의사결정 모델 ‘Kanana-2-v-decide’ 오픈소스 공개 - tech.kakao.com](https://tech.kakao.com/posts/846)
     * [kanana-2-v-decide · Hugging Face collection](https://huggingface.co/collections/kakaocorp/kanana-2-v-decide)
