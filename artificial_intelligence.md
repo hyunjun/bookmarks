@@ -9131,6 +9131,10 @@ Artificial Intelligence
   * [GITHUB COPILOT CODE REVIEW / AI에게 코드 리뷰를 시키는 방법 - YouTube](https://www.youtube.com/watch?v=ghFvqUeOc8A)
     * [GitHub Copilot을 활용한 AI 코드 리뷰 자동화 및 활용 팁 (Remote Indexing, LLM 모델, 모드, 프롬프트, 인스트럭션)](https://livewiki.com/ko/content/github-copilot-code-review-ai)
   * [Agents panel: Launch Copilot coding agent tasks anywhere on github.com - GitHub Changelog](https://github.blog/changelog/2025-08-19-agents-panel-launch-copilot-coding-agent-tasks-anywhere-on-github-com/)
+  * [Copilot Fusion: #1 among coding agents, at one-third the cost - The GitHub Blog](https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/)
+    * [GitHub Copilot Fusion: 멀티 모델 라우팅을 통한 AI 코딩 성능 및 비용 최적화 | digitalbourgeois](https://digitalbourgeois.tistory.com/5018)
+    * 사용자는 노력 수준(Standard·High·Max)만 고르고, 턴마다 워크플로와 역할별 모델·추론 강도를 Copilot Fusion이 결정. 워크플로는 Single(모델 하나), Cascade(효율 모델의 초안을 읽기 전용 심사 모델이 1~5점으로 채점해 3점 미만이면 강한 모델이 수리), Critique(다른 모델 계열 비평가 최대 3명이 검토 후 원 모델이 수정) 세 가지
+    * 모델을 바꾸면 프롬프트 캐시가 깨져 전체 이력이 다시 과금되므로 루트 모델 하나가 대화를 소유하고 꼭 이득일 때만 전환하도록 설계. GitHub 발표 기준 Fusion Max가 Artificial Analysis Coding Agent Index 1위, 작업당 비용은 Claude Code(Opus 5.5 max)의 약 3분의 1, Terminal-Bench 4.1 해결률 71.2%
   * [copilot-cli-for-beginners: 8-chapter progressive course for GitHub Copilot CLI](https://github.com/github/copilot-cli-for-beginners)
     * GitHub Copilot CLI 입문 과정. 설치부터 커스텀 에이전트, MCP 서버 연동까지 8챕터 구성. Python 도서 관리 앱을 실습 프로젝트로 활용, 터미널에서 코드 생성·리뷰·테스트·트러블슈팅
   * [everything-copilot-cli: The definitive guide & configuration system for GitHub Copilot CLI — agents, skills, rules, multi-AI orchestration, and more | drvoss](https://github.com/drvoss/everything-copilot-cli)
@@ -9442,6 +9446,9 @@ Artificial Intelligence
 * [memU: Your Personal Memory, Across Every Agent](https://memu.pro/)
   * [NevaMind-AI/memU: Personal memory across agents](https://github.com/NevaMind-AI/memU)
   * Codex·Claude Code·Cursor·OpenClaw·Hermes·WorkBuddy 등 여러 에이전트에 Skill 기반 호스트 어댑터로 하나의 공유·검사가능 메모리를 제공
+* [meridian: Use Claude and Antigravity with Pi, OpenCode and other coding clients. Local API bridge, usage dashboard and Mac app | rynfar](https://github.com/rynfar/meridian)
+  * [Meridian: Claude와 Antigravity 구독 기반의 AI 코딩 클라이언트 통합 솔루션 | digitalbourgeois](https://digitalbourgeois.tistory.com/5006)
+  * 구독 중인 Claude·Antigravity를 Pi·OpenCode 같은 코딩 클라이언트에서 쓰게 해 주는 로컬 API 서버. Claude 요청은 Anthropic Agent SDK로, Antigravity 요청은 로그인된 Google 공식 `agy` CLI로 처리하며(Antigravity는 프리뷰) 계정 권한·모델 접근·구독 한도는 그대로 적용. Anthropic Messages·OpenAI Chat Completions API를 제공하고 브라우저나 Mac 앱에서 제공자·요청·사용량을 관리
 * [MimikaStudio: AI-powered animation and motion capture](https://github.com/BoltzmannEntropy/MimikaStudio)
   * [MimikaStudio | GeekNews](https://news.hada.io/topic?id=27628)
 * [mini-codex-from-scratch: Build Mini-Codex, a lightweight Codex-inspired desktop agent, with Codex and the OpenAI Agents API in a step-by-step tutorial | ksmin23](https://github.com/ksmin23/mini-codex-from-scratch)
