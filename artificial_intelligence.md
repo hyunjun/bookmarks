@@ -7097,6 +7097,9 @@ Artificial Intelligence
   * [말로만 앱 만들기?! Stitch + Gemini로 진짜 폰에 앱 설치까지 GO! - YouTube](https://www.youtube.com/watch?v=8nnZXhxW0XQ)
     * [상세 가이드 | Easy Coding 네이버 블로그](https://blog.naver.com/goldensignal_/224394106209)
     * 코드 한 줄 없이 바이브 코딩으로 안드로이드 앱 만들어 폰에 설치하는 3단계—① Stitch로 말로 앱 디자인 ② AI Studio로 보내 코틀린 앱 빌드 ③ 내 폰에 직접 설치
+* [storm: An LLM-powered knowledge curation system that researches a topic and generates a full-length report with citations | stanford-oval](https://github.com/stanford-oval/storm)
+  * 인터넷 검색을 바탕으로 위키백과식 장문 글을 인용과 함께 처음부터 써 주는 시스템. 사전 조사 단계에서 자료를 모아 개요를 만들고, 작성 단계에서 개요와 자료로 본문을 생성. 좋은 질문을 뽑기 위해 비슷한 주제의 기존 글에서 여러 관점을 찾아 질문을 유도하고, 위키 작성자와 주제 전문가의 대화를 시뮬레이션함
+  * Co-STORM은 LLM 전문가·진행자·사람이 차례를 나눠 토론하는 협업 방식으로, 모은 정보를 계층적 마인드맵으로 정리해 사람과 시스템이 같은 개념 구조를 공유. 바로 출판할 수준은 아니고 글쓰기 전 준비 단계에 유용하다고 스스로 밝힘
 * [Storytell.ai | Turn Data into Business Intelligence with AI](https://storytell.ai/)
   * [스토리텔AI로 10초 만에 운영전략 보고서 만들기 | 요즘IT](https://yozm.wishket.com/magazine/detail/3326/)
 * [Strix - The AI Penetration Testing Agent](https://www.strix.ai/)
