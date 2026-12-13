@@ -8672,6 +8672,8 @@ Artificial Intelligence
     * 롱폼 SEO 블로그 콘텐츠 제작용 Claude Code 워크스페이스—`/research`·`/write`·`/rewrite`·`/analyze-existing`·`/optimize`·`/performance-review`·`/publish-draft`·`/article`·`/priorities`와 랜딩 페이지 명령, 콘텐츠 분석·SEO 최적화·메타 요소·내부 링크·키워드 매핑·에디터·성과 분석·헤드라인·CRO·랜딩 페이지 전문 에이전트, 카피라이팅·CRO·A/B 테스트·이메일 시퀀스·가격 전략 등 마케팅 스킬 26개
   * [sepia: De-AI writing skill for any Agent Skills-compatible agent, with native plugins for Claude Code, Codex, Grok Build, and Antigravity](https://github.com/Nanako0129/sepia)
     * 단어 치환식 휴머나이저가 아니라 문장 구조·지나치게 정돈된 논리·반복적 리듬 등 AI 특유의 글쓰기 패턴부터 분석해 제거하는 De-AI 스킬. 픽션은 서사 구조 수선, 전문 산문은 매체별 규칙 적용. StoryScope(arXiv 2604.03136) 기반, Skills CLI로 77+ 에이전트 지원
+  * [sf-skills: Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools | forcedotcom](https://github.com/forcedotcom/sf-skills)
+    * Salesforce와 커뮤니티가 기여한 에이전트 스킬·플러그인·샘플 앱 모음—Agentforce 에이전트, Lightning 앱, Flow, Apex, SOQL, LWC, 객체·필드, 권한 집합 등. builder 플러그인은 스킬에 에이전트·훅·명령·MCP 서버를 묶어 제공하며, 자연어 요청에서 Salesforce 배포까지 가는 흐름을 Claude Code·Codex CLI 데모로 보여 줌. 스킬 이름·구조가 자주 바뀐다고 경고
   * [skill-based-architecture: A meta-skill that produces skills. Point it at any codebase and it distills the project's rules, workflows, and hard-won lessons into a dedicated skills/<name>/ directory](https://github.com/WoJiSama/skill-based-architecture)
     * 여러 에이전트 진입 파일(AGENTS.md·CLAUDE.md·Cursor 규칙·README)에 흩어지고 중복된 지시를, 라우팅·검증·유지보수가 되는 프로젝트 스킬 하나로 모으는 메타 스킬(에이전트 OS나 실행 런타임이 아님). 규칙의 온전한 의미는 한 곳이 소유하고 진입 파일에는 거기로 가는 고리만 남김
     * 작업마다 워크플로 하나를 골라 다음 결정에 영향을 줄 근거만 불러오고, 명령·커밋 성공이 아니라 요청된 최종 상태로 완료를 검증하며, 검증된 교훈만 다음 작업에 연결. 작은 프로젝트는 작게 유지하도록 저장소 근거로 direct·folder·broad 형태를 정함
@@ -9459,6 +9461,9 @@ Artificial Intelligence
   * [코딩 에이전트가 어떻게 동작하는지 배우고 싶다면, 직접 만들어 보세요 | Sungmin Kim](https://www.linkedin.com/posts/sungminkim23_codex-agentsapi-aiagents-share-7535740327144460288-ESa2/)
   * OpenAI Agents API의 관리형 Codex Harness에 연결되는 Tauri 데스크톱 에이전트를 Codex와 함께 만드는 4개 챕터, 21개 단원 실습. 스트리밍 채팅에서 시작해 대화 저장, 폴더 연결과 스냅샷, 승인, MCP, Skills, 위임, 지속 목표, 줄 단위 변경 피드백까지 더함
   * 단원마다 복사해 쓰는 Codex 프롬프트와 확인할 동작이 있고 완성 앱은 API 키 없이 fixture로 체험 가능. 글쓴이는 루프와 세션 관리를 API에 맡겨 진행 표시와 사용자 확인 설계에 집중하고, 낯선 Rust를 만들면서 익히는 것을 목표로 듦
+* [minimax-code: MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints](https://github.com/MiniMax-AI/minimax-code)
+  * 터미널 코딩 에이전트(`mcode`)와 인프로세스 에이전트 런타임을 묶은 오픈소스 하네스—대화형 TUI, CI용 헤드리스 실행, TypeScript·Python SDK, 에디터용 ACP 서버 제공. MiniMax 계정이나 OpenAI·Anthropic·Gemini 프로토콜의 자체 API 키로 사용
+  * 특징: SQLite 작업 상태 원장 위에서 긴 메인 대화와 병렬 Space·위임 작업을 조율하는 Bunny 코디네이터(프리뷰), QuickJS WebAssembly로 도구 호출을 코드로 묶는 `run_code`, 동작한 명령과 막힌 길을 보존하는 자동 압축, 원격 MCP와 OS 샌드박스
 * [mini-swe-agent: The 100 line AI agent that solves GitHub issues or helps you in your command line](https://github.com/SWE-agent/mini-swe-agent)
   * [mini-SWE-agent documentation](https://mini-swe-agent.com/)
   * [🪶 mini-SWE-agent : 100줄 파이썬으로 SWE-bench 74% 넘긴 MIT 에이전트 | James AI Explorer](https://fornewchallenge.tistory.com/entry/%F0%9F%AA%B6-mini-SWE-agent-100%EC%A4%84-%ED%8C%8C%EC%9D%B4%EC%8D%AC%EC%9C%BC%EB%A1%9C-SWE-bench-74-%EB%84%98%EA%B8%B4-MIT-%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8)
