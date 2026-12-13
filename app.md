@@ -3089,6 +3089,8 @@ App
 * [쌤컷(SsamCut) — 설치 없는 무료 웹 영상 편집기 | 어비(UhBee)](https://ssamtool.com/tool/cut)
   * 크롬에서 바로 쓰는 무료 브라우저 영상 편집기(광고·결제 없음, Google 로그인, 사용자 5.9만+)—영상이 서버로 올라가지 않고 내 컴퓨터에서만 편집. 타임라인 컷·이어붙이기·멀티트랙, 음성 인식 자동 자막과 텍스트, 배경음악·효과음·속도 조절, 필터·마스크·크로마키·전환·키프레임 애니메이션, 16:9/9:16/1:1 즉시 전환, 워터마크 없는 MP4 내보내기, 폰 편집 베타. NEW: `ssamtool.com/mcp`를 Claude·ChatGPT에 커스텀 커넥터(MCP)로 붙이면 AI가 편집기에서 컷·자막·효과·전환·내보내기를 대화로 직접 수행
 * [stickman-video-director: AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube, Shorts & TikTok. 14+ styles with voiceover, captions & SFX](https://github.com/kaomei/stickman-video-director)
+  * [AI 에이전트 기반 영상 제작 자동화, Stickman Video Director의 특징과 활용 방법 | digitalbourgeois](https://digitalbourgeois.tistory.com/5012)
+    * 두 제작 엔진의 차이를 중심으로 정리—Model Engine은 스토리보드별 프롬프트를 영상 생성 모델에 넘겨 클립을 만들어 표현이 풍부하지만 크레딧 비용이 늘고, Code Engine은 캐릭터·배경·소품 리소스를 레이어로 두고 에이전트가 쓴 코드로 애니메이션을 구현해 로컬에서 렌더링하므로 세밀한 제어와 캐릭터 일관성에 유리
   * 대본을 졸라맨(스틱맨) 애니메이션 영상으로 만들어 주는 에이전트 스킬. 에이전트에게 메시지 하나를 보내면 대본·내레이션·자막·효과음이 들어간 영상을 만들고, 중간에 대본과 미리보기를 승인받는 흐름. 흑백 클래식, 미니멀 라인 아트, 레트로 TV, 픽셀 극장 등 15가지 스타일. 얼굴 없는 YouTube·Shorts·TikTok 채널용
 * [StykAnimate: the free animation studio for stick figures](https://stykanimate.com/)
   * [StykAnimate-App: Free, open-source stick figure animation app for Windows, Linux and the browser. Opens Pivot and Stick Nodes projects](https://github.com/filippocalippo/StykAnimate-App)
