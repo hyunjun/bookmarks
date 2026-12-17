@@ -2469,6 +2469,11 @@ AWS
 # Library
 * [konlpy와 mecab을 amazon linux2에 인스톨하는 스크립트입니다](https://gist.github.com/serithemage/7c52ab749d053c21898647ce04b4db9b)
 * [**Python utilities for AWS related tasks**](https://pythonawesome.com/python-utilities-for-aws-related-tasks/)
+* [ActorPort: Stateful actors. Verifiable history](https://actorport.roboco.io/)
+  * [actorport: Stateful serverless actors with verifiable history. Built on AWS managed services with high-memory execution, deterministic replay, and tamper-evident audit trails | roboco-io](https://github.com/roboco-io/actorport)
+  * AWS 관리형 서비스만으로 구현한 서버리스 액터 프레임워크. Cloudflare Durable Objects처럼 상태를 가진 객체를 서버리스에서 실행해 동시성 제어와 상태 관리를 프로그래밍 모델에서 해결하는 것이 출발점. 최대 10GB급 작업 메모리를 설정할 수 있음
+  * 상태 변경 이력을 자동으로 기록하고 과거 명령을 재실행해 당시 상태를 재현하며, 해시 체인과 전자서명으로 이력의 무결성을 독립적으로 검증. TypeScript 리듀서 하나를 로컬(SQLite)과 AWS에서 똑같이 실행
+  * 같은 요청 ID로 재시도하면 처음 결과를 돌려줘 중복 처리를 막음. v0.1.0 개발자 프리뷰라 일회용 데이터로만 쓰라고 안내하고, 긴 WebSocket 연결의 실시간 협업에는 Durable Objects를 권함
 * [aws-api: AWS, data driven](https://github.com/cognitect-labs/aws-api)
 * [aws API Changes](https://awsapichanges.info)
 * [AWS Blocks — TypeScript framework to compose backend capabilities from pre-built modules](https://docs.aws.amazon.com/blocks/)
