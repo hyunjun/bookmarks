@@ -1735,6 +1735,10 @@ Artificial Intelligence
   * 34개 코딩 에이전트가 이미 디스크에 써 둔 세션 기록을 제자리에서 인덱싱해 하나의 공유 메모리로 만드는 로컬 Go 바이너리—LLM·임베딩·클라우드 계정 없음. Codex에서 고친 문제를 Claude Code가 기억하고, 설치 전 수개월치 기록까지 소급 검색("we fixed this three weeks ago"). MCP `deja` 도구의 recall 모드, 세션 시작 자동 recall, 파일 편집·명령 실행 전 해당 파일의 이전 결정·동작하던 명령을 알려주고 실패 시 PostToolUse 훅으로 같은 에러 뒤에 무엇이 이어졌는지 응답
   * 대화뿐 아니라 각 턴이 연 파일·실행 명령과 종료 상태·편집으로 교체된 스팬까지 인덱싱(요약이 버리는 부분). 43회 compaction 측정에서 요약은 결정의 77%·실행 명령의 0.2%만 남기는데 deja가 나머지를 돌려줌. `deja promote --state rejected`로 되돌린 결정 표시, 인덱스 생성 시 키·토큰 제거. Beacon과 같은 크로스 하네스 메모리 계열이지만 캡처 단계 없이 기존 트랜스크립트 자체를 메모리로 사용. install.sh·brew·go install·npx·Scoop, Claude Code 플러그인 마켓플레이스 지원
 * [dp-archive: Skill-powered agents without workflow graphs or CLI](https://github.com/dp-archive/archive)
+* [DroidPod: give your AI agent a real Android phone](https://hyunseob.github.io/droidpod/)
+  * [droidpod: Give your AI agent a real phone. Turn a spare Android into a remote MCP server — one APK, no PC, no root | HyunSeob](https://github.com/HyunSeob/droidpod)
+  * 남는 안드로이드 폰에 APK 하나를 설치해 폰 자체를 원격 MCP 서버로 만드는 앱. 에이전트가 네이티브 앱을 열고 화면을 읽고 알림에 답장하며, 선택한 앱의 새 알림을 웹훅으로 내 엔드포인트에 전달
+  * USB 디버깅과 연결된 PC가 필요한 ADB 방식과 달리 접근성·알림 권한만 주고 Tailscale을 통해 HTTPS, MCP, OAuth로 연결. 앱에서 Pause나 Revoke All로 접근을 끊고, 페어링 전에 보호할 앱을 지정. 초기 릴리스라 에이전트가 접근할 범위를 먼저 검토하라고 안내
 * [Dynamiq: The Operating Platform for GenAI Applications](https://www.getdynamiq.ai/)
   * [Dynamiq is an orchestration framework for agentic AI and LLM applications](https://github.com/dynamiq-ai/dynamiq)
 * [Embabel](https://github.com/embabel)
@@ -1792,6 +1796,9 @@ Artificial Intelligence
   * TypeScript 자율 에이전트/워크플로 프레임워크. "Agent = Model + Harness" 철학—Claude Code/Codex 같은 코딩 에이전트 경험을 헤드리스·프로그래머블하게 재구성. 4계층 아키텍처: Model(토큰·도구·프롬프트)/Harness(스킬·메모리·세션)/Sandbox(bash·보안·네트워크)/Filesystem(read·write·grep·glob). 서브에이전트, 도구, durable execution(실패·재시작 생존), MCP 서버, OpenTelemetry/Braintrust/Sentry 옵저버빌리티, Slack/Teams/Discord/GitHub 챗 통합. vercel-labs/just-bash 가상 샌드박스 기본(컨테이너 스폰 없이 빠른 스케일), Daytona 등 원격 샌드박스 연결. Node.js/Cloudflare Workers/GitHub Actions/GitLab CI/CD 동일 빌드. 민감 토큰(GITHUB_TOKEN) 분리. Apache-2.0 (Experimental). "다른 사람의 에이전트를 임대하지 말라" 철학
   * [미친 프레임워크 등장 👀 | 노마드 코더 Nomad Coders - YouTube](https://www.youtube.com/watch?v=qP2pj1JI8J0)
     * React처럼 훅(useModel·useSandbox·useSkill·useTool)으로 상태·도구를 관리하는 TypeScript 에이전트 프레임워크 소개—조건부 훅, MCP, 서브에이전트, 샌드박스, DB 교체·REST API·React UI 연결까지 직접 구현하던 기능이 기본 내장. withastro/flue
+* [freefall: The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model | walidboulanouar](https://github.com/walidboulanouar/freefall)
+  * 말로 지시하면 맥 화면을 보고 클릭·입력·스크롤을 대신하는 음성·화면 에이전트. 화면과 음성을 스트리밍해 말이 끝나기 전에 움직이기 시작하고, 빠른 판단은 작은 결정 모델에 넘겨 큰 모델은 계획만 세움
+  * OpenAI, Anthropic, Gemini, OpenRouter와 Ollama 같은 로컬 모델을 고를 수 있고 키는 로그인 키체인에 저장. Apple silicon의 macOS 14 이상용이며 아직 서명되지 않아 첫 실행 때 보안 설정에서 허용해야 함. 실제로 누르지 않고 계획만 보여 주는 dry run과 키 없는 Demo 모드 제공
 * [freephdlabor](https://freephdlabor.github.io/)
   * [freephdlabor: customizing personalized multiagent systems that researchs 24/7 on your own scientific problem](https://github.com/ltjed/freephdlabor)
   * [2510.15624 freephdlabor 논문](https://arxiv.org/abs/2510.15624)
@@ -8809,6 +8816,9 @@ Artificial Intelligence
     * [한영자막 GitHub 1위 개발자가 만든 새로운 Claude 스킬이 대단한 이유입니다 - YouTube](https://www.youtube.com/watch?v=Hnm18BesInM)
       * Tech Bridge. 컨텍스트가 쌓일수록 게을러지는 AI 에이전트의 근본 원인(컨텍스트 오버헤드), 기존 완료 체크 방식(Ralph 루프·goal 커맨드)의 허점, 직렬 실행을 10개 병렬 에이전트로 2시간에 단축한 프롬프트 수정법
     * 쉬운 것만 하고 다 했다고 하는 AI 에이전트의 '게으름' 해결 스킬. 핵심은 Depth Tree 기법—작업을 N층 깊이 트리로 분할하고 모든 리프에 전체 작업의 시간 예산을 부여해 깊이에 비례해 노력이 증폭. 명령어 실행 결과로만 완료를 증명하는 Gates 원장 검증. 모델 게으름·underthinking·조기 완료에 관한 2025-2026 연구 기반. JavaScript
+  * [unslop: A Claude skill that turns vibecoded, AI-looking UI into a designed interface | heydamir](https://github.com/heydamir/unslop)
+    * 보라색 그라데이션, 과한 빛 효과, 이모지 라벨, 과장된 문구, 불균형한 간격처럼 AI가 만든 화면에 자주 보이는 패턴을 찾아 간격·색·아이콘·문구·글꼴·레이아웃 순으로 고치게 안내하는 스킬
+    * 코드 없이 라이브 사이트 주소만 줘도 페이지를 저장한 사본을 바탕으로 수정한 HTML을 만듦. 운영 사이트를 직접 고치거나 배포하지는 않고, 저장본에서 일부 동적 요소는 보존되지 않을 수 있음
   * [unslop-anything: An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites](https://github.com/erkamyaman/unslop-anything)
     * 앱·웹의 AI가 만든 듯한 UI를 찾아 고치는 에이전트 스킬. 보라색 그라디언트뿐 아니라 흰 카드·회색 테두리·파란 강조색 같은 무난한 기본형도 대상으로 삼고, Material 3·Apple HIG·흑백 등 스타일을 지정해 다듬을 수 있음
   * [UrCat — 바탕 화면에 사는 고양이, 알림 비서 | UrAI](https://urai.kr/apps/urcat)
