@@ -396,6 +396,9 @@ Network
   * [Map of the Internet - 인터넷 지도 | GeekNews](https://news.hada.io/topic?id=7808)
 * [AWS 서울 리전의 퍼블릭 IP는 정말 한국 IP일까요? | 심근우](https://www.linkedin.com/posts/gnu-shim_aws-%EC%84%9C%EC%9A%B8-%EB%A6%AC%EC%A0%84%EC%9D%98-%ED%8D%BC%EB%B8%94%EB%A6%AD-ip%EB%8A%94-%EC%A0%95%EB%A7%90-%ED%95%9C%EA%B5%AD-ip%EC%9D%BC%EA%B9%8C%EC%9A%94-aws%EC%9D%98-ap-northeast-share-7481375661094473728-0rW1/)
   * AWS 서울 리전(ap-northeast-2)은 한국에 있지만 IP는 대부분 미국 등록 대역. IANA→RIR(ARIN 등) 할당 구조상 AWS가 여러 출처(ARIN·레거시 MIT)의 IP를 리전에 원 할당국과 무관하게 배치. "IP 할당 국가"와 "실제 사용 위치"는 다르며, WHOIS 기반 국가 필터링은 더 이상 신뢰 불가—상용 GeoIP(MaxMind ~99.8%)가 낫지만 한계 존재
+* [관리자 IP만 허용했는데 외부에서 뚫렸습니다 (X-Forwarded-For의 함정) | 2분코딩 - YouTube](https://www.youtube.com/shorts/cf3zV6rntgA)
+  * X-Forwarded-For는 클라이언트도 직접 보낼 수 있는 일반 HTTP 헤더라, 로드 밸런서가 그대로 통과시키거나 뒤에 덧붙이면 첫 IP는 공격자가 적은 값. 신뢰할 프록시 hop을 명시해(Tomcat은 RemoteIpValve) 거기서 가장 가까운 IP만 클라이언트로 인정해야 함
+  * CDN을 추가하면 hop이 늘어 설정을 다시 맞춰야 하고, 통신사 NAT에서는 수만 명이 같은 IP를 써서 IP만으로 차단하면 무관한 사용자도 막힘. 토큰·디바이스 핑거프린트·이상 행동 탐지를 함께 봐야 한다는 결론
 
 # Library
 * [네트워크 엔지니어를 위한 '무료' 필수 툴 12가지 - ITWorld Korea](https://www.itworld.co.kr/news/268533)
