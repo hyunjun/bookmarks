@@ -36,6 +36,11 @@ Science
   * 훅의 <마이크로그라피아>(1665)보다 21년 앞선 호디에르나 <파리의 눈>(1644), 1년 앞선 헨리 파워 <실험 철학>, 285배율로 세균까지 본 레이우엔훅은 왜 잊혔는가—관계망·영향력, '무엇을 봤나'만 적고 '어떻게 봤나'는 안 적은 차이, 왕립학회 실험 책임자라는 훅의 위치, <철학회보>(1665) 창간으로 "발표하지 않으면 없는 것"이라는 규칙 성립. 현미경은 망원경과 달리 물음이 없어 200년간 구경거리에 머물렀지만, 보이지 않는 것도 실재함을 확인 가능한 방식으로 보여준 첫 도구
 * [math-science-video-lectures: List of Science courses with video lectures | Developer-Y](https://github.com/Developer-Y/math-science-video-lectures)
   * cs-video-courses 자매 목록—수학·물리·화학·생물 등 과학 대학 강의 중 영상 공개분 모음
+* [Hundreds of papers report randomly generated numbers as data | Blacklight](https://blacklight.science/posts/papers-report-rng-data/)
+  * [이거 좀 생각보다 파장이 클 것 같다 | Seok Joon Kwon](https://www.facebook.com/sjoonkwon/posts/pfbid0bk5FmMPiWY6QGEJHB8XKQdefT9cjmGJ7SkzHEGiUdwBZGVtBBDXCXTwDavTTH3Al)
+  * 100만 편 넘는 논문의 원자료를 훑어, 측정 데이터로 제시된 숫자가 흔한 난수 생성기와 시드의 출력과 일치하는 논문 500편을 공개. 예로 PLOS One 논문의 산소 섭취량 15개가 NumPy 시드 42의 `randn` 출력과 소수 14자리까지 같고, 2021년 Nature 논문의 각도 78개는 MATLAB 기본 `randn` 값과 일치
+  * 시뮬레이션이라고 밝힌 경우, 플롯 지터, 결측치 대체 같은 정당한 일치는 제외했고 해당 논문들에는 정정이나 철회 공지가 없다고 설명. 학술지별로는 Nature Communications 168편, PLOS One 47편, Nature 20편 순
+  * Facebook 글은 원인을 데이터 조작에 난수 생성기를 쓴 경우와 AI가 데이터를 만들며 시드 42 난수를 쓴 경우 둘로 추정. 글쓴이는 아는 연구자의 논문 몇 편을 공개 데이터로 다시 분석해 보니 부인하기 어려웠다고 전함
 
 # AI
 * [Understanding the brain with AI-driven explanations and experiments | Microsoft Research](https://www.microsoft.com/en-us/research/blog/understanding-the-brain-with-ai-driven-explanations-and-experiments/)
