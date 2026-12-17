@@ -3108,6 +3108,9 @@ Docker
 * [빠르게 하는 쿠버네티스 실습 - YouTube](https://www.youtube.com/playlist?list=PLC0BZ3yQ3qxgD94fxKcgrCTwNKLNdfwIg)
 * [인프런 비전공자도 이해할 수 있는 쿠버네티스 입문/실전 - YouTube](https://www.youtube.com/playlist?list=PLtUgHNmvcs6pBvcX0ilCncJRgBHNs40vX)
 * [일프로 - YouTube](https://www.youtube.com/@k8s.1pro/playlists)
+* [12분 만에 그려지는 쿠버네티스 | One Layer Down - YouTube](https://www.youtube.com/watch?v=8f2bAwcwJY8)
+  * 서버가 여러 대로 늘 때 사람이 떠안는 일에서 출발해 클러스터와 노드, 원하는 상태와 컨트롤 루프, Pod·Deployment·Service와 라벨, ConfigMap·Secret·PersistentVolumeClaim을 로컬 kind 클러스터 실행 결과로 설명
+  * 이어서 API 서버, etcd, 스케줄러, 컨트롤러 매니저, kubelet, kube-proxy가 일을 나누는 방식을 `apply` 한 번을 따라가며 보이고, 이 프로그램들이 서로 직접 지시하지 않는다는 점을 짚음
 * [6 Best Udemy Courses to Learn Docker and Kubernetes in 2024 | by javinpaul | Javarevisited | Jul, 2024 | Medium](https://medium.com/javarevisited/6-best-udemy-courses-to-learn-docker-and-kubernetes-in-2024-6e72055b3a1c)
 * [29 Kubernetes Deployment | Kubernetes Tutorial for Beginners - YouTube](https://www.youtube.com/watch?v=ojrNIZMT-Y4)
 * [AKS로 쿠버네티스 시작하기 : kubectl plugin | 개발자 Story | SKT Enterprise](https://www.sktenterprise.com/bizInsight/blogDetail/dev/8805)
