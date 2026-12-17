@@ -4558,6 +4558,9 @@ NLP
     * [Dynamic Few-shot prompting is an intuitive alternative to finetuning LLMs where](https://www.linkedin.com/posts/rs-rohan-57a336278_dynamic-few-shot-prompting-is-an-intuitive-ugcPost-7252018879051280384-FDRI/)
 * [LLM4Decompile: Reverse Engineering: Decompiling Binary Code with Large Language Models](https://github.com/albertan017/LLM4Decompile)
 * [LLM Arena: a wolf versus a rabbit](https://llmarena.com/)
+* [llm.asm: Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS | alesha-pro](https://github.com/alesha-pro/llm.asm)
+  * Linux, CUDA, NVIDIA 드라이버, libc 없이 UEFI에서 바로 부팅해 RTX 3090 한 장으로 LLM을 돌리는 x86-64 어셈블리 Ring-0 프로그램. 부트로더가 페이지 테이블과 PCIe, GPU 펌웨어를 직접 초기화하고 GPU 연산 커널도 손으로 조립한 Ampere SASS 명령으로 작성
+  * README 자체 측정으로 Qwen4-35B-A3B를 64K 컨텍스트에 VRAM 22GB 안에서 약 150 tok/s로 실행. 내장 Tiny C 컴파일러와 RAM 파일시스템으로 모델이 Ring-0 앱을 작성·컴파일·핫 리로드하는 "자가 진화 AI OS"를 표방
 * [LLM-as-a-judge-using-G-eval: LLM-as-a-judge using G-eval Scratch](https://github.com/suhan1433/LLM-as-a-judge-using-G-eval/tree/main)
   * [LLM-as-a-Judge, 이제는 "점수"만 보지 말고 "확률"까지 보자](https://www.linkedin.com/posts/suhan-jo-7113b334a_github-suhan1433llm-as-a-judge-using-g-eval-activity-7361238234422472704-D2Pw/)
 * [LLM Bootcamp - Spring 2023 - The Full Stack](https://fullstackdeeplearning.com/llm-bootcamp/spring-2023/)
