@@ -3389,6 +3389,11 @@ NLP
     * Google AI Edge·Android ML 팀. 텍스트·이미지·영상 프레임·오디오를 단일 벡터 공간에 매핑해 캡셔닝→STT→텍스트 임베딩 체인 없이 로컬 검색·미디어 검색 구현. 모듈형 인코더로 Pixel 11 Pro에서 텍스트 전용 약 191MB, 풀 멀티모달 약 567MB 활성 RAM. 학습 데이터·파인튜닝 없이 입력을 라벨·설명과 직접 매칭하는 수 ms급 제로샷 의도 라우팅 엔진으로도 활용
   * [미친 구글 무료 AI, 임베딩 모델 EmbeddingGemma 2 설치부터 사용법까지 깔끔 정리 | 잔재미코딩(DaveLee) - YouTube](https://www.youtube.com/watch?v=OtQW4s7DJ1Y)
     * Ollama 또는 Claude Code에 맡겨 설치하고 내 자료 폴더를 색인해 말로 찾는 검색 앱(영상 150개에서 장면 검색)을 처음부터 구현. Qwen3 임베딩 등 경쟁 모델과 한국어 문서·사진·영상·음성·코드 검색을 직접 비교해 구글 발표 수치와 나란히 정리
+* [EmbeddingGemma for Biomedicine: Introducing EmbeddingGemma for Biomedicine | Google](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)
+  * [🩻 EmbeddingGemma for Biomedicine: 일반 임베딩이 흘려보내던 흉부 X선을 768차원 한 곳에 담습니다 | fornewchallenge](https://fornewchallenge.tistory.com/entry/%F0%9F%A9%BB-EmbeddingGemma-for-Biomedicine-%EC%9D%BC%EB%B0%98-%EC%9E%84%EB%B2%A0%EB%94%A9%EC%9D%B4-%ED%9D%98%EB%A0%A4%EB%B3%B4%EB%82%B4%EB%8D%98-%ED%9D%89%EB%B6%80-X%EC%84%A0%EC%9D%84-768%EC%B0%A8%EC%9B%90-%ED%95%9C-%EA%B3%B3%EC%97%90-%EB%8B%B4%EC%8A%B5%EB%8B%88%EB%8B%A4)
+    * 모델 카드의 사양을 정리—이미지는 기본 280 소프트 토큰, 단일세포는 발현 유전자 최대 2,048개를 직렬화해 입력하고 정밀도는 bfloat16·float32만 지원(float16은 품질 저하 경고). 310MB GGUF로 노트북 CPU에서 직접 돌린 검색 결과와 공식 데모 화면을 덧붙임
+  * Google DeepMind가 EmbeddingGemma 2의 온디바이스 멀티모달 구조를 생의학용으로 확장한 오픈 임베딩 모델. 의료 영상·임상 텍스트·단일세포 유전자 발현을 하나의 768차원 공간에 매핑해 환자 데이터를 병원 밖으로 내보내지 않고 검색·분류·클러스터링·RAG에 사용. 텍스트만 270M, 텍스트+이미지 440M 인코더를 골라 로드하고 컨텍스트는 8,192토큰
+  * 모델 카드 기준 생의학 벤치마크 33개 중 32개에서 기준선을 앞섰고, MedSigLIP 대비 영상·임상 텍스트 과제 27개 중 26개에서 우세하다고 발표. Matryoshka 학습으로 임베딩을 512·256차원으로 잘라 쓸 수 있음
 * Ember-1 [Introducing Ember-1 | Fireworks AI](https://fireworks.ai/blog/ember-1)
   * [Ember-1, Kimi K3 성능은 유지하고 토큰 사용량은 40% 줄인 추론 모델 | digitalbourgeois](https://digitalbourgeois.tistory.com/3708)
   * Fireworks Research의 첫 자체 특화 모델. Kimi K3를 추가 학습해 답변 품질은 유지하면서 추론 토큰 40% 절감—추론 강도(effort)를 낮추면 품질이 떨어지는 문제를, 오류 복구용 자기 성찰은 보존하고 불필요한 추론·비생산적 루프만 줄이도록 수학·코딩·도구 사용·SWE 등 과제 피드백 기반 on-policy 학습으로 해결. 50회+ 학습 실험·200회+ 평가, Fireworks Serverless Training 사용, 고객 데이터 미사용
@@ -3448,6 +3453,10 @@ NLP
   * [제미나이 4 하이드로젠 출시: 무료로 쓰는 곳 3곳과 API 1.5달러 | 오픈위키](https://wikidocs.net/blog/@openwiki/36936)
     * 2026-11-12 공개된 Gemini 4 제품군의 막내—무료 Gemini 앱(자동 모델 선택 시에만)·구글 검색 AI 기능·AI Studio/Gemini API 무료 티어까지 내려오는 첫 Gemini 4 모델(Antigravity·Sheets 연동은 AI Pro·Ultra 전용). 생각 수준 low/medium/high(기본)/xhigh(신규), 100만 컨텍스트, Gemini 3.8 Flash 자리를 대체. 구글 자체 수치: Terminal-Bench 57% vs 18.2%, Artificial Analysis 지능 지수 51(Argon 50), 3.8 Flash보다 2.5배 빠르고 환각 1/5 이하. Carbon·Argon이 설계·디버깅 같은 큰 판단, Hydrogen이 코드 작성·테스트·검증 반복 실무를 맡는 멀티 모델 구도
     * 가격 함정: 표준가($1.5/$7.5)가 현행 3.8 Flash($0.75/$3.75)의 정확히 두 배라 비용 때문에 갈아타면 청구서가 두 배. 2027-01-01에 3.8 Flash가 같은 값으로 인상돼 그때부터 구분 무의미. 배치·플렉스는 반값, 우선 처리는 1.8배, 명시적 캐싱 미지원(암묵적만). 월 1,000만 입력+200만 출력 계산 예시와 한국 사용 가능 여부·원화 구독가(AI Plus 7,500원·Pro 29,000원) 정리
+* [Gemini Helium: fast AI for high-volume workloads | Google](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/)
+  * [Google, 대량 작업과 병렬 에이전트 실행에 최적화한 Gemini Helium 공개 | GeekNews](https://news.hada.io/topic?id=39250)
+    * 대량 작업·병렬 하위 에이전트용으로 설계한 모델. Google에 따르면 기본 추론 수준에서 Gemini Hydrogen 최고 지능 점수와 같으면서 출력 토큰은 40% 이상 적고, 내부 코딩 테스트에서 medium은 비용 20~30% 절감, xhigh는 최대 2배 빠름
+    * 100만 토큰 컨텍스트, API 가격은 100만 토큰당 입력 $1.50·출력 $7.50, `minimal` 추론 수준 재도입. Gemini 앱 새 에이전트의 기본 모델이며 Gemini API·AI Studio·Antigravity에서 제공. Neon이 Helium 테스터 25개를 지휘하는 데모 소개
 * [gemma-4-12B-it-heretic-GGUF · Hugging Face | igorls](https://huggingface.co/igorls/gemma-4-12B-it-heretic-GGUF)
   * [인터넷 연결 없이 PC에서 실행하는 무료 AI 모델, 안전 제한을 제거한 Gemma 4 | 이상선](https://www.linkedin.com/posts/soulai_gemma4-ollama-rxgtekai-share-7526545420995416064-tDkX/)
     * 가입·구독 없이 PC에서 돌리고 프롬프트가 외부 서버로 나가지 않는 로컬 모델로 소개. Ollama 설치→`ollama pull igorls/gemma-4-12B-it-heretic-GGUF`→`ollama run`→`/set nothink` 순서
@@ -4638,6 +4647,13 @@ NLP
   * [LSP-AI : AI기능을 위한 오픈소스 랭귀지 서버 | GeekNews](https://news.hada.io/topic?id=15278)
 * [maestro: A framework for Claude Opus to intelligently orchestrate subagents](https://github.com/Doriandarko/maestro)
   * [Ollama 활용 🤖AI 자동화로 손쉽게 앱 만들기: Maestro 설치 및 활용](https://fornewchallenge.tistory.com/entry/Ollama-%ED%99%9C%EC%9A%A9-%F0%9F%A4%96AI-%EC%9E%90%EB%8F%99%ED%99%94%EB%A1%9C-%EC%86%90%EC%89%BD%EA%B2%8C-%EC%95%B1-%EB%A7%8C%EB%93%A4%EA%B8%B0-Maestro-%EC%84%A4%EC%B9%98-%EB%B0%8F-%ED%99%9C%EC%9A%A9)
+* [magnitude: Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs | magnitudedev](https://github.com/magnitudedev/magnitude)
+  * [Run powerful open models on the hardware you already own | Magnitude](https://magnitude.dev)
+  * [Magnitude: GPU·RAM·SSD를 활용해 일반 PC에서 대규모 AI 모델을 실행하는 오픈소스 추론 엔진 | digitalbourgeois](https://digitalbourgeois.tistory.com/5022)
+    * 계층형 실행 구조와 최적화 기법 정리—모델을 내려받을 때 하드웨어에 맞춰 연산 커널을 컴파일하고, 모델별 드래프터로 추측 디코딩을 하며, 다음에 쓸 전문가를 예측해 SSD→RAM→VRAM으로 미리 올림
+  * [🪶 Magnitude: 모델이 VRAM에 안 들어갈 때 SSD로 흘려 돌리는 법 | fornewchallenge](https://fornewchallenge.tistory.com/entry/%F0%9F%AA%B6-Magnitude-%EB%AA%A8%EB%8D%B8%EC%9D%B4-VRAM%EC%97%90-%EC%95%88-%EB%93%A4%EC%96%B4%EA%B0%88-%EB%95%8C-SSD%EB%A1%9C-%ED%9D%98%EB%A0%A4-%EB%8F%8C%EB%A6%AC%EB%8A%94-%EB%B2%95)
+    * 기존 엔진은 모델 전체를 메모리에 올리는 전제라 안 들어가면 거부하지만 Magnitude는 SSD를 모델의 세 번째 계층으로 쓴다는 점을 짚고, 설치·에이전트 연결·WSL 설정·API 호출(로컬 `127.0.0.1:10100`, OpenAI·Anthropic 호환)을 순서대로 안내. 설치 마법사가 기계를 측정해 모델을 최대 3개 추천
+  * 희소 MoE 모델이 토큰마다 전문가의 일부만 쓰는 점을 이용해, 공유 레이어와 자주 쓰는 전문가는 GPU VRAM에, 다음 순위는 RAM에, 나머지는 NVMe SSD에 두고 실행하는 추론 엔진. Apple Silicon·NVIDIA·AMD·Intel·CPU에서 동작하고 Pi·OpenCode·Hermes·Codex 같은 에이전트에 연결
 * [Marin](https://marin.community/)
   * [marin: Open-source framework for the research and development of foundation models](https://github.com/marin-community/marin/)
   * [535B-A23B MoE Hero Run: 18T 토큰 학습을 위한 Scaling Ladder와 대규모 GPU 학습 구조 | digitalbourgeois](https://digitalbourgeois.tistory.com/3564)
@@ -5778,9 +5794,16 @@ NLP
   * [국회 정보는 모두 공개돼 있지만, 정작 필요한 답은 의안 페이지와 회의록 PDF, 검토보고서 사이에 흩어져 있습니다 — Korean Bill & Debate MCP 홍보 영상 | 이승현 | Facebook](https://www.facebook.com/watch/?v=2192150565019456)
   * 의안 페이지엔 처리상태, 위원회 페이지엔 회의 정보, 실제 쟁점은 PDF 회의록과 전문위원 검토보고서에 묻혀 있고 의원 질문과 정부 답변은 서로 떨어져 있는 국회 기록을 법안–심사–사람–발언–답변–근거 관계로 연결하는 오픈소스 MCP. 질문 하나에 네 축—지금 어디까지 왔나(최신 의안 상태·심사 단계), 왜 멈췄고 쟁점은(소위 회의록·검토보고서), 누가 무엇을 말했나(발언을 한 문장만 잘라내지 않고 앞 질의·정부 답변·후속질의까지), 무엇으로 확인하나(공식 의안·회의록 URL과 원문 위치). 흐름은 열린국회 공식 API 실시간 조회→검토보고서 확인→위원회·본회의·소위 후보 탐색→필요한 회의록만 다운로드·파싱→연결→공식 URL 반환. 제1대(제헌)~22대 공식 임기 경계를 쓰되 자료별 실측 시점(본회의 1대+, 위원회 2대+, 법안·상태 10대+, 소위 목록 16대+)을 `source_availability`의 records_found/no_records/incomplete로 공개—"0건을 장애로 숨기지 않고 장애를 0건으로 바꾸지도 않음". 대표발의(RST_PROPOSER)·공동발의(PUBL_PROPOSER) 구분, 영어 질문도 한국어 입법 키워드로 변환해 검색(v0.8.0). 데이터는 open.assembly.go.kr·record.assembly.go.kr·likms.assembly.go.kr 공식 시스템만(data.go.kr·제3자 데이터셋 미사용), 운영자 공용 키 없이 각자 본인 열린국회 API 키 사용
   * 연결—Claude.ai·ChatGPT는 공용 주소 `https://korean-bill-debate-mcp.vercel.app/mcp`를 커스텀 커넥터/앱으로 등록하고 OAuth 승인 화면에 본인 키 입력(키 원문은 DB·파일에 저장하지 않고 암호화 토큰으로 교환), Claude Desktop·Claude Code·Codex·Gemini CLI는 `uv tool install git+...@v1.1.3` 뒤 `kbd setup --client claude-code` 한 줄. 도구 13개—durable 조사 5개(`start_research`→`get_research_status`→`get_research_overview`→`get_research_page`→`get_evidence_document`: 먼저 확인된 핵심 후보→전체 자료 지도→핵심 원문→사용자가 고른 원문 순서로 읽고, 긴 원문은 잘린 미리보기 대신 길이·해시·근거 ID로 5만 자씩 손실 없이 이어 읽으며, `coverage.complete`가 거짓이면 부분 조사로 명시)+호환 8개(`explore_issue`·`search_bills`·`get_bill_status`·`search_speeches`·`get_speech`·`get_speech_context`·`list_committees`·`list_meetings`). SQLite 캐시는 보조 수단(API 15분 만료, 회의록은 공식 URL+SHA-256 보존). 설치 없는 웹 입법조사 워크스페이스(alpha, 열린국회 키+OpenAI/Anthropic 키를 요청 처리 중에만 사용). 영상은 Humanize KR(im-not-ai) 제작자 이승현(epoko)이 "인기 있을 줄 알았는데 덜해서 Opus 5.5로 홍보 영상을 만들어 다시 올렸다"는 소개
+* [krlaw: 대한민국 현행 법률의 깨진 인용·낡은 표현·오타를 찾아 Lean 4로 검증하는 실험 (Korean statutes in Lean 4)](https://github.com/CodeBBakGoSu/krlaw)
+  * [KrLaw · 대한민국 법률의 고장 난 곳](https://codebbakgosu.github.io/krlaw/)
+  * 현행 법률 1,732건을 전수 검사해 삭제된 조문·바뀐 법 이름·오타를 가리키는 곳을 찾고, 사람과 AI가 한 건씩 원문과 대조. 오류를 깨진 인용·낡은 표현·문구·논리·번호 5종으로 나누고 확실·개연·후보·제외 4단계로 등급화하며, "이 인용은 삭제된 조문을 가리킨다" 같은 사실은 Lean으로 검증. README 기준(기준일 2026-12-10) 확실 1,982건—예: 형사소송법 제229조가 2016년 삭제된 간통죄 조문을 아직 가리킴. 법률 자문이 아닌 실험임을 명시
 * [Law Professors Prefer AI Over Peer Answers | Stanford Law School](https://law.stanford.edu/wp-content/uploads/2026/06/salinas_et_al.pdf)
   * [Tae Hyung Kim - 차라리 AI가 더 공정하지 않을까 | Facebook](https://www.facebook.com/socialego/posts/pfbid0tgwedNGzKgiEeUyAW33Aft1s52HSu9TihgoromnPokbLYc39oww4jWGiKogdaRVml)
   * Salinas et al., 2026.5.27. 미국 16개 로스쿨 계약법 교수 16명 블라인드 평가에서 LLM 답변 평균 승률 75.33%, 최고 강사 수준. 유해 답변 비율 LLM 3.53% vs 교수 12.06%. 단일 정답이 없는 판단 중심 영역(법학·사회과학)에서도 전문가 합의 기반 평가 가능 입증, 추론 모델 최초 체계적 평가
+* [law-semantic-diff: 대한민국 법령 개정 영향 분석 연구 · 법령 참조 그래프, GPT-6.3-Astra 형식 명세, Z3 반례 검증 | serithemage](https://github.com/serithemage/law-semantic-diff)
+  * [선거권 연령을 한 살 낮추면? · Law Semantic Diff](https://serithemage.github.io/law-semantic-diff)
+  * 법령을 개정하면 어떤 조건에서 누구의 판정이 바뀌는지 찾는 연구용 프로토타입. 법령 참조 경로로 개정 조문을 인용한 후보 조문을 찾고, GPT-6.3-Astra가 조문을 조건식으로 옮긴 뒤 Z3가 개정 전후 식의 참·거짓이 달라지는 입력(반례)을 탐색. MCP 서버로 Claude·ChatGPT(Codex)·Gemini에서 사용
+  * 가상 실험: 선거권 연령을 18세에서 17세로 낮추면 후보 조문 33건 중 판정 변화 6·검토 필요 2·근거 부족 25건. 검증은 작성한 조건식과 입력 범위에 한정되며 조문의 뜻·예외가 식에 빠짐없이 반영됐는지는 별도 검토 필요
 * [lbox-open](https://github.com/lbox-kr/lbox-open)
   * [LBox Open: 한국어 AI Benchmark Dataset](https://blog.lbox.kr/13a2b770-5767-4e9b-8f00-e4f2457ec540)
 * [Legal-BERT, 법률 도메인에 특화된 언어모델 개발기](https://blog.lbox.kr/legal-bert)
@@ -6461,6 +6484,11 @@ NLP
 * [2602.24281 Memory Caching: RNNs with Growing Memory](https://arxiv.org/html/2602.24281v1)
   * [모두가 트랜스포머를 외칠 때, 구글은 RNN을 다시 살려냈다 | Suk Hyun K | LinkedIn](https://www.linkedin.com/posts/suk-hyun-k-31ba9b369_aiundsxu-ai-suaqtztfmqvz-share-7469517088122953728-U_eX/)
   * Google Research·Cornell·USC. 트랜스포머의 이차 복잡도(O(L²)) 대안으로 선형 복잡도 RNN을 재조명—기존 RNN의 고정 크기 메모리 한계를 **컨텍스트에 따라 커지는 메모리 캐싱**으로 극복하려는 시도
+* [2603.09078 Exclusive Self Attention](https://arxiv.org/html/2603.09078v1)
+  * [XSA | 코드 두 줄로 LLM 성능 개선하기 | 쵸오비 - YouTube](https://www.youtube.com/shorts/wxfjHFo1f-w)
+    * 셀프 어텐션 복습부터 문제 제기·해법·실험까지 요약—V를 정규화한 뒤 출력에서 그 방향 성분을 빼는 두 줄을 헤드마다 출력 프로젝션 직전에 넣으면 되고, 8개 과제 모두에서 오른 것은 아니며 2.7B까지만 실험한 결과라는 한계도 짚음
+  * Shuangfei Zhai(Apple). 어텐션 출력이 자기 토큰의 value 벡터와 높은 코사인 유사도를 갖는 attention similarity bias를 지적—자기 위치 정보는 residual 경로로 FFN에 이미 전달되므로 어텐션이 이를 다시 싣는 것은 불필요하고 문맥 모델링과 경쟁. XSA는 어텐션 출력에서 자기 value 방향 성분을 제거해 직교한 정보만 남김
+  * 언어 모델링에서 2.7B까지 세 모델 크기 모두 학습·검증 손실이 표준 어텐션보다 낮았고, 시퀀스가 길수록 개선 폭이 커졌다고 보고. 추가 연산 부담은 작음
 * [2603.19220v2 Nemotron-Cascade 2: Post-Training LLMs with Cascade RL and Multi-Domain On-Policy Distillation](https://arxiv.org/html/2603.19220v2)
   * [NVIDIA Nemotron-Cascade-2: 활성화 3B 모델로 IMO 금메달 달성](https://fornewchallenge.tistory.com/entry/%F0%9F%8F%86-NVIDIA-Nemotron-Cascade-2-30B-%EB%A1%9C-%EA%B8%88%EB%A9%94%EB%8B%AC-%EB%8B%AC%EC%84%B1)
 * [6019_editing_models_with_task_arith.pdf](https://openreview.net/pdf?id=6t0Kwf8-jrj)
@@ -7135,6 +7163,11 @@ NLP
 * [icefall](https://github.com/k2-fsa/icefall)
   * [Icefall — icefall 0.1 documentation](https://k2-fsa.github.io/icefall/index.html)
 * [Interaction Models: A Scalable Approach to Human-AI Collaboration | Thinking Machines](https://thinkingmachines.ai/blog/interaction-models/)
+  * [Introducing Inkling Interaction - Thinking Machines Lab](https://thinkingmachines.ai/news/inkling-interaction/)
+    * [🎧 Inkling Interaction: 대화는 멈추지 않고 도구 호출만 포크로 나눠 돌립니다 | fornewchallenge](https://fornewchallenge.tistory.com/entry/%F0%9F%8E%A7-Inkling-Interaction-%EB%8C%80%ED%99%94%EB%8A%94-%EB%A9%88%EC%B6%94%EC%A7%80-%EC%95%8A%EA%B3%A0-%EB%8F%84%EA%B5%AC-%ED%98%B8%EC%B6%9C%EB%A7%8C-%ED%8F%AC%ED%81%AC%EB%A1%9C-%EB%82%98%EB%88%A0-%EB%8F%8C%EB%A6%BD%EB%8B%88%EB%8B%A4)
+      * 발표문 정리에 더해 Artificial Analysis 음성대음성 지수(발표문 기준 단독 86.9·백엔드 결합 87.4)와 리더보드 대조, 플레이그라운드가 미국 18세 이상 한정이라 한국에서는 403으로 막힌다는 확인을 담음
+    * 5월 연구 프리뷰의 interaction model을 플레이그라운드로 공개(Interaction API는 대기자 명단). 항상 켜진 채 사용자가 보고 말하고 하는 것을 따라가며 끼어들지 조용히 있을지 스스로 고르고, 에이전트 작업은 별도 스트림으로 포크해 병렬로 돌린 뒤 결과를 메인 대화에 합쳐 검색·제작 중에도 대화를 이어감. MCP로 실시간 도구 호출도 가능
+    * Inkling 2 계열로 총 약 410B·활성 약 11.6B 파라미터. 시각은 Perception Encoder, 오디오는 인코더 없는 dMel이며 오디오 토큰율을 20Hz에서 10Hz로 절반으로 줄임. 가장 어려운 작업만 백엔드 추론 모델에 넘김
   * 상호작용을 harness로 덧붙이지 않고 모델이 네이티브로 처리하는 interaction model의 research preview—지능과 함께 상호작용성도 스케일해야 한다는 전제로 처음부터 학습. 턴 기반 모델이 교대 토큰 시퀀스를 보는 대신 연속 입출력 스트림을 micro-turn으로 쪼개 침묵·겹침·중단을 컨텍스트에 유지(time-aware). 매끄러운 대화 관리, 말·시각적 끼어들기, 동시 발화(실시간 번역), 시간 인지, 말하며 동시에 검색·브라우징·생성 UI를 엮는 능력. interaction model과 background reasoning model을 분리하는 다중 스트림 설계
 * [IMS-Toucan: Text-to-Speech Toolkit of the Speech and Language Technologies Group at the University of Stuttgart. Objectives of the development are simplicity, modularity, controllability and multilinguality](https://github.com/digitalphonetics/ims-toucan)
   * [Text-to-Speech-for-7000-lang: Controllable and fast Text-to-Speech for over 7000 languages! | 0xSojalSec](https://github.com/0xSojalSec/Text-to-Speech-for-7000-lang)
