@@ -667,6 +667,8 @@ Finance
 * [x402 — Internet-Native Payments Standard](https://www.x402.org/)
   * [x402-whitepaper.pdf](https://www.x402.org/x402-whitepaper.pdf)
   * [김형중 - 결제혁명 x402. 사람들은 아직 x402가 왜 중요한지, 그리고 왜 이 프로토콜이 “결제혁명”이라고... | Facebook](https://www.facebook.com/hyoungjoong.kim.1/posts/pfbid0Doyv3XiwcgeZ3qiFAB9Ve9VE3an27CDzXnRXRSri2W9RqKW2wY7UwCdbweei6Nqnl)
+  * [HTTP 402가 다시 쓰이기 시작했습니다 💳 (에이전트가 API 값을 직접 내는 x402) | 2분코딩 - YouTube](https://www.youtube.com/shorts/ZU4oBcLxF1k)
+    * 서버가 402와 함께 가격·받을 주소를 알려주면 에이전트가 결제에 서명해 같은 요청을 다시 보내고, 서버는 퍼실리테이터로 검증·정산한 뒤 응답하는 흐름을 설명. 블록체인 송금은 취소가 안 돼 결제 후 응답 실패 시 환불과 타임아웃 재요청의 이중 결제 처리는 서버가 정해야 한다는 점을 짚음
   * HTTP 402 상태 코드 기반 인터넷 네이티브 결제 오픈 표준. 계정/API 키 없이 스테이블코인 즉시 결제, AI 에이전트 자동 결제 지원
 
 # Python
