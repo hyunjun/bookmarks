@@ -621,6 +621,10 @@ Finance
 * openbb [Investment research for everyone](https://openbb.co/)
   * [OpenBB: Investment research for everyone, everywhere](https://github.com/OpenBB-finance/OpenBB)
   * 오픈소스 투자 리서치 플랫폼. 주식, 옵션, 암호화폐, 외환, 거시경제 데이터 분석. Python 기반, 터미널 UI 및 SDK 제공
+* [opentick: Open-source TradingView alternative in one native binary, written in Anthropic's Rattle | RitOnchain](https://github.com/RitOnchain/opentick)
+  * [OpenTick live demo](https://ritonchain.github.io/opentick/)
+  * Anthropic의 Rattle로 작성한 자체 호스팅 차트 터미널. 캔들 차트 8개 타임프레임, 지표 8종(SMA·EMA·볼린저 밴드·VWAP·RSI·MACD 등), 그리기 도구 11종, 가격 알림, 바 리플레이, 호가 깊이, 모의 투자를 네이티브 바이너리 하나로 제공하며 가입·API 키가 필요 없음
+  * README 기준 UI는 바이너리에 포함된 약 120KB HTML 파일 하나, 4개 시장의 시세 상태는 메모리 약 8MB, 런타임 의존성 없음. 핵심 도메인 타입에 `requires`/`ensures` 계약을 달아 AnTT로 검사
 * [pennywiseai-tracker: PennyWise AI — Free & Open-Source, private SMS-powered expense tracker](https://github.com/sarim2000/pennywiseai-tracker)
   * 은행이 보내는 거래 문자를 읽어 지출 내역으로 바꿔 주는 Android 가계부. SMS 읽기 권한만 주면 금액·가맹점·범주·날짜를 추출하고 새 문자를 실시간으로 반영하며, 파싱·저장·AI가 모두 기기 안에서 돌아 계정도 서버도 없음. 26개국 176개 은행 형식을 지원하고 다중 통화, 패턴 규칙 기반 자동 분류, 예산 그룹, 차트·히트맵 분석, 구독 파악, 다중 계좌 잔액 추적을 제공. "식비로 얼마 썼지?" 같은 질문에 답하는 온디바이스 AI 어시스턴트(Qwen 2.5) 내장. 규칙 무제한·PDF 명세서 가져오기 등은 유료 Pro
 * [PineWASM: An independent Rust compiler for Pine Script® v6 source, targeting WebAssembly | AI Edge](https://github.com/artificial-intelligence-edge/PineWASM)
