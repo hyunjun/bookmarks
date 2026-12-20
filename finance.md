@@ -397,6 +397,9 @@ Finance
   * 금융 의사결정용 에이전트 프레임워크. 원칙은 "모델은 추론하고, 소프트웨어는 계산하고, 에이전트는 조율하고, 시스템은 검증한다"—모델은 바꿀 수 있고 신뢰성은 도구·워크플로·검증·출처 추적에서 나온다는 관점으로, 단일 모델 방식의 FinGPT와 달리 주식 리서치·퀀트 트레이딩·리스크 분석 등의 종단 간 워크플로를 지원. 세 프로젝트로 구성—실제 리서치용 네이티브 데스크톱 워크스테이션(V2), 티커를 HTML/PDF 보고서로 만드는 셀프 호스팅 웹 앱(V1), 백서의 바탕이 된 교육용 AutoGen 라이브러리(V0, `pip install finrobot`)
 * [firma: Local-first CLI portfolio tracker for overseas investors, with built-in MCP server for Claude](https://github.com/evan-moon/firma)
   * [firma: Claude를 내 포트폴리오 AI 비서로 만드는 로컬 퍼스트 자산관리 CLI | GeekNews](https://news.hada.io/topic?id=28884)
+* [Google Finance app launches globally on iOS | Google Blog](https://blog.google/products-and-platforms/products/search/google-finance-ios-app/)
+  * [Google Finance iOS 앱 글로벌 출시, 실시간 시세와 AI 질의 기능 정리 | digitalbourgeois](https://digitalbourgeois.tistory.com/5188)
+  * Android에 이어 iOS에도 출시. 실시간 시세·속보·관심 목록과 종목이 왜 움직였는지 설명하는 차트, 웹과 동기화되는 포트폴리오(자산 배분·집중 위험), 웹 링크가 붙는 AI 답변을 제공
 * [Goose 스킬 하나로 시작하기 · 모두의 주식](https://stock.mo.ai.kr/)
   * [전체 38장 이미지 강의 · 모두의 주식 Goose](https://stock.mo.ai.kr/lecture) [pdf](pdfs/goose_course_38_slides_modu_stock_ai_analyst.pdf)
     * Goos Kim(모두의AI 공장장, MoAI-ADK·MoAI-Cowork 개발, 『클로드코드로 시작하는 실전 에이전틱 코딩』 저자)의 2교시 강의 "투자하는 방법, 이제 달라집니다—에이전틱 AI와 나만의 AI 애널리스트 만들기". 1교시: 평생 모은 자산에 비해 투자 공부는 얼마나 했나, 주식을 살 때 무엇을 근거로 판단했나→감이 아닌 조사·위임·검토 과정으로, 구스 에이전트+전문 에이전트 팀(공시·재무/뉴스/산업·경쟁사/자산 상담/관심종목/증시 마감/팩트체크/보고서 편집) 구조, 완성 보고서 읽는 법(기준일·핵심 숫자, 긍정·반대 근거, 판단 변경 조건·출처), 많이 찾기보다 제대로 읽기(DART 공시 본문·표·주석·첨부→IR→원문 뉴스→산업 자료), 오피니언에서 읽을 세 가지
