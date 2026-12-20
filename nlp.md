@@ -4803,6 +4803,10 @@ NLP
   * [Building LLMs from Scratch: My Journey and Resources | Mohammed Sedeg님이 토픽에 대해 올림 | LinkedIn](https://www.linkedin.com/posts/mohammed-sedeg-67444b307_llm-deeplearning-rlhf-activity-7369168887025745920-g6G8)
 * [Nemotron 3 Nano Omni: Efficient and Open Multimodal Intelligence](https://huggingface.co/nvidia/Nemotron-3-Nano-Omni-30B-A3B-Reasoning-NVFP4)
   * NVIDIA 30B 멀티모달. 비디오·오디오(1시간)·이미지·텍스트 입력, 256K 컨텍스트, CoT 추론·툴 호출·단어 단위 전사 타임스탬프. NVFP4 20.9GB/FP8 32.8GB/BF16 61.5GB. GUI 자동화·문서 OCR·영상/음성 분석. Blackwell/Hopper/Ampere/Lovelace
+* [Nemotron 3.5 Decision: NVIDIA-Nemotron-3.5-Decision-8B-NVFP4 | Hugging Face](https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4)
+  * [NVIDIA Nemotron 3.5 Decision 8B NVFP4, AI 에이전트의 선택과 판단을 맡는 80억 파라미터 의사결정 모델 | digitalbourgeois](https://digitalbourgeois.tistory.com/5198)
+  * 에이전트의 짧고 반복적인 판단(모델·도구 선택, 행동 검토, 문서·티켓 분류, 상위 모델이나 사람에게 넘길 시점)을 맡는 8B 결정 모델. 근거(state)와 질문을 읽고 텍스트 생성 없이 선택지·예/아니오 확률·루브릭 점수를 JSON으로 반환
+  * 양방향 어텐션의 Ministral 3 기반이며 이 체크포인트는 BF16 모델을 NVFP4로 양자화한 것. 질문마다 따로 읽는 정확도 모드와 state를 한 번만 인코딩하는 처리량 모드를 제공하고 자체 데이터로 추가 학습 가능
 * [NExT-GPT](https://next-gpt.github.io/)
   * [NExT-GPT: Code and models for NExT-GPT: Any-to-Any Multimodal Large Language Model](https://github.com/NExT-GPT/NExT-GPT)
 * [offsetbias: Official implementation of "OffsetBias: Leveraging Debiased Data for Tuning Evaluators"](https://github.com/ncsoft/offsetbias)
