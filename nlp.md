@@ -7170,6 +7170,7 @@ NLP
   * [Introducing Inkling Interaction - Thinking Machines Lab](https://thinkingmachines.ai/news/inkling-interaction/)
     * [🎧 Inkling Interaction: 대화는 멈추지 않고 도구 호출만 포크로 나눠 돌립니다 | fornewchallenge](https://fornewchallenge.tistory.com/entry/%F0%9F%8E%A7-Inkling-Interaction-%EB%8C%80%ED%99%94%EB%8A%94-%EB%A9%88%EC%B6%94%EC%A7%80-%EC%95%8A%EA%B3%A0-%EB%8F%84%EA%B5%AC-%ED%98%B8%EC%B6%9C%EB%A7%8C-%ED%8F%AC%ED%81%AC%EB%A1%9C-%EB%82%98%EB%88%A0-%EB%8F%8C%EB%A6%BD%EB%8B%88%EB%8B%A4)
       * 발표문 정리에 더해 Artificial Analysis 음성대음성 지수(발표문 기준 단독 86.9·백엔드 결합 87.4)와 리더보드 대조, 플레이그라운드가 미국 18세 이상 한정이라 한국에서는 403으로 막힌다는 확인을 담음
+    * [실시간 음성, 영상, 화면을 함께 다루는 Inkling Interaction의 구조와 성능 | digitalbourgeois](https://digitalbourgeois.tistory.com/5202)
     * 5월 연구 프리뷰의 interaction model을 플레이그라운드로 공개(Interaction API는 대기자 명단). 항상 켜진 채 사용자가 보고 말하고 하는 것을 따라가며 끼어들지 조용히 있을지 스스로 고르고, 에이전트 작업은 별도 스트림으로 포크해 병렬로 돌린 뒤 결과를 메인 대화에 합쳐 검색·제작 중에도 대화를 이어감. MCP로 실시간 도구 호출도 가능
     * Inkling 2 계열로 총 약 410B·활성 약 11.6B 파라미터. 시각은 Perception Encoder, 오디오는 인코더 없는 dMel이며 오디오 토큰율을 20Hz에서 10Hz로 절반으로 줄임. 가장 어려운 작업만 백엔드 추론 모델에 넘김
   * 상호작용을 harness로 덧붙이지 않고 모델이 네이티브로 처리하는 interaction model의 research preview—지능과 함께 상호작용성도 스케일해야 한다는 전제로 처음부터 학습. 턴 기반 모델이 교대 토큰 시퀀스를 보는 대신 연속 입출력 스트림을 micro-turn으로 쪼개 침묵·겹침·중단을 컨텍스트에 유지(time-aware). 매끄러운 대화 관리, 말·시각적 끼어들기, 동시 발화(실시간 번역), 시간 인지, 말하며 동시에 검색·브라우징·생성 UI를 엮는 능력. interaction model과 background reasoning model을 분리하는 다중 스트림 설계
