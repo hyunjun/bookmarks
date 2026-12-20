@@ -430,6 +430,10 @@ Finance
 * [LLMQuant Data — The knowledge harness for AI-native finance](https://llmquantdata.com/)
   * [quant-mind: An intelligent knowledge extraction and retrieval framework for quantitative finance](https://github.com/LLMQuant/quant-mind)
   * 자율 AI 에이전트용 금융 데이터·컨텍스트 엔지니어링 플랫폼. 8개 데이터 유니버스(Crypto/Equities/ETFs/Macro/Wiki/Papers/SEC Filings/SEC 13F), MCP 서버+Agent Skill 통합, 4가지 쿼리(원본/시맨틱/PageIndex 트리/지식 그래프). 거시 30년·미주 25년·크립토 12년, p95 200ms 미만. quant-mind는 NeurIPS 2025 GenAI in Finance 워크숍 채택, 비정형 콘텐츠→구조화 지식베이스 변환
+* [loupist: AI Agent App for Investment Research](https://github.com/loupistai/loupist)
+  * [Loupist: 내 컴퓨터에서 AI 에이전트와 투자 리서치를 쌓아 가는 로컬 우선 오픈소스 앱 | digitalbourgeois](https://digitalbourgeois.tistory.com/5208)
+  * 이미 쓰는 CLI 에이전트(Codex·Claude·Gemini 등)를 연결하는 로컬 우선 투자 리서치 데스크톱 앱. 에이전트가 읽은 사실·수치·관계를 원문 구절과 함께 그래프(World)와 마크다운 위키(Lens)에 쌓고, 수치는 LLM 없이 계산하는 검사로 확인
+  * 사용자가 그린 추세선을 읽는 차트와 차트 스크립트, 검토 후에만 실행되는 수집 스크립트, 관심종목·포트폴리오, 예약 자동화를 에이전트가 앱 안에서 구성. 주문은 직접 내지 않는 리서치 도구
 * [MoneyPrinterV2: Automate the process of making money online](https://github.com/FujiwaraChoki/MoneyPrinterV2)
   * YouTube Shorts 자동 생성, Twitter 봇, 아마존 제휴 마케팅, 로컬 비즈니스 콜드 아웃리치 자동화
 * [multiagent_backend: 가짜연 9th 깃허브 잔디심기 Stockelper Multi Agent Backend Fastapi](https://github.com/jh941213/multiagent_backend)
