@@ -2026,6 +2026,10 @@ AWS
 * [IAM 액세스 분석기 업데이트: 사용되지 않는 액세스 찾기, 배포 전 정책 확인 | Amazon Web Services 한국 블로그](https://aws.amazon.com/ko/blogs/korea/iam-access-analyzer-updates-find-unused-access-check-policies-before-deployment/)
 * [AWS IAM Identity Center를 사용하여 Amazon OpenSearch Serverless에 대한 SAML 연동 구성하기 | AWS 기술 블로그](https://aws.amazon.com/ko/blogs/tech/configure-saml-federation-for-amazon-opensearch-serverless-with-aws-iam-identity-center/)
 * [AWS IAM Roles Anywhere 적용하기 | by rex.chun | Medium](https://medium.com/@7424069/aws-iam-roles-anywhere-%EC%A0%81%EC%9A%A9%ED%95%98%EA%B8%B0-5f6db32e52f6)
+* [온프레미스 자체 관리 Kerberos와 LDAP으로 AWS 데이터베이스 접근 통제와 쿼리 감사 구성하기 | AWS 기술 블로그](https://aws.amazon.com/ko/blogs/tech/control-and-audit-aws-database-access-with-self-managed-kerberos-and-ldap/)
+  * [Kerberos와 LDAP으로 AWS 데이터베이스 접근을 통제하고 감사하는 구성 방법 | digitalbourgeois](https://digitalbourgeois.tistory.com/5211)
+  * MIT Kerberos로 직원 신원을 확인하고 OpenLDAP의 직무 그룹을 읽은 연결 브로커가 STS로 직무 역할의 임시 자격 증명을 발급해, 클라이언트가 Aurora MySQL·PostgreSQL, DocumentDB, ElastiCache for Valkey, DynamoDB에 직접 접속하는 구성. 데이터 권한은 엔진별 SQL 권한·ACL·IAM 정책으로 따로 부여
+  * 임시 권한 부여와 회수, 입사·전배·퇴사 뒤 새 발급이 어떻게 달라지는지, 엔진별 감사 로그와 소스 아이덴티티로 실행자를 식별하는 범위를 시험 환경에서 확인. 브로커는 학습용 구현이며 운영용이 아니라고 밝힘
 * [consoleme: A Central Control Plane for AWS Permissions and Access](https://github.com/Netflix/consoleme)
   * [스타트업에서 AWS IAM 권한 관리 잘 하는법](https://engineering.ab180.co/stories/iam-management-consoleme)
     * AB180에서 AWS의 권한 관리를 위해 Jira로 권한 신청을 하도록 했지만 권한 부여에도 시간이 오래 걸리고 어떤 권한을 요청해야 하는지 모르는 등의 문제
