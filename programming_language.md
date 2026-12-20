@@ -698,6 +698,17 @@ Programming Language
   * [orca krill - redis api level compatible memory storage which is made by pure orca programming language](https://github.com/lynix94/orca-krill)
 * [Quipper is an embedded, scalable functional programming language for quantum computing](http://www.mathstat.dal.ca/~selinger/quipper/)
 * [Quorum](http://www.quorumlanguage.com/)
+* [rattle: a Rust-like, dependently-typed language | Anthropic](https://github.com/anthropics/rattle)
+  * [Anthropic의 Rattle - x86 실행 파일까지 정형 검증하는 Rust 스타일 언어 | GeekNews](https://news.hada.io/topic?id=39251)
+  * [Zaharang Lee - 형식언어 글 쓴 지 며칠 안 됐는데, Anthropic에서 Rattle이라는 걸 발표했다 | Facebook](https://www.facebook.com/zaharang.lee/posts/pfbid02Pb6nni5vpZmFAyRo9V4E4gfwBSBAbqq36rkhDHWNnttP9L11qzwWidRybM7YzJjKl)
+    * Rust가 메모리 안전을 보장한다면 Rattle은 계약으로 쓸 수 있는 버그를 다 막으려는 것—가독성을 버리지 않고 그 아래에 기계가 검사할 층을 더한 방향. 코드는 AI가 짜도 무엇을 보장할지 계약을 쓰는 일은 사람 몫이라 병목이 위로 올라가고, 계약을 잘못 쓰면 증명은 완벽해도 원하는 물건이 아니라는 지적
+  * [AnTT: a proof assistant implementing predicative Cartesian cubical type theory](https://github.com/anthropics/rattle/blob/main/antt/README.md)
+    * [최승준 - 무엇이 달라져도 괜찮은가 (1/2): 대칭과 불변성에서 호모토피 타입 이론을 거쳐, AI가 작성하고 수학이 검증하는 소프트웨어에 이르기까지 | Facebook](https://www.facebook.com/seungjoon.choi/posts/pfbid0BXiin3fNyZqL917sAriqkfL8BuNu4DdEh4H4DAfFoND9rprWVPgg4m29NLh9AFbFl)
+      * AnTT에 이르는 수학적 계보를 풀어 쓴 긴 글—대칭과 군론, 범주론의 자연성과 매개변수성(Theorems for Free), Curry–Howard 대응, 의존 타입, 호모토피 타입 이론과 일가성, 큐비컬 타입 이론과 고차 귀납적 타입(AnTT의 `Bag` 예제). 좋은 추상화는 어떤 차이를 무시해도 되는지와 그 이유를 보장하는 기술이며, 더 많은 증명을 요구하는 언어가 전체 프로그램에 대해 더 적은 지식을 요구한다는 논지
+      * AI가 코드와 증명을 생산하는 시대에는 이해·검토·조정 비용이 병목이라, AnTT가 글자 수를 줄이는 영리한 자동 추론보다 예측 가능한 알고리즘을 택한 설계를 조명
+    * Rattle의 계약·증명 계층에 쓰는 증명 보조기. 고차 귀납적 타입과 계산 가능한 일가성을 지원하고, 주로 에이전트가 작성하는 대규모 검증 프로젝트를 겨냥해 암시적 인자·인스턴스 해결에서 주석이 더 필요하더라도 예측 가능한 알고리즘을 택함. 선언 단위 병렬·캐시 타입 검사, 정의는 기본 불투명, 엘라보레이터 결과를 재검사하는 작은 커널, Rust 라이브러리로 임베딩
+  * Rust와 닮은 의존 타입 언어의 연구 프리뷰. 함수에 `requires`·`ensures` 계약을 증명 보조기 AnTT로 적고, 컴파일러가 MIR에서 x86 Linux 실행 파일까지 의미 보존을 증명해 프로그램을 실행 바이트 수준까지 검증(소스→MIR 프런트엔드는 신뢰 가정). LLM이 코드 대부분을 쓰는 시대에 정형 검증이 핵심 기술이라는 취지
+  * 예제로 검증된 표현식 컴파일러·zlib·레이 트레이서를 공개(자체 예비 벤치마크에서 zlib 압축 해제가 libdeflate의 약 1.5배 속도). Lean Mathlib 정리 23만 개 이상을 AnTT로 변환해 검사, Lean·AnTT로 쓴 x86·Linux 정형 모델 포함. 보안 감사를 거치지 않았고 유지보수하지 않으며 배포용으로 쓰지 말라고 명시
 * [Red](http://www.red-lang.org/)
 * [The Ring Programming Language](https://ring-lang.github.io/)
   * [Ring - Best Programming Language for 2026? - YouTube](https://www.youtube.com/watch?v=zW6bw8dMPc0)
