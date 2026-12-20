@@ -2255,6 +2255,11 @@ Artificial Intelligence
   * [7.3k 스타 알리바바 OpenSandbox로 AI 코딩 샌드박스 완전 정복](https://fornewchallenge.tistory.com/entry/%F0%9F%94%A5-73k-%EC%8A%A4%ED%83%80-%EC%95%8C%EB%A6%AC%EB%B0%94%EB%B0%94-OpenSandbox%EB%A1%9C-AI-%EC%BD%94%EB%94%A9-%EC%83%8C%EB%93%9C%EB%B0%95%EC%8A%A4-%EC%99%84%EC%A0%84-%EC%A0%95%EB%B3%B5)
   * [OpenSandbox 코드 분석: AI 에이전트의 실행 환경을 어떻게 통일했나 | desty](https://desty.github.io/blog/58-opensandbox-agent-runtime/)
     * 2026-08-21 커밋 기준으로 저장소를 직접 받아 읽은 코드 분석(소스+명세 33만 줄, 테스트 파일 460개). 핵심은 Docker 편의 SDK가 아니라 **Docker와 Kubernetes의 차이를 공통 API(`SandboxService`) 뒤로 숨기는 기반**—FastAPI 생명주기 서버가 설정의 `runtime.type`에 따라 실제 환경을 만들고, 샌드박스 안에서는 Go 데몬 `execd`가 명령 실행·SSE 스트리밍·PTY·파일 조작·Jupyter 코드 실행을 담당. `execd` 주입 방식이 눈에 띄는 지점—전용 이미지 없이 `python:3.12` 같은 일반 이미지를 그대로 쓰고 Docker는 실행 시점 주입, K8s는 init container가 emptyDir로 복사. egress 사이드카로 외부 통신 제한, Credential Vault 포함
+* [opensky: The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text](https://github.com/saadkamal/opensky)
+  * [Opensky — The best open-source alternative to OpenAI Skydive](https://saadkamal.github.io/opensky/)
+  * [목소리로 컴퓨터를 조종하는 skydive의 오픈소스 opensky 도구 | 멍개](https://blog.naver.com/pjt3591oo/224523563356)
+    * Windows에서 로컬 LLM을 연결해 써 본 후기—떠 있는 화면 인식은 됐지만 음성 변환 오류가 잦고 작업 수행은 자주 실패했으며, 요청마다 컨텍스트가 따로라 이전 작업을 기억하지 못해 모델 성능이 중요하다고 평가
+  * 음성이나 텍스트로 지시하면 앱을 열고 화면의 버튼을 가리키고 클릭·스크롤·입력하는 데스크톱 에이전트. ChatGPT 로그인, 자체 API 키, 또는 Ollama·Whisper로 오프라인 실행을 선택
 * [OpenTag: An open-source alternative to Claude in Slack](https://github.com/CopilotKit/OpenTag)
   * [Slack에서 직접 운영하는 오픈소스 AI 에이전트, OpenTag 기술 정리 | digitalbourgeois](https://digitalbourgeois.tistory.com/3338)
   * 셀프호스팅 Slack AI 에이전트. 스레드를 읽고 질문에 답하고 도구를 호출하며 리치 결과를 대화에 렌더링. CopilotKit 봇 SDK 기반—런타임·모델 선택·도구 통합을 완전히 소유, 좌석당 과금·벤더 락인 없음. 인간 승인 워크플로우 지원
