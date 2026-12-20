@@ -3288,6 +3288,10 @@ NLP
     * [DeepSeek R1 논문이 Nature 표지 논문으로 실렸습니다. 사실 이미 소개된 지 꽤 된 연구인데, 세계적인 저널의 표지에까지 등장하게 된 점이 흥미롭습니다. 물론 이번에도 "고작 30만 달러"라는 터무니없이 저렴한 학습 비용을 강조하는 다소 과장된 홍보가 따라붙었지만, 여러모로 의미가 크다고 생각합니다. 무엇보다 이번 연구가 보여주는 핵심은… | Dongsoo Lee](https://www.linkedin.com/posts/dongsoo-lee-45028017_deepseek-r1-%EB%85%BC%EB%AC%B8%EC%9D%B4-nature-%ED%91%9C%EC%A7%80-%EB%85%BC%EB%AC%B8%EC%9C%BC%EB%A1%9C-%EC%8B%A4%EB%A0%B8%EC%8A%B5%EB%8B%88%EB%8B%A4-%EC%82%AC%EC%8B%A4-activity-7374634499231420417-U7QP)
       * 1. Pre-training 2. Post-training 3. Test-time scaling
     * [Transform LLMs with Unsloth and GRPO | Kalyan KS posted on the topic | LinkedIn](https://www.linkedin.com/posts/kalyanksnlp_reasoning-deepseekr1-llms-activity-7417083955755036672-4_gn)
+    * [3FS vnext: Fire-Flyer File System, a high-performance distributed file system designed to address the challenges of AI training and inference workloads](https://github.com/deepseek-ai/3FS/tree/vnext)
+      * [🗄️ 3FS vnext: DeepSeek는 챗봇의 기억을 SSD 300대에 맡겼습니다](https://fornewchallenge.tistory.com/entry/%F0%9F%97%84%EF%B8%8F-3FS-vnext-DeepSeek%EB%8A%94-%EC%B1%97%EB%B4%87%EC%9D%98-%EA%B8%B0%EC%96%B5%EC%9D%84-SSD-300%EB%8C%80%EC%97%90-%EB%A7%A1%EA%B2%BC%EC%8A%B5%EB%8B%88%EB%8B%A4)
+      * SSD와 RDMA 네트워크 위에서 학습 데이터·체크포인트·추론 KV 캐시를 한 저장 계층으로 다루는 분산 파일 시스템. vnext 브랜치는 이레이저 코딩과, KVCache를 일반 파일 대신 chunk API로 직접 읽고 쓰는 전용 클라이언트를 추가
+      * 함께 공개한 논문에서 DeepSeek는 추론 캐시 전용 300노드 인스턴스가 약 100 PiB를 저장하고 하루 평균 6.3 TiB/s로 읽는다고 밝힘(자사 측정)
     * [DeepInfer: High-performance, large-scale inference framework for DeepSeek models](https://github.com/deepseek-ai/DeepInfer)
       * [AGI KR - 딥시크가 이번엔 AI 추론 기술까지 오픈소스로 공개했습니다 | Facebook](https://www.facebook.com/groups/255834461424286/posts/3129429500731420/)
       * [DeepSeek 추론 엔진 DeepInfer 공개의 의미 — 코드 레벨·개방성·자신감·오퍼레이션 능력 4차원 정밀 분석 | VibeQuant](https://tech.vibequant.cc/tech/deepseek-deepinfer-review/)
