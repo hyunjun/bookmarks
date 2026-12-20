@@ -1515,6 +1515,8 @@ Artificial Intelligence
   * Sakana AI. 에이전틱 트리 탐색으로 워크숍 수준의 과학 연구를 자동 수행하는 AI 과학자 v2
 * [ai_sre_agent_pub: AI SRE Agent - push-based observability and ops platform for Linux/GPU AI infra](https://github.com/jfang2048/ai_sre_agent_pub)
   * eBPF로 시그널 수집, 하이브리드 LLM 워크플로우로 위험 분석 및 RCA, 가드 액션으로 MTTR 단축. Go/C++/TS 기반
+* [ai-timesense: Adaptive, low-token background clock for AI agents: Claude Code, Codex CLI, Hermes, Antigravity](https://github.com/jimdawdy-hub/ai-timesense)
+  * 매 턴 시작에 현재 시각과 시간대를 한 줄로 넣어 주는 훅 플러그인. 마지막 메시지 이후 한 시간 넘게 지났거나 날이 바뀌면 경과 시간을 덧붙이고, 긴 작업 중에는 10분마다 도구 호출 뒤에 다시 찍음
 * [agentic-ai-apis: The ultimate collection of APIs for building autonomous AI agents — 2,036 production-ready APIs across Agents, AI Models, and MCP Servers | cporter202](https://github.com/cporter202/agentic-ai-apis)
   * 에이전트·AI 모델·MCP 서버 세 범주로 정리한 프로덕션급 API 2,036개 큐레이션—인프라를 몇 주씩 만들지 말고 끼워 넣어 출시하라는 취지
 * [agentic-ai-starters: A practical collection of plug-and-play starter blueprints for building autonomous AI apps with real APIs. Discover ready-to-build agent workflows, API stacks, architecture patterns, prompts, and monetization ideas for research agents, lead gen systems, SEO automations, MCP toolchains, and more | cporter202](https://github.com/cporter202/agentic-ai-starters)
@@ -10553,6 +10555,9 @@ Artificial Intelligence
 * [Insane GitHub Repos To Actually 10x Claude Video Editing | AI LABS - YouTube](https://www.youtube.com/watch?v=oTWUyW_bR-g)
   * Claude Code로 영상을 만들 때 쓸 스킬 8개를 골라 하나씩 설치·사용해 보는 영상. [huashu-motion](https://github.com/alchaincyf/huashu-motion)(Claude Motion의 오픈 클론, 음악을 먼저 쓰고 박자에 맞춰 런치 필름을 자름), [rossark-motion](https://github.com/rossark0/rossark-motion-skill)(사이트의 마스코트·아이콘·로고에 자연스러운 움직임), [take-one](https://github.com/talsiach/take-one)(한 줄 입력으로 런치 필름·광고·뮤직비디오, 별도 리뷰어가 버전마다 채점), [reanimate](https://github.com/NiazMorshed2007/reanimate)(다른 사이트·영상·GIF의 애니메이션을 나란히 비교하며 복제)
   * [argo](https://github.com/shreyaskarnik/argo)(앱을 클릭하며 녹화하고 로컬 음성 해설을 붙이는 앱 데모), [explainroo](https://github.com/vincentsch/explainroo)(목소리가 말하는 단어에 장면이 맞아떨어지는 설명 영상), [video-director](https://github.com/win4r/video-director)(Claude를 감독으로 만드는 규칙과 검사 도구 두 개), [earshot](https://github.com/Leonxlnx/earshot)(소리가 화면에 맞는지 듣는, Claude 혼자 못 하는 부분 담당). 고르는 기준: 사이트로 만드는 런치 필름은 huashu-motion, 제품 사용 장면은 take-one, 소리 맞추기는 earshot, 어떤 프로젝트든 검사는 video-director. 스킬은 필요 없을 때 컨텍스트에 실리지 않게 현재 프로젝트에만 설치하라고 권함
+* [AI-Youtube-Shorts-Generator: Open-source alternative to Opus Clip, Vidyo.ai, Klap & SubMagic. Turn long-form YouTube videos into viral 9:16 shorts using LLM highlight detection, Whisper transcription, and auto vertical cropping](https://github.com/Anil-matcha/AI-Youtube-Shorts-Generator)
+  * [오픈소스 Opus Clip 대안, AI YouTube Shorts Generator로 긴 영상을 세로 쇼츠로 변환하기 | digitalbourgeois](https://digitalbourgeois.tistory.com/5197)
+  * YouTube 주소를 넣으면 전사본에서 LLM이 훅·반전 같은 기준으로 하이라이트에 점수를 매겨 상위 클립을 세로 영상으로 잘라 냄. 기본 API 모드는 MuAPI를 쓰고, 로컬 모드는 yt-dlp·faster-whisper·ffmpeg·OpenCV로 처리
 * [awesome-opus5-5-videos: A growing collection of viral videos made with Claude Opus 5.5 and the prompts behind them. Watch each original next to a live remake on Skillry](https://github.com/yihui-dev/awesome-opus5-5-videos)
   * [Opus 5.5 videos | Skillry](https://skillry.dev/ai-videos/opus-5-5)
   * [Awesome Opus 5.5 Videos | digitalbourgeois](https://digitalbourgeois.tistory.com/4004)
