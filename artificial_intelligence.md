@@ -1566,6 +1566,10 @@ Artificial Intelligence
 * [autocache: Intelligent proxy for the Claude API that auto-injects prompt caching | Montevive](https://github.com/montevive/autocache)
   * [Montevive](https://montevive.ai/)
   * Claude API 요청에 cache-control 필드를 자동 주입하는 투명 프록시(드롭인 대체). 코드 수정 없이 비용 최대 90%·지연 최대 85% 절감. 요청 분석 후 시스템 프롬프트·도구 정의·콘텐츠 블록에 최적 캐시 브레이크포인트 배치, 3단계 전략(conservative/moderate/aggressive), `/savings` ROI 분석 엔드포인트. n8n·Flowise·LangChain·LlamaIndex 연동. Go, Docker
+* [AutoFA: Automated failure analysis for models and agent harnesses | NVIDIA](https://github.com/NVIDIA/AutoFA)
+  * [NVIDIA AutoFA, AI 에이전트의 실패 원인을 추적하고 분석하는 자동화 도구 | digitalbourgeois](https://digitalbourgeois.tistory.com/5187)
+  * 끝난 평가 실행(NeMo Gym·Harbor·EvalRDL)의 트레이스를 읽어 왜 실패했는지 설명하는 연구 프리뷰. 코딩 에이전트가 반복되는 실패 메커니즘을 찾아 재사용 가능한 Python 탐지기를 쓰는 상향식 발견과, 고정 분류 체계로 실패마다 모드를 붙여 모델 결함과 하네스 결함을 가르는 하향식 분류를 함께 제공
+  * 분석 전에 평가를 속인 롤아웃을 걸러 내고, 성공·실패 실행의 토큰·턴·도구 사용·비용을 비교
 * [autoharness: a self-learning skill layer for Claude Code — distills skills from your real sessions, updates them as you work, and prunes the ones that stop getting used](https://github.com/tigerless-labs/autoharness)
   * Claude Code 플러그인(`/plugin marketplace add tigerless-labs/autoharness`). 실제 세션에서 충분한 작업이 끝나면 에피소드를 스킬로 자동 증류하고(`/learn`으로 즉시도 가능), 리플렉터가 같은 시나리오 스킬을 쌓지 않고 하나로 접어(fold 기록으로 병합과 소멸을 구분) `.claude/skills/`에 저장. 매 세션 시작 시 자기가 쓴 스킬의 그룹 인덱스를 제공하고, 벤치마크 대신 이후 턴에서 실제로 로드·준수되는지로 검증해 안 쓰이는 스킬은 가지치기. 자기가 만든 스킬만 건드리고 사용자·설치 스킬은 불변, 생성·갱신마다 시나리오·결정을 스킬별 장부에 기록
   * 배경은 "같은 모델, 다른 하네스"로 CORE-Bench 42%→78%(HAL)인데 하네스는 모델 세대마다 수작업으로 다시 만든다는 문제—그중 스킬 레이어만큼은 스스로 유지될 수 있다는 베팅. 데몬·벤치마크 없음, Python 3.11+ 표준 라이브러리만(서드파티 의존성 0), 훅+MCP 서버(`stage_skill`)
@@ -2911,6 +2915,10 @@ Artificial Intelligence
   * [최두옥 - 조지 프레이저 강연을 '자료실팀과 천재 신입사원' 이야기로 풀어 쓴 글 | Facebook](https://www.facebook.com/Agnes.doook/posts/pfbid0G4G5c2QUwHKqnypa2CeU7gUEtwoazy9pNvYryZjw8hbwxJHhi87UTsaMAgdsKW77l)
     * 회사 사정을 모르고 매일 기억을 잃는 천재 신입(AI)에게 부서별 캐비넷 열쇠(MCP 연결)를 다 주는 대신, 10년간 정리해 온 중앙 자료실(데이터 웨어하우스)로 보내고 문 앞에 안내문 한 장을 붙여 두라는 비유로 정리. 결론은 AI 시대에도 기본은 '정리'
   * 에이전트가 SQL과 대시보드를 만들 수 있어도 믿을 만한 비즈니스 맥락이 필요하고, 그 맥락은 데이터팀이 이미 관리하는 데이터 웨어하우스와 dbt 모델로 제공해야 한다는 주장. 흩어진 시스템에 에이전트를 직접 연결하는 방식의 한계를 짚고, 데이터베이스 메타데이터를 담는 AGENTS 스키마를 소개하며, 구조화 쿼리와 기자회견 기록의 벡터 검색을 결합한 F1 분석 에이전트를 시연
+* [Where Does an Agent’s Money Go? Understanding Cost Through Traces and Context Management — a2sys](https://a2sys.ai/blog/where-does-an-agents-money-go/)
+  * [Running AI agents costs more than most teams expect | a2sys](https://www.linkedin.com/feed/update/urn:li:activity:7539142927038500864)
+  * 에이전트 비용은 토큰 단가가 아니라 작업 단위로 봐야 한다는 글—매 턴 전체 컨텍스트를 다시 읽어 단가가 가장 싼 cache 토큰이 쌓이므로, 자체 측정(Terminal-Bench 2.1, 컨텍스트 관리 없음)에서 cache가 전체 토큰의 93%, 비용의 59%를 차지
+  * 전문가 75% 가지치기로 출력 단가를 낮춰도 도구 호출 오류로 턴 수가 1.41배 늘어 비용이 기대만큼 줄지 않았고, 컨텍스트 한도를 제어하는 CLM·EoCC는 관리 없음과 비슷한 통과율을 더 낮은 비용으로 냈다고 보고
 * [2507.13334 A Survey of Context Engineering for Large Language Models](https://arxiv.org/abs/2507.13334)
   * [‘Context Engineering’을 주제로 한 160페이지가 넘는 리서치 서베이](https://www.linkedin.com/posts/jaeyunhenrylee_%EC%99%80%EC%9A%B0-%EB%8C%80%EB%B0%95-%EA%B6%81%EA%B8%88%ED%96%88%EB%8D%98-%EB%82%B4%EC%9A%A9%EC%9D%84-%ED%95%9C%EB%B2%88%EC%97%90-%EB%8B%A4-%EC%A0%95%EB%A6%AC%ED%95%B4%EC%A4%8D%EB%8B%88%EB%8B%A4-%ED%98%84%EC%9E%AC-%EB%A7%8E%EC%9D%80-%EB%B6%84%EB%93%A4%EC%9D%B4-activity-7352114484351561730-e3Yi/)
   * [이제는 더욱 중요한 '컨텍스트'를 설계해야 할 때](https://www.linkedin.com/feed/update/urn:li:activity:7343801990730104832/) AI 에이전트를 도입하기 전 '워크플로 정리'가 중요
