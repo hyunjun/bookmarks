@@ -527,6 +527,11 @@ App
     * 중계 서버 없이 같은 네트워크·USB·Tailscale로 기기가 직접 통신하는 로컬 우선 구조와 보안 특징, 주요 기능, 설치·연결 방법, 플랫폼별 지원 범위를 설명
   * Android 폰과 PC 사이에서 알림·메시지·통화·클립보드·파일·사진·화면 미러링과 폰 앱 창 띄우기를 한 앱으로 제공. Phone Link·KDE Connect·LocalSend를 따로 쓰던 불편에서 출발했고, 계정과 클라우드 없이 종단 간 암호화로 연결. Mac 지원은 프리뷰
 * [perch - See What’s Happening At Home](https://getperch.com/)
+* [phonebox: Turn an old Android phone into a desk panel and touch control deck for Windows, Linux and macOS](https://github.com/ersinkoc/phonebox)
+  * [PhoneBox - 안 쓰는 안드로이드폰을 PC용 모니터링 대시보드와 터치 컨트롤러로 | GeekNews](https://news.hada.io/topic?id=38944)
+  * 안 쓰는 안드로이드폰을 PC 상태 모니터링 화면이나 Stream Deck 같은 터치 컨트롤러로 쓰는 앱. 위젯·템플릿을 조합해 CPU·GPU·RAM 표시, 앱 실행·단축키·매크로·볼륨·OBS 제어, Claude Code·Codex 등의 세션·사용 한도 확인과 에이전트 작업 승인. USB 또는 Wi-Fi 연결, 루팅·계정·클라우드 불필요
+* [scrcpy: Display and control your Android device](https://github.com/Genymobile/scrcpy)
+  * USB나 TCP/IP로 연결한 안드로이드 기기의 화면·오디오를 PC에 미러링하고 키보드·마우스로 제어. 루팅이나 기기 쪽 앱 설치가 필요 없고 녹화, 가상 디스플레이, 양방향 복사·붙여넣기, 카메라 미러링 지원
 * [ShareX: 🚀 Send and receive files in hassle-free way with fast speed! | akanshSirohi](https://github.com/akanshSirohi/ShareX/)
   * 같은 Wi-Fi·핫스팟의 기기가 앱 설치 없이 브라우저로 접속해 파일을 보고·올리고·내려받는 Android 파일 공유 앱—공유 폴더 또는 선택 파일만 공유하는 Private 모드, 브라우저 접근 승인·신뢰 기기 기억·취소, QR 연결, 전송 기록·실시간 속도, 스토어·ZIP 플러그인, 포트·HTTPS·숨김 파일·테마 설정. 로컬 전송은 인터넷 불필요
 * [Square: Unofficial YouTube Music / Spotify Premium client for Android, built in Liquid Glass](https://github.com/Lelonio/Square)
@@ -2925,6 +2930,9 @@ App
   * Loom의 오픈소스 대안(Rust·Tauri, macOS·Windows·Linux 네이티브 앱+웹 대시보드). 화면·카메라·마이크를 녹화해 링크 공유 또는 영상 내보내기—녹화 중 업로드해 멈추는 순간 링크가 나오는 Instant Mode, 로컬 녹화 후 배경·줌·트리밍·캡션을 편집하는 Studio Mode. 저장은 Cap Cloud·자체 S3 호환 버킷·로컬·완전 셀프호스팅 중 선택, 비밀번호·커스텀 도메인·비공개 공유, 댓글·반응·전사·시청 분석·팀 워크스페이스, Cap AI가 제목·요약·챕터·캡션 자동 생성, Loom 영상 가져오기. 제품 데모·버그 리포트·온보딩·비동기 스탠드업용
 * [ChatCut · AI Video Editor | Edit Videos with Prompts](https://chatcut.io/)
   * 프롬프트로 영상을 편집하는 AI 비디오 에디터
+* [cinetic: Cinematic launch films and motion design from code, directed by your coding agent](https://github.com/Leonxlnx/cinetic)
+  * [Meet Cinetic v3, a motion design skill for Codex and Claude Code | Leon Lin on X](https://x.com/LexnLin/status/2133244776971698626)
+  * 코딩 에이전트용 모션 디자인 스킬. 출시·기능 데모·제품 업데이트·설명 영상의 브리프를 주면 Cinetic Studio가 대본 작성, 아트워크 애니메이션, 음악에 맞춘 컷 편집, 내보내기 점검을 도와 영상과 수정 가능한 코드를 함께 산출. Codex·Claude Code 플러그인에는 Remotion 키트도 포함
 * [Cleanup.pictures - Remove objects, people, text and defects from any picture for free](https://cleanup.pictures/)
   * [Cleanup Pictures - 사진에서 필요없는 부분 지우기 | GeekNews](https://news.hada.io/topic?id=5843)
 * [Clearcam: AI Detection and Search for CCTV Cameras](https://clearcam.org/)
@@ -3552,6 +3560,10 @@ App
   * [quarkdown: Turing-complete Markdown variant with modern typesetting. HTML/PDF output, slides, papers, wiki](https://github.com/iamgio/quarkdown)
   * [Quarkdown 하나의 마크다운으로 책, 논문, 문서, 발표 자료까지 만드는 차세대 문서 작성 시스템 | digitalbourgeois](https://digitalbourgeois.tistory.com/3106)
   * CommonMark/GFM 확장 마크업+컴파일러. `.doctype` 디렉티브로 paged(LaTeX/Typst 대안)·plain(Notion/Obsidian 대안)·docs(GitBook/Docusaurus/MkDocs/VitePress 대안)·slides(Beamer/Google Slides 대안) 출력. 함수·변수·조건·반복으로 튜링 완전, 표준 라이브러리(레이아웃·I/O·수학·제어 흐름), 라이브 프리뷰. Claude Code 스킬 내장. paged.js·reveal.js 기반 HTML 4종 + PDF + plain text. Kotlin ~75%, GPL-3.0 (CLI/LSP는 AGPL-3.0). Homebrew·Scoop., Giorgio Garofalo (iamgio)
+* [quiet-md: Quiet — beautiful, lightweight, high-performance local notes, built in Rust. Made for people and agents to work together](https://github.com/s1dashu/quiet-md)
+  * [Quiet - 마크다운과 화이트보드를 결합한 가볍고 빠른 로컬 노트 앱 | GeekNews](https://news.hada.io/topic?id=39266)
+  * Rust와 GPUI로 만든 로컬 마크다운 노트 앱. Electron·WebView 없이 GPU로 UI를 렌더링하고 노트는 실제 디스크 폴더의 `.md` 파일로 저장. 노트 중간에 Excalidraw 기반 화이트보드를 삽입하고, Git·iCloud·자체 호스팅 서버로 동기화
+  * `quiet` CLI로 Claude Code·Codex가 같은 노트 보관함을 검색·편집. Obsidian·Logseq·Typora 등에서 가져오기와 한국어 지원
 * [**readme.so - Easiest Way to Create A README**](https://readme.so/)
 * [remark - markdown processor powered by plugins](https://remark.js.org/)
   * [remark-lint: plugins to check (lint) markdown code style](https://github.com/remarkjs/remark-lint)
