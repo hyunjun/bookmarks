@@ -7707,6 +7707,9 @@ Artificial Intelligence
   * [claude-quickstarts: A collection of projects designed to help developers quickly get started with building deployable applications using the Claude API | anthropics](https://github.com/anthropics/claude-quickstarts)
     * [Knowledge wiki with a dynamic workflow | claude-quickstarts](https://github.com/anthropics/claude-quickstarts/tree/main/managed-agents/knowledge-wiki)
       * [Anthropic이 문서 기반 지식 관리 시스템인 Knowledge Wiki 오픈 소스 템플릿을 공개했습니다 | 이상선](https://www.linkedin.com/posts/soulai_anthropic-claude-aislsstwswktxu-share-7535347541278646272-Tbx0/)
+      * [knowledge-wiki: It shows how to use knowledge wiki | kyopark2014](https://github.com/kyopark2014/knowledge-wiki)
+        * [Karpathy의 LLM wiki와 Anthropic의 Knowledge wiki 비교, 일반 agent용 Distill 구현 | Kyoungsu Park](https://www.linkedin.com/posts/kyoungsu-park-9b9a1068_wiki-aws-agentcore-share-7536979492578287616-Pccr)
+        * Managed Agents용인 Anthropic 예제의 증류 과정(extract→resolve→analyze→organize)을 AWS Bedrock·FastAPI·LangGraph 위에 다시 구현하고, 위키 조회는 Skills over MCP로 제공. 글쓴이는 LLM wiki는 개인 연구, Knowledge wiki는 팀 업무에 맞는다고 비교
       * 문서 묶음을 한 번 읽어 Claude Managed Agents 메모리 스토어의 Markdown 위키로 만든 뒤 위키에서 답하는 튜토리얼. 모든 사실에 출처를 달고, 문서 간 충돌과 대체된 수치를 지우지 않고 그대로 남김
       * README 벤치마크 수치로 작은 모델이 위키를 쓰면 원문을 검색하는 큰 모델과 1점 이내로 답하고 답변당 비용은 약 15분의 1. 구축 비용 약 19달러는 질문 약 240건이면 회수. 예제는 SEC 공시로 하는 M&A 실사
     * 구 anthropic-quickstarts(Python, MIT, 20.7k stars). 그대로 확장해 쓰는 출발점 프로젝트들—지식 베이스에 접근하는 고객 지원 에이전트, 인터랙티브 데이터 시각화로 채팅하며 분석하는 금융 데이터 분석가, 최신 `computer_toolset`을 지원하는 컨테이너형 Computer Use 데모, 컨테이너 대신 macOS 데스크톱에서 직접 도는(VM 권장) 교육용 컴퓨터 사용 에이전트 레퍼런스 Computer Use Best Practices, Browser Use 데모 등
@@ -10467,6 +10470,21 @@ Artificial Intelligence
   * 자체 분산 검색 플랫폼 Manas를 수백억 개 임베딩 규모로 확장한 과정. SQ/PQ 양자화 비교(1억 GraphSage 임베딩에서 PQ는 HNSW 74%·IVF 93% 압축이나 재현율 70~80%, SQ는 59%/75% 압축에 재현율 90% 이상)로 인덱스 메모리 50% 이상·서빙 비용 20~30% 절감. Linear Scaling SQ + SIMD 인트린식으로 거리 계산 전 디코딩을 없애 쿼리당 연산 10~15% 감소
   * NVMe SSD 서빙(GB당 메모리의 1/10 비용)으로 메모리 1/10·CPU 40% 절감. DiskANN vs SPANN 비교 후 SPANN 채택(중심점 인덱스는 메모리 HNSW, 포스팅 리스트는 디스크) — PQ를 결합한 SPANN+PQ는 SPANN 대비 4.5배, DiskANN 대비 QPS 3배·지연 1/3(재현율 5% 하락). 50억+ Pin 추천 예비 평가에서 HNSW 대비 CPU 시간 40% 이상 절감
   * 단일 임베딩의 표현력 한계는 ColBERT식 다중 임베딩(Sum of MaxSim)으로 보완—쿼리 파서와 서빙 스택을 확장해 한 쿼리에서 여러 ANN 검색을 동시 실행. 향후 SPFresh, SilverTorch·TIGER 같은 GPU 기반 검색 도입 계획
+* [벡터 DB란 무엇인가: 중요해진 이유와 주요 제품, 사용 지표로 보는 시장 | rastalion.dev](https://rastalion.dev/writing/vector-database-overview/)
+  * [벡터 DB는 어떻게 고를까: 선택 기준과 제품별 기능 비교](https://rastalion.dev/writing/vector-database-selection/)
+  * [AWS에서만 쓰는 벡터 검색: S3 Vectors부터 Bedrock Knowledge Bases까지](https://rastalion.dev/writing/aws-vector-search/)
+  * [벡터 DB 컬렉션은 어떻게 나눌까: 레코드 구성부터 컬렉션 설계까지](https://rastalion.dev/writing/vector-database-schema-design/)
+  * [벡터는 어떻게 설계할까: 벡터 구조부터 청킹 전략까지](https://rastalion.dev/writing/vector-database-vector-design/)
+  * [메타데이터는 어떻게 설계할까: 필터와 권한부터 필드 표준까지](https://rastalion.dev/writing/vector-database-metadata-design/)
+  * [관계는 어떻게 설계할까: 복사와 참조, 문서 단위 묶기, 참조로 만든 벡터](https://rastalion.dev/writing/vector-database-relationship-design/)
+  * [RAG 답이 틀렸을 때: 검색 평가와 응답 평가로 원인 찾기](https://rastalion.dev/writing/vector-database-rag-failure-diagnosis/)
+  * [RAG는 어떻게 발전했을까: 기본 RAG에서 Advanced·Modular RAG, GraphRAG까지](https://rastalion.dev/writing/vector-database-rag-architecture/)
+  * [Advanced RAG 기법은 무엇을 바꿀까: 데이터 정비, 가상 질문과 가상 문서, 원자 단위 검색, 프롬프트 압축](https://rastalion.dev/writing/vector-database-advanced-rag/)
+  * [Modular RAG는 어떻게 조립할까: 모듈과 연산자, 라우팅·스케줄링·융합, 흐름 패턴](https://rastalion.dev/writing/vector-database-modular-rag/)
+  * [Graph RAG의 지식은 어떻게 저장할까: 그래프 DB 모델링, Cypher, 온톨로지](https://rastalion.dev/writing/vector-database-graph-modeling/)
+  * [Graph RAG는 어떻게 만들까: 지식 그래프 색인, 커뮤니티 요약, 벡터와 그래프를 함께 쓰는 검색](https://rastalion.dev/writing/vector-database-graph-rag/)
+  * 13편 연재—벡터 DB의 개념과 제품 선택 기준, AWS 전용 벡터 검색 비교에서 시작해 컬렉션·벡터와 청킹·메타데이터·관계 설계를 다루고, RAG 실패 진단과 기본→Advanced→Modular RAG, 그래프 DB 모델링과 Graph RAG 구축까지 이어짐
+  * 편마다 공식 문서와 논문에 근거해 손으로 계산하거나 직접 실행한 작은 예제를 곁들임
 * [Chroma](https://www.trychroma.com/)
   * [AI 이미지 검색 엔진 만들기 - 벡터 데이터베이스 설명과 Chroma DB 튜토리얼 - YouTube](https://www.youtube.com/watch?v=7WCRhW1Z8NI)
   * [LangChain KR | 이런 질문을 Stackoverflow에 우선 올려놨습니다 | Facebook](https://www.facebook.com/groups/langchainkr/posts/2830384060430641/)
