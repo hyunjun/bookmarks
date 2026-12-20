@@ -800,6 +800,10 @@ Go
     * GitHub Actions 잘 지원, 로컬 개발에서도 사용 용이하기 때문에 이 도구를 선택
     * CI 적용하자 이전에 발견하지 못했던 컨벤션 누락도 탐지 가능
 * [go-linq: .NET LINQ capabilities in Go](https://github.com/ahmetb/go-linq)
+* [go-linux: A Linux machine inside a Go process: a real Linux kernel translated to Go that runs Linux programs and OCI container images, with no daemon, root, hypervisor or cgo](https://github.com/goccy/go-linux)
+  * [go-linux - Go 프로세스 안에서 실제 Linux 커널을 실행하는 라이브러리 | GeekNews](https://news.hada.io/topic?id=39331)
+  * ARM64 에뮬레이터와 Linux 커널을 담은 WebAssembly(unkernel)를 wasm2go로 Go 코드로 옮겨, 라이브러리 호출만으로 프로세스 안에 자체 커널·파일 시스템·네트워크 스택을 가진 머신을 띄움
+  * OCI 이미지를 `//go:embed`로 넣어 커널과 컨테이너를 한 바이너리로 배포할 수 있고, 기본 설정은 호스트에 접근하지 못하며 필요한 것만 Go 코드로 허용. 실행 중 머신의 스냅샷 저장·복원과 Docker Engine API 호환도 제공
 * [golongpoll - golang HTTP longpolling library, making web pub-sub easy!](https://github.com/jcuga/golongpoll)
 * [go-mail: 📧 A cross platform mail driver for GoLang. Featuring Mailgun, Postal, Postmark, SendGrid, SparkPost & SMTP](https://github.com/ainsleyclark/go-mail)
 * [Go & Martini](http://getting-started.md/guides/3-go-martini)
