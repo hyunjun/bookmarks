@@ -4838,6 +4838,10 @@ Business
   * [AI 에이전트 시대, 버티컬 AI의 진짜 해자는 무엇인가? | GeekNews](https://news.hada.io/topic?id=39088)
   * 버티컬 AI 전문 VC Euclid가 2025년 해자 프레임워크를 재평가. 에이전트가 개발과 데이터 이전 시간을 줄이면서 기능 선점·플랫폼 종속 같은 정적 해자는 약해지고, 쓸수록 쌓이는 지식과 고객 신뢰 같은 동적 해자가 강해짐. 사례: Podium은 ServiceTitan 고객 이전을 3~4개월에서 평균 약 1개월로 단축(CEO 인터뷰 인용)
   * 맥락은 낡지만 지식은 축적됨—AI 산출물과 실제 결과를 연결해 다음 판단을 개선하고 여러 고객사의 학습을 재활용해야 함. 스타트업은 기록 시스템 교체보다 판단이 잦은 업무부터 장악해 인접 업무로 확장하는 전략이 유리
+* [The Rebel Playbook | Abraham Thomas, Pivotal](https://pivotal.substack.com/p/the-rebel-playbook)
+  * [AI 연구소가 모든 산업을 차지하지 못하는 이유: 버티컬 스타트업의 생존 전략 | digitalbourgeois](https://digitalbourgeois.tistory.com/5203)
+  * 프런티어 연구소가 산업별 제품까지 내놓아도 최종 고객을 다 차지하지는 못한다는 주장—현실 업무의 세부 복잡성, 도메인 전문성과 취향, 모델 중립성, 기업 영업과 신뢰, 연구소의 채널 충돌을 스타트업의 우위로 꼽고 창업자용 실행 지침을 제시
+  * 글쓴이는 AI 금융 스타트업 Windkey 창업자로, 자기 입장이 반영된 예측임을 스스로 밝힘
 
 # Sillicon Valley
 * [실리콘밸리 소개 문화에 젖어들기](http://www.venturesquare.net/579377)
