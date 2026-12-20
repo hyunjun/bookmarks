@@ -4417,6 +4417,10 @@ Programming
   * [awesome-cloudflare: ⛅️ A curated list of Cloudflare tools, open source projects, guides, blogs and other resources | zhuima](https://github.com/zhuima/awesome-cloudflare)
     * [Awesome Cloudflare 在线导航](https://cloudflare.chuhai.tools/)
     * 독립 개발자가 초기 탐색 단계에서 시간과 비용을 아끼도록 Cloudflare 기반 오픈소스 도구만 수록(기준: 개발 효율 향상·비용 절감·충분히 간단)—이미지 호스팅·이메일·블로그·스캐폴드·단축 URL·웹 분석·터널·가속·파일 공유·오브젝트 스토리지·속도 측정·모니터링·개발자 도구·글·튜토리얼 범주로 이름·특징·온라인 주소·상태 표. 중·영·스·독 README와 온라인 내비게이션 사이트
+  * [cf: The agentic CLI for the entire Cloudflare API | cloudflare](https://github.com/cloudflare/cf/tree/main/packages/cli)
+    * [Cloudflare CLI cf 1.0 정식 출시: TypeScript 설정부터 Vite 통합, 빌드 및 배포 자동화까지 | digitalbourgeois](https://digitalbourgeois.tistory.com/5016)
+      * 2026년 12월 8일 정식 출시 내용 정리—모든 API 명령이 결과를 구조화된 JSON으로 stdout에, 프롬프트·진행 상황은 stderr에 내보내 사람과 코딩 에이전트가 같은 명령을 쓰도록 설계하고 `--dry-run` 지원. 설정은 `wrangler.jsonc`·`wrangler.toml`에서 TypeScript 기반 `cloudflare.config.ts`로 전환하며 Vite 통합과 Wrangler 프로젝트 마이그레이션을 제공
+    * Cloudflare 공개 OpenAPI에서 생성한 통합 CLI. 명령은 `cf <product> [group…] <operation>` 형태이고, API 토큰이나 OAuth 프로필로 인증하며 `cf init`으로 Worker 프로젝트를 시작
 * [Cloudforet | Open Source Multi-cloud Management Platform](https://cloudforet.io/)
 * [cloudquery transforms your cloud infrastructure into queryable SQL tables for easy monitoring, governance and security](https://github.com/cloudquery/cloudquery)
 * [Coolify](https://coolify.io/)
@@ -6638,6 +6642,12 @@ Programming
   * [monoid - Customisable coding font with alternates, ligatures and contextual positioning. Crazy crisp at 12px/9pt](https://github.com/larsenwork/monoid)
   * [PragmataPro](https://www.fsd.it/shop/fonts/pragmatapro/)
 * [3270font: A 3270 font in a modern format](https://github.com/rbanffy/3270font)
+* [astigmo: A coding font evolved for Astigmatism | healeycodes](https://github.com/healeycodes/astigmo)
+  * [Evolving a Coding Font for Astigmatism — Andrew Healey](https://healeycodes.com/evolving-a-coding-font-for-astigmatism)
+    * [Astigmo - 내 난시에 맞춰 진화시킨 코딩 폰트 | GeekNews](https://news.hada.io/topic?id=39211)
+    * 안경을 벗으면 글자가 세로로 번지는 자신의 난시를 번짐 모델로 만들고, 실제 폰트 465종으로 훈련한 신경망이 번진 세 글자 중 가운데 문자를 맞히는 정도를 가독성 점수로 삼아 경사 하강법과 진화로 폰트를 생성. Claude Opus 5.5가 약 10시간 동안 후보 243개를 만들고 글쓴이는 몇 시간마다 시안에 음성 피드백
+    * 진화에 쓰지 않은 별도 판독기에서 Astigmo가 1위였지만 같은 번짐 모델을 적용한 결과이고 직접 읽어 본 실험으로는 우열을 가리기 어려웠다고 밝힘. 실사용으로는 Atkinson Hyperlegible Mono를 가장 추천
+  * `il1I`·`0Oo` 같은 헷갈리는 문자 구별에 초점을 둔 코딩 폰트. 글리프 538개, 굵은 글꼴·기울임꼴 지원
 * [basier mono | atipo foundry](https://www.atipofoundry.com/fonts/basier-mono)
 * [Bunny Fonts | Explore Faster & GDPR friendly Fonts](https://fonts.bunny.net/)
   * [구글 폰트보다 더 빠르고 쾌적하게, Bunny Fonts | 요즘IT](https://yozm.wishket.com/magazine/detail/1631/)
@@ -7914,6 +7924,7 @@ Programming
   * [11월 4주 소식(개발 + 인공지능 통합) | 컴퓨터 vs 책](https://jhrogue.blogspot.com/2026/11/b-11-4.html)
   * [12월 1주 소식(개발 + 인공지능 통합) | 컴퓨터 vs 책](https://jhrogue.blogspot.com/2026/12/b-12-1.html)
   * [12월 2주 소식(개발 + 인공지능 통합) | 컴퓨터 vs 책](https://jhrogue.blogspot.com/2026/12/b-12-2.html)
+  * [12월 3주 소식(개발 + 인공지능 통합) | 컴퓨터 vs 책](https://jhrogue.blogspot.com/2026/12/b-12-3.html)
 * [ByteByteGo Newsletter | Alex Xu | Substack](https://blog.bytebytego.com/)
 * [GN#114 신입 웹개발 커리큘럼과 SaaS 스타트업 부트스트래핑 도구 | GeekNews](https://news.hada.io/weekly/202137)
 * [goQuality-dev-contents: { 고퀄리티 개발 컨텐츠 모음 }](https://github.com/Integerous/goQuality-dev-contents)
