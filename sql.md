@@ -1687,6 +1687,10 @@ SQL
 * [metricflow: MetricFlow allows you to define, build, and maintain metrics in code](https://github.com/transform-data/metricflow)
 * [neon: The serverless open source alternative to AWS Aurora Postgres](https://github.com/neondatabase/neon)
   * [Neon - 서버리스 Postgres 오픈소스 | GeekNews](https://news.hada.io/topic?id=6658)
+  * [peat: a fork of Neon's open-source serverless Postgres, kept on the latest PostgreSQL (19), with a Kubernetes operator. Not affiliated with Neon or Databricks | Zabaca](https://github.com/Zabaca/peat)
+    * [Kubernetes 환경에서 Serverless PostgreSQL을 직접 구축하고 운영할 수 있는 오픈소스 프로젝트 Peat | Donghyun Kim](https://www.linkedin.com/feed/update/urn:li:activity:7538251132431802368/)
+    * Neon 공개 저장소가 2025년부터 새 PostgreSQL 버전을 받지 않자 저장 엔진을 PostgreSQL 18·19에 맞춰 유지하는 포크. scale to zero, copy-on-write 브랜치, 시점 복구, 읽기 복제본에 더해 설치·업그레이드를 맡는 Kubernetes operator와 컨트롤 플레인을 추가
+    * 처음엔 CloudNativePG·ZFS 스냅샷·자체 게이트웨이로 구성했으나 운영 부담이 컸고, 자체 테스트에서 브랜치 생성 16초 대 3초 미만, 복구 20초 이상 대 약 1초로 Neon 구조가 빨랐다고 함. 현재 Alpha
 * [odyssey: Scalable PostgreSQL connection pooler](https://github.com/yandex/odyssey)
 * [Ora2Pg : Migrates Oracle to PostgreSQL](https://www.ora2pg.com/)
 * [orioledb: OrioleDB – building a modern cloud-native storage engine (... and solving some PostgreSQL wicked problems)  🇺🇦](https://github.com/orioledb/orioledb)
