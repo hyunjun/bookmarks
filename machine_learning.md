@@ -818,6 +818,11 @@ Machine Learning
   * [mathTalent - YouTube](https://www.youtube.com/@mathtalent)
 * [maths-cs-ai-compendium: Become a cracked AI/ML researcher/engineer with this unconventional textbook covering maths, computing, and ML with intuition | HenryNdubuaku](https://github.com/HenryNdubuaku/maths-cs-ai-compendium)
   * [Maths, CS & AI Compendium 온라인 읽기](https://henryndubuaku.github.io/maths-cs-ai-compendium/)
+  * [intelligent-systems-compendium: Become a cracked researcher/engineer with this unconventional textbook covering maths, computing, cognition, ML and Neuro | HenryNdubuaku](https://github.com/HenryNdubuaku/intelligent-systems-compendium)
+    * maths-cs-ai-compendium이 옮겨 간 새 저장소. 인지과학·NeuroAI·멀티모달·자율 시스템·그래프 신경망 등으로 챕터가 늘어남
+  * [Intelligent Systems Compendium](https://henryndubuaku.github.io/intelligent-systems-compendium/)
+  * [지능형 시스템 총람](https://compendium.sztogo.com/)
+    * Intelligent Systems Compendium의 비공식 한국어 번역판. 본문·그림 문구·메뉴를 AI로 번역했고 사람의 전체 검수는 거치지 않았으며 코드·수식은 원문 그대로
   * 밀도 높은 표기 아래 아이디어를 묻고 직관을 건너뛰는 교과서들에 대한 반작용으로, 수학·컴퓨팅·AI를 바닥부터 직관 우선·실제 맥락으로 설명하는 오픈 교과서. 저자가 수년간 쌓은 노트로 2025년 친구들이 DeepMind·OpenAI·NVIDIA 면접을 준비해 모두 합격했고 본인은 Y Combinator에 들어간 뒤 공개
   * 챕터: 벡터, 행렬(LU·QR·SVD), 미적분·최적화, 통계, 확률·베이즈·정보이론, 머신러닝(고전 ML·딥러닝·강화학습·분산 학습), 전산언어학(RNN·어텐션·트랜스포머·MoE·SSM·현대 LLM), 컴퓨터 비전(검출·세그멘테이션·SLAM·ViT·확산·flow matching), 오디오·음성 등. Claude Code·Cursor 등이 지식 베이스로 쓸 수 있는 MCP 서버 포함
 * [ml-engineering: Machine Learning Engineering Open Book | stas00](https://github.com/stas00/ml-engineering)
