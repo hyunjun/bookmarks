@@ -9544,6 +9544,9 @@ Artificial Intelligence
 * [Maestro — Workflow Fluency for AI Coding Agents](https://maestroskills.dev/)
   * [maestro: Open-source AI workflow skill with 25 commands, persistent memory, audit trail, and curated anti-patterns](https://github.com/sharpdeveye/maestro)
   * "agent-workflow" 코어 스킬(프롬프트 엔지니어링·컨텍스트 관리·도구 오케스트레이션)+25개 커맨드(진단·개선·강화·유틸리티), `.maestro/` 디렉토리 기반 세션 간 결정·감사 추적 영속 메모리, 비용 추정 트래킹. 모호한 도구 설명·컨텍스트 오버플로·과잉 멀티에이전트 같은 안티패턴 큐레이션. Cursor/Claude Code/Gemini CLI/Copilot 등 10개 도구 지원, MCP 서버 배포 가능
+* [melty: Chat first code editor | meltylabs](https://github.com/meltylabs/melty)
+  * [Melty: 채팅 메시지 하나가 git 커밋이 되는 오픈소스 AI 코드 에디터 | digitalbourgeois](https://digitalbourgeois.tistory.com/5206)
+  * 채팅 메시지마다 git 커밋이 만들어져 대화를 되돌리고 분기하고 리셋·스쿼시할 수 있는 AI 코드 에디터. 여러 파일에 걸친 변경과 자체 커밋 작성을 내세우며, README는 초기 소개와 얼리 액세스 신청 안내 중심
 * [memU: Your Personal Memory, Across Every Agent](https://memu.pro/)
   * [NevaMind-AI/memU: Personal memory across agents](https://github.com/NevaMind-AI/memU)
   * Codex·Claude Code·Cursor·OpenClaw·Hermes·WorkBuddy 등 여러 에이전트에 Skill 기반 호스트 어댑터로 하나의 공유·검사가능 메모리를 제공
