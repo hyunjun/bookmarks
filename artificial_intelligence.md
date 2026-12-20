@@ -2941,6 +2941,11 @@ Artificial Intelligence
   * Claude Code에서 영감받은 오픈소스 에이전트 하네스. 계획·파일시스템·셸·서브에이전트·컨텍스트 자동 요약 내장. 모든 tool-calling LLM 지원
   * [Schedules for Managed Deep Agents: Cron jobs, prompts, and Slack delivery - YouTube](https://www.youtube.com/watch?v=-mWWsvv19jE)
     * LangChain 프로덕트팀 Nathan Drezner. Managed Deep Agent에 스케줄을 추가해 누가 묻지 않아도 cron으로 실행하고 결과를 전달—매주 월요일 Salesforce 파이프라인 요약을 Slack에 게시하는 예시. 스케줄 문법, 월요일 cron job+프롬프트 구성, Slack 전달 설정, 같은 에이전트가 주중에는 애드혹 질문에도 계속 답하는 모습
+  * [Advancing scientific discovery with Deep Agents, LangSmith and open-weight models | LangChain](https://www.langchain.com/blog/scientific-discovery-deep-agents-langsmith-open-weight-models)
+    * [open-binder-design: Code for LangChain's open protein binder design project](https://github.com/mcunningham1440/open-binder-design)
+    * [오픈 웨이트 모델과 Deep Agents로 단백질 바인더를 설계한 LangChain의 실험 | digitalbourgeois](https://digitalbourgeois.tistory.com/5196)
+    * Anthropic의 Claude 에이전트 단백질 바인더 설계 연구를 오픈소스 Deep Agents 하네스와 오픈 웨이트 모델(Amazon Bedrock의 Kimi K3·GLM-5.3)로 재현해 본 실험. CPU 전용 EC2의 컨트롤러가 H100 GPU 인스턴스에 연산을 제출하고, 수천 턴 실행 중의 실패는 LangSmith 추적을 코딩 에이전트가 주기적으로 점검해 고침
+    * LangChain 보고: 표적 5개를 모델별 3회씩 24시간 실행한 결과 작은 표적(TREM2·BHRF1)에서는 폐쇄형 모델에 근접했고 복잡한 표적에서는 Claude에 못 미쳤지만 점수가 계속 오르는 추세. 설계안은 실험실 검증을 거치지 않았고 높은 ipSAE 점수가 결합 성공을 뜻하지는 않음
 * [fenic: Declarative context engineering for agents](https://github.com/typedef-ai/fenic)
   * [What is fenic? - fenic, by typedef](https://docs.fenic.ai/)
 * [OpenContext — A personal context store for AI agents and assistants](https://0xranx.github.io/OpenContext/)
@@ -6951,9 +6956,12 @@ Artificial Intelligence
   * SFT, DPO, GRPO, Vision, TTS, STT, Embedding, OCR 미세조정 지원. Unsloth 호환 API, 로컬 프로토타이핑 후 클라우드 GPU 확장
 * [Mistral AI Studio - your AI production platform | Mistral AI](https://mistral.ai/products/ai-studio)
   * [🚀 Mistral AI Studio 출시: 기업 AI의 생산성 혁신을 위한 완성형 플랫폼](https://fornewchallenge.tistory.com/entry/%F0%9F%9A%80-Mistral-AI-Studio-%EC%B6%9C%EC%8B%9C-%EA%B8%B0%EC%97%85-AI%EC%9D%98-%EC%83%9D%EC%82%B0%EC%84%B1-%ED%98%81%EC%8B%A0%EC%9D%84-%EC%9C%84%ED%95%9C-%EC%99%84%EC%84%B1%ED%98%95-%ED%94%8C%EB%9E%AB%ED%8F%BC)
-  * [Introducing: Devstral 2 and Mistral Vibe CLI. | Mistral AI](https://mistral.ai/news/devstral-2-vibe-cli)
-    * [Get started with Mistral Vibe | Mistral AI - Help Center](https://help.mistral.ai/en/articles/496007-get-started-with-mistral-vibe)
-    * [🚀 Mistral AI, Devstral 2와 Vibe CLI로 코딩 에이전트 시장에 도전장](https://fornewchallenge.tistory.com/entry/%F0%9F%9A%80-Mistral-AI-Devstral-2%EC%99%80-Vibe-CLI%EB%A1%9C-%EC%BD%94%EB%94%A9-%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8-%EC%8B%9C%EC%9E%A5%EC%97%90-%EB%8F%84%EC%A0%84%EC%9E%A5)
+ * [mistral-vibe: Minimal CLI coding agent by Mistral](https://github.com/mistralai/mistral-vibe)
+    * [Mistral Vibe: 터미널에서 코드를 읽고 수정하는 오픈소스 코딩 에이전트 설치와 사용법 | digitalbourgeois](https://digitalbourgeois.tistory.com/5192)
+    * 터미널에서 자연어로 지시하면 코드를 읽고 파일을 고치고 명령을 실행하며, 위험한 작업 전에는 먼저 확인을 받는 코딩 에이전트. Mistral 계정이나 API 키로 로그인해 사용
+    * [Introducing: Devstral 2 and Mistral Vibe CLI. | Mistral AI](https://mistral.ai/news/devstral-2-vibe-cli)
+      * [Get started with Mistral Vibe | Mistral AI - Help Center](https://help.mistral.ai/en/articles/496007-get-started-with-mistral-vibe)
+      * [🚀 Mistral AI, Devstral 2와 Vibe CLI로 코딩 에이전트 시장에 도전장](https://fornewchallenge.tistory.com/entry/%F0%9F%9A%80-Mistral-AI-Devstral-2%EC%99%80-Vibe-CLI%EB%A1%9C-%EC%BD%94%EB%94%A9-%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8-%EC%8B%9C%EC%9E%A5%EC%97%90-%EB%8F%84%EC%A0%84%EC%9E%A5)
 * [Nano-PDF: Edit PDF files with Nano Banana](https://github.com/gavrielc/Nano-PDF)
   * [Nano-PDF: Gemini 3 Pro Image 기반 자연어 PDF 슬라이드 편집 도구 (feat. Nano Banana) - 읽을거리&정보공유 - 파이토치 한국 사용자 모임](https://discuss.pytorch.kr/t/nano-pdf-gemini-3-pro-image-pdf-feat-nano-banana/8342)
 * [Napkin AI - The visual AI for business storytelling](https://www.napkin.ai/)
@@ -7474,6 +7482,9 @@ Artificial Intelligence
     * [AI Studio에서 Antigravity로 Export, 정말 한 번의 클릭이면 충분할까? | digitalbourgeois](https://digitalbourgeois.tistory.com/3368)
     * Google이 I/O 2026에서 공개한 'Export to Antigravity'(AI Studio 멀티 에이전트 프로토타입을 로컬 워크스페이스로 이전) 기능을 Research Digest 프로젝트로 직접 검증. 무엇이 정상 이전됐고 어떤 부분(히스토리 누락·워크스페이스 핸드오프 버그)이 기대와 달랐는지, export 이후 실제 개발에서 발견한 문제와 해결 과정 정리
   * [antigravity-awesome-skills: The Ultimate Collection of 500+ Agentic Skills for Claude Code/Antigravity/Cursor. Battle-tested, high-performance skills for AI agents including official skills from Anthropic and Vercel](https://github.com/sickn33/antigravity-awesome-skills)
+    * [agentic-awesome-skills: Agentic Awesome Skills | AI Skills & AAS Core](https://github.com/sickn33/agentic-awesome-skills)
+    * [Agentic Awesome Skills: Claude Code, Codex, Cursor에서 재사용하는 3,800여 개 AI 에이전트 스킬 라이브러리 | digitalbourgeois](https://digitalbourgeois.tistory.com/5205)
+    * Antigravity Awesome Skills에서 이름을 바꾼 저장소. 스킬마다 `SKILL.md` 하나로 된 설치형 스킬 모음으로, 개별 설치(릴리스 고정), 작업별 플러그인 팩, 에이전트가 스킬을 비교·선택하고 스택을 검증하는 AAS Core 프리뷰를 제공
   * [Antigravity 에이전트로 모바일 앱을 실제로 완성하기 위한 로컬 환경 준비 | 골든시그널](https://blog.naver.com/goldensignal_/224420840785)
     * 초보 개발자 시리즈 별책 ④. 코드를 쓰기 전 내 PC를 준비시키는 단계—Android SDK·에뮬레이터 설치(Android Studio vs Command-line Tools만 쓰는 경량 방식 비교)부터 Antigravity가 그 로컬 환경을 실제로 쓸 수 있게 연결하기까지. Windows PC 기준, 읽기 25분+설치·설정 40분
 * [Aperant — Software that builds itself](https://aperant.com/)
