@@ -4830,6 +4830,14 @@ Business
   * 피아노 연주 자동 기록 장치 Jamcorder를 1년 반 만에 2,500대+ 판매한 경험담. 가장 어려운 건 하드웨어가 아니라 펌웨어·앱·제조 도구에 걸친 약 20만 줄의 소프트웨어였고, LLM 이전 환경에서 3년 넘게 소요
 * [1인 개발자가 시작해 수백조 기업이 된 쇼피파이 | 20년 동안 내린 결정 6가지 - 헤이제임스, 플랫폼 하나 만들어줘 - YouTube](https://www.youtube.com/watch?v=Vm1E3LriCY0)
   * 개발자 한 명이 짠 코드에서 시작한 쇼피파이의 20년을 결정 6가지로 짚는 영상. 월정액 0원 출시, 앱 9개로 시작한 생태계, 지분 14.6%로 회사를 쥔 방법, 구독이 아니라 결제 회사라는 사업 구조, 순이익 98%가 주식 평가이익이었던 시기, 세계 최대급 Rails 모놀리스, "AI를 안 쓰면 사람을 못 뽑는다" 원칙, 2026년 9월 네이티브로 돌아간 이유
+* [Win the day | Justin Jackson](https://justinjackson.ca/win-the-day)
+  * [불확실한 시기에 제품을 키우는 법 - 매일 작은 승리를 쌓아라 | GeekNews](https://news.hada.io/topic?id=39019)
+  * AI·경기 둔화·지정학적 혼란으로 압도될 때의 원칙 두 가지—"무시할 수 없을 만큼 뛰어나라"(Tobi Lütke)와 "오늘을 이겨라"(Mike Babcock). 2인 팀으로 출발한 폼 빌더 세 곳 중 Tally만 ARR 600만 달러를 넘긴 이유로 단순한 제품 유지, 무료 사용자에게도 4시간 내 답변, 초기 하루 100~200건 DM 같은 기본의 꾸준한 실천을 듦
+  * 글쓴이의 Transistor는 고객 경험·제품 품질·발견 가능성 세 가지에만 집중. 10개 프로젝트에 주의를 분산하면 매일의 개선이 복리로 쌓이지 않음
+* [Dude, Who Moved My Moat? Revisiting our Vertical AI moats framework, eighteen months later | Euclid Insights](https://insights.euclid.vc/p/dude-who-moved-my-moat)
+  * [AI 에이전트 시대, 버티컬 AI의 진짜 해자는 무엇인가? | GeekNews](https://news.hada.io/topic?id=39088)
+  * 버티컬 AI 전문 VC Euclid가 2025년 해자 프레임워크를 재평가. 에이전트가 개발과 데이터 이전 시간을 줄이면서 기능 선점·플랫폼 종속 같은 정적 해자는 약해지고, 쓸수록 쌓이는 지식과 고객 신뢰 같은 동적 해자가 강해짐. 사례: Podium은 ServiceTitan 고객 이전을 3~4개월에서 평균 약 1개월로 단축(CEO 인터뷰 인용)
+  * 맥락은 낡지만 지식은 축적됨—AI 산출물과 실제 결과를 연결해 다음 판단을 개선하고 여러 고객사의 학습을 재활용해야 함. 스타트업은 기록 시스템 교체보다 판단이 잦은 업무부터 장악해 인접 업무로 확장하는 전략이 유리
 
 # Sillicon Valley
 * [실리콘밸리 소개 문화에 젖어들기](http://www.venturesquare.net/579377)
