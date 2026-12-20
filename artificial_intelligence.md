@@ -763,6 +763,10 @@ Artificial Intelligence
 * [Building effective agents \ Anthropic](https://www.anthropic.com/research/building-effective-agents)
   * [효과적인 "Agents" 구축 방법 | GeekNews](https://news.hada.io/topic?id=18376)
   * [Agents에 대한 모든 기초 설명 - YouTube](https://www.youtube.com/watch?v=HujQhD8J2LQ)
+* [Anthropic 에이전트 엔지니어링 교과서 20선 | 牧枫(mr_mofun) on X](https://x.com/mr_mofun/status/2133530353814192356)
+  * Anthropic 엔지니어들의 에이전트 구축 글 20편을 링크와 함께 5개 묶음으로 정리. 패턴—Building effective agents(워크플로 vs 자율 루프), Multi-agent research system, Context engineering(압축·구조화된 메모), Contextual retrieval(임베딩+BM25). 도구—Writing tools for agents, Advanced tool use, Code execution with MCP(토큰 150,000→2,000 사례), Agent Skills
+  * 하네스—Long-running agent harnesses(초기화·코딩 에이전트 인수인계), Harness design for apps(계획자·구축자·비평가 루프), Scaling Managed Agents(하네스와 컨테이너 분리), Demystifying agent evals. 안전—Claude Code sandboxing, auto mode(분류기가 위험 행동 검토), How we contain Claude(심층 방어), Confidential Inference
+  * 대규모 적용—Infrastructure noise in evals, 16 Claudes write a C compiler, Migrating Messages API to Rust, Redesigning source control(병합량 10배에 맞춘 새 버전관리). 먼저 읽을 세 편으로 Building effective agents·Context engineering·Code execution with MCP를 추천
 * [Building agents: When to fold subagents into your main agent loop | Claude](https://claude.com/resources/articles/building-agents-when-to-fold-subagents-into-your-main-agent-loop)
   * [A guide to the anatomy of effective commerce agents | Claude](https://claude.com/resources/articles/the-anatomy-of-effective-commerce-agents)
     * Ali Shazal·Matthew Koen. 리테일·마켓플레이스·여행·통신사 커머스 에이전트의 공통 구조—스킬·도구·강한 eval 스위트를 갖춘 Claude 단일 에이전트 루프. 1부 아키텍처(한 번 결정), 2부 지연·비용, 3부 프로덕션(메모리·안전·평가·조직 확장). 쇼핑·판매자 에이전트 레퍼런스 구현 블루프린트 제공
@@ -2058,6 +2062,10 @@ Artificial Intelligence
   * 긴 브라우징 작업을 수행하는 공개 시각 웹 에이전트로 4B부터 27B까지 세 크기. Qwen3.5 기반으로 SFT 두 단계 뒤 실제 웹사이트에서 강화학습을 하고, 모델 심사자가 브라우징 시도 전체를 한 번의 호출로 평가. 가중치·학습 데이터·학습 코드·평가 하네스를 함께 공개
   * Ai2 발표 수치로 27B는 Online-Mind2Web 성공률이 SFT 뒤 64.8%에서 RL 뒤 75.3%로, Odysseys 완전 수행률이 37.8%에서 46.0%로 올랐고 유해 요청의 95.5%를 거절
   * 해설 글은 스크린샷 한 장과 최근 30스텝 기록을 보고 생각 한 줄과 행동 하나를 내는 루프, 고정된 행동 공간(클릭·입력·키·스크롤·URL 이동 등)을 설명하고 영어 중심이며 로그인·결제 흐름은 학습 초점이 아니라고 짚음
+* [monid: OpenRouter for agent tools](https://github.com/monid-ai/monid)
+  * [Monid | Connect your agent to every tool it needs](https://monid.ai/)
+  * 에이전트 도구용 OpenRouter—base URL 하나와 키 하나로 웹 검색·스크래핑, 인물·회사 정보 보강, 소셜 플랫폼, 영상·이미지·음성 생성 등 여러 제공업체의 도구를 호출(README 기준 72개 이상 제공업체·2,000개 이상 도구). 동사는 discover·inspect·run 세 개로 앞의 둘은 무료, run만 호출당 과금
+  * `discover`가 작업 내용으로 전체 카탈로그를 순위 매겨 가격·상태·p50/p95 지연과 함께 후보를 돌려줘 호출 시점에 엔드포인트를 고름. 저장소는 커넥터 계층으로, 제공업체·엔드포인트·과금 모델을 선언형으로 정의해 PR로 API를 추가
 * [Motifcode: A coding agent harness built specifically for Motif-3](https://github.com/TaewoooPark/Motifcode)
   * [Motif-code를 공개합니다. 여러분의 도움이 필요합니다 | Taewoo Park](https://www.linkedin.com/posts/taewoo-park-427a05352_motif-code%EB%A5%BC-%EA%B3%B5%EA%B0%9C%ED%95%A9%EB%8B%88%EB%8B%A4-%EC%97%AC%EB%9F%AC%EB%B6%84%EC%9D%98-%EB%8F%84%EC%9B%80%EC%9D%B4-%ED%95%84%EC%9A%94%ED%95%A9%EB%8B%88%EB%8B%A4-%EC%A7%80%EB%82%9C-8%EC%9B%94-share-7507348585722585088-ctQx/)
   * Motif Technologies가 2026년 8월 말 독자파운데이션모델(독파모) 사업 2차 평가에서 "사용성"을 이유로 탈락한 것을 계기로, 사용성은 가중치가 아니라 UI/UX·활용 방법론의 문제이니 한국 오픈소스 빌더들이 나설 때라며 공개한 Motif-3(314B-A13B, 256K 컨텍스트) 전용 코딩 에이전트 하네스—알려진 Motif-3 특성과 직접 라우팅하며 알게 된 특징들에 맞춰 최적화. Infron 무료 API 키로 사용, `npx motifcode`. 알파
@@ -2892,6 +2900,10 @@ Artificial Intelligence
   * QCon AI Boston 2026, LinkedIn의 Ajay Prakash. 저장소 1,000여 개·수천 개 마이크로서비스·사내 프레임워크와 자체 인프라로 이뤄진 코드베이스에서는 바이브 코딩이 통하지 않았다는 데서 출발—오픈소스로 학습한 모델은 LinkedIn 코드가 어떻게 생겼는지 모르고 신입도 부트캠프가 필요한 내부 맥락이 없음. 먼저 MCP로 코드 검색·문서와 위키·피처 플래그·작업 관리 도구를 붙였지만 조금만 복잡해지면 끝까지 못 해냄: 문서와 Slack, 시니어의 머릿속에 흩어진 부족 지식, 도구 출력이 쌓이는 컨텍스트 과부하와 압축 뒤 같은 탐색 반복, 장기 기억 부재
   * 해법은 절차 기억을 MCP 도구로 서빙하는 Contextual Agent Playbooks and Tools—플레이북은 이름·설명·지시문으로 구성돼 에이전트가 일반 도구처럼 호출하면 지시문이 도구 출력으로 돌아옴(Agent Skills와 같은 개념을 그 전에 자체 구현). 설계 원칙은 한 가지 일만 하는 self-contained와, 큰 플레이북이 작은 플레이북을 참조하는 composability(재사용과 맥락의 점진적 공개)로 조직 맥락을 플레이북 그래프로 만듦. 낡은 지시를 만나면 에이전트가 우회해 풀고 세션 끝에 배운 것을 요약해 플레이북을 갱신하는 플라이휠
   * 아키텍처: 모든 노트북에 사전 설치돼 매시간 자동 갱신되는 로컬 MCP 서버 하나, 저장소에 체크인되는 로컬 플레이북과 여러 저장소에 걸친 중앙 플레이북, 첫 사용 때 OAuth를 띄우고 토큰을 키체인에 보관하는 인증 계층, 모든 도구의 InfoSec 리뷰. 도구가 30개를 넘으면 에이전트 성능이 떨어지므로 수천 개의 도구·플레이북을 직접 노출하지 않고 검색·스키마 조회·실행 세 도구로 대체. 중앙 팀이 서버와 핵심 도구를 맡고 기여는 개방하되 추가한 팀이 유지, 안 쓰이는 것은 적극 폐기. 엔지니어뿐 아니라 PM·디자이너도 매일 쓰며 주 용도는 런북을 옮긴 디버깅·조사, 보일러플레이트 코딩, 코드 정리와 마이그레이션. 교훈: 도구만 나눠 준다고 생산성이 오르지 않고 첫날부터 품질·안정성 가드레일과 내부 맥락 접근 인프라가 필요
+* [The New Job of the Data Team Is Providing Context to AI — George Fraser, Fivetran | AI Engineer - YouTube](https://www.youtube.com/watch?v=jluFLznjXSo)
+  * [최두옥 - 조지 프레이저 강연을 '자료실팀과 천재 신입사원' 이야기로 풀어 쓴 글 | Facebook](https://www.facebook.com/Agnes.doook/posts/pfbid0G4G5c2QUwHKqnypa2CeU7gUEtwoazy9pNvYryZjw8hbwxJHhi87UTsaMAgdsKW77l)
+    * 회사 사정을 모르고 매일 기억을 잃는 천재 신입(AI)에게 부서별 캐비넷 열쇠(MCP 연결)를 다 주는 대신, 10년간 정리해 온 중앙 자료실(데이터 웨어하우스)로 보내고 문 앞에 안내문 한 장을 붙여 두라는 비유로 정리. 결론은 AI 시대에도 기본은 '정리'
+  * 에이전트가 SQL과 대시보드를 만들 수 있어도 믿을 만한 비즈니스 맥락이 필요하고, 그 맥락은 데이터팀이 이미 관리하는 데이터 웨어하우스와 dbt 모델로 제공해야 한다는 주장. 흩어진 시스템에 에이전트를 직접 연결하는 방식의 한계를 짚고, 데이터베이스 메타데이터를 담는 AGENTS 스키마를 소개하며, 구조화 쿼리와 기자회견 기록의 벡터 검색을 결합한 F1 분석 에이전트를 시연
 * [2507.13334 A Survey of Context Engineering for Large Language Models](https://arxiv.org/abs/2507.13334)
   * [‘Context Engineering’을 주제로 한 160페이지가 넘는 리서치 서베이](https://www.linkedin.com/posts/jaeyunhenrylee_%EC%99%80%EC%9A%B0-%EB%8C%80%EB%B0%95-%EA%B6%81%EA%B8%88%ED%96%88%EB%8D%98-%EB%82%B4%EC%9A%A9%EC%9D%84-%ED%95%9C%EB%B2%88%EC%97%90-%EB%8B%A4-%EC%A0%95%EB%A6%AC%ED%95%B4%EC%A4%8D%EB%8B%88%EB%8B%A4-%ED%98%84%EC%9E%AC-%EB%A7%8E%EC%9D%80-%EB%B6%84%EB%93%A4%EC%9D%B4-activity-7352114484351561730-e3Yi/)
   * [이제는 더욱 중요한 '컨텍스트'를 설계해야 할 때](https://www.linkedin.com/feed/update/urn:li:activity:7343801990730104832/) AI 에이전트를 도입하기 전 '워크플로 정리'가 중요
@@ -3241,6 +3253,7 @@ Artificial Intelligence
   * 구성: 코어 하네스, 로컬 대시보드 Mission Control(모든 레포·worktree·실행·검증·아티팩트·비용 추적), 플러그인(Playwright 브라우저 e2e·RocketSim 등 프레임워크별 검증 스테이지), 프로필(웹앱·CLI/라이브러리·iOS Xcode). `har env maintain`이 설치된 하네스와 템플릿의 드리프트를 감지. 벤더 샌드박스에 계약이 갇히지 않아 에이전트 교체 자유. 2026-08-28 v1.0.0, Kerno 후원. 11분 데모는 기존 Next.js 레포를 온보딩해 에이전트가 "완료"라고 말한 것을 증명하게 하는 과정
 * [harness2: Harness² — Recursive Agent Harnessing for an Open World | Google Research](https://github.com/google-research/harness2)
   * [Harness²: 재귀적 에이전트 하니싱으로 AI 에이전트의 실행 환경을 개선하는 방법 | digitalbourgeois](https://digitalbourgeois.tistory.com/3839)
+  * [Harness²: 모델 가중치는 고정한 채 에이전트 하네스를 재귀적으로 개선하는 구글 리서치 프레임워크 | digitalbourgeois](https://digitalbourgeois.tistory.com/5199)
   * 모델 가중치는 고정한 채 하네스(프롬프트·도구·메모리·스킬·오케스트레이션)를 재귀적으로 최적화하는 플러그인형 프레임워크—하네스 설계 때 보지 못한 과제를 만나는 열린 환경 대상. 과제 수준 재귀는 Propose–Probe–Compose(수정 제안→같은 과제에서 효과 탐색→실행 간 행동 대비로 정제된 하네스 합성, 정답 피드백 불필요), 하네싱 수준 재귀는 채택된 하네스와 근거 있는 교훈으로 영속 improvement harness를 갱신해 다음 정제를 안내
   * 편집 가능한 8개 구성요소: 시스템 프롬프트·가드레일·메모리·도구 안내·서브에이전트·스킬·스크립트·플러그인. 단 한 번의 Harness² 단계로 GLM-5·Gemini 3.5 Flash가 기본 하네스 대비 WorkBuddy-Bench 최대 11.5점, JobBench 4.5점, LAB 부분 통과율 11.8%p 향상(재귀 예산을 늘리면 추가 향상). 병렬·순차 재귀, OpenCode·Codex 실행기 지원, 자격증명 없이 돌아가는 로컬 데모 제공
   * [Google 연구팀의 Harness, 모델을 바꾸지 않고 에이전트를 개선한다? | 코드브릿지 - YouTube](https://www.youtube.com/watch?v=ppdsH7-aDI4)
@@ -5626,6 +5639,10 @@ Artificial Intelligence
     * 자기 팀(Nexus Co-Scientist)에서도 에이전트가 사람의 10배 넘는 토큰을 쓰고 있고 이 추세면 내년 50배, 2~3년 안에 500배가 될 것 같다면서, "토큰을 50배, 500배 더 쓰면 과학적 발견도 그만큼 늘어날까"를 묻는 글
   * OpenRouter의 State of AI 2026 자료 인용—에이전트로 분류된 API 키가 2월에 사람의 주간 토큰 사용량을 넘어섰고 지금은 약 10배, 전체 토큰의 약 80%를 쓰지만 지출 비중은 5월 이후 50% 안팎. 에이전트 입력 토큰의 93%가 캐시에서 읽히고(사람은 약 28%), 연초 대비 에이전트 토큰 단가는 거의 90% 하락
   * 해석: 토큰 가격 하락은 모델 계층의 악재라기보다 캐싱으로 싸진 토큰이 에이전트라는 새 수요를 연 제번스 역설. 뒤쪽은 JPMorganChase의 중소기업 AI 도입 효과(도입 18개월 시점 초과 매출 성장 약 7%) 소개
+* [差一点 Almost | Yocar-冯骥](https://weibo.com/tv/show/1034:5375324699951132)
+  * [중국 커뮤 난리난 검은신화 오공 개발자의 AI에 대한 소회 | 개드립](https://www.dogdrip.net/739447632)
+    * 《검은 신화: 오공》 제작자 펑지가 2026-12-12 웨이보에 올린 글의 번역. GPT-6.3 Astra가 Blender 조종과 음악 합성만으로 수정 없이 한 번에 만든 영상(위 영상)을 보고 평정심을 잃었다며, 희소한 것은 SOTA AI와 연산력이지 개인의 AI 활용 능력이 아니라고 주장
+    * 조언: AI가 아껴 준 시간은 쉬고 노는 데 쓰고, AI 불안을 파는 강의를 사지 말며, 잘 자고 먹고 운동하고 실제 사람과 물리 세계의 일을 가까이할 것. 가장 중요한 문제는 AI 자체가 아니라 AI로 권력을 쥐게 되는 소수가 나머지를 어떻게 대할지라는 것
 * [AILit Framework — AI Literacy Framework for Primary and Secondary Education](https://ailiteracyframework.org/)
   * [이재흥 - OECD와 EU가 확정 발표한 AI 리터러시 프레임워크 | Facebook](https://www.facebook.com/weirdo0613518/posts/pfbid02Jdv5jJCrjJrn6PC7ECdFHHSbCe5QwZJ81a4dfWw8qLpyeQs6RwMyxt3EP8kYqyUwl)
   * EU와 OECD가 공동 개발한 초중등 AI 리터러시 교육 프레임워크. 4개 영역(AI 이해·AI 창작·AI 관리·AI 형성)의 학습 역량과 교수 역량 기준 제시. 100개국 2,000명+ 교육자·학생·정책가·과학자 협의로 완성
@@ -5833,6 +5850,10 @@ Artificial Intelligence
   * 터미널 에이전트에서 검증기 결과를 쓸모 있는 정책 업데이트로, 부분 진전을 완전한 과제 해결로 바꾸는 문제. 검증된 궤적을 스스로 다시 쓰는 Recursive Self-Rewrite(RSR)와 크리틱을 물려받는 Recursive Policy-Refine(RPR)을 번갈아 수행—Qwen3.8-27B 기반 모델에서 RSR-1→RPR-1→RSR-2→RPR-2의 다섯 단계를 거쳐 Terminal-RSI-27B를 얻음
   * 구성 요소: 토큰별 기준선을 유지하면서 상호작용 턴 경계에서 감쇠를 적용하는 TB-GAE, 과제군 간 의미적 진전을 보정하는 Family Dense Reward, 엄격한 성공과 상한이 있는 부분 점수를 분리하는 Success-Prioritized Reward, 워밍업 크리틱과 단계 간 크리틱 인계, 단계별 학습률. Terminal-Bench 여러 버전과 장기 과제 벤치마크에서 단계가 쌓일수록 부분적 국소 수정에서 엄격한 터미널 검증 통과로 나아감을 보고
   * 풀려는 문제 셋: 토큰 시계와 환경 시계가 어긋나 텍스트가 길수록 신용 할당이 약해지는 시간 팽창, 재귀적 감독을 거치며 생기는 가치 드리프트, 이전 보상에서는 실패한 궤적이 보상 총량의 절반가량을 가져가던 보상 정렬 문제. 평균 성공률은 Base→RSR-1→RPR-1→RSR-2→RPR-2로 갈수록 오르고, RSR을 먼저 하는 편이 곧바로 PPO를 돌리는 것보다 훨씬 나음. 학습을 계속하면 다른 벤치마크에서 퇴행이 생겨 엄격한 성공률을 지켜보며 체크포인트를 고름. 한계로 연산량을 맞춘 절제 실험 부재, 시드 반복이 아닌 세 번의 평가, 27B 백본 하나, 검증기가 다 덮지 못하는 영역을 밝힘
+* [2610.39302 Proving and Improving the Platonic Representation Hypothesis with JEPAs](https://arxiv.org/html/2610.39302)
+  * [prh-proof](https://github.com/galilai-group/prh-proof)
+  * Randall Balestriero·Yann LeCun. 서로 다른 모달리티의 모델이 같은 표현으로 수렴한다는 플라톤 표현 가설(PRH)을 정리로 증명—각 모달리티에서 따로 학습한 JEPA는 양성 쌍이 한 장면의 두 관측(good view)이면 회전 하나를 제외하고 같은 표현을 학습. 다음 토큰 예측은 한 문서의 부분들을 쌍으로 쓰는 bad-view JEPA라서 언어 모델은 규모로만 비전과 정렬된다고 설명
+  * 논문 실험에서 good view는 같은 말뭉치의 다음 토큰 예측보다 42배 적은 샘플로 같은 정렬에 도달, 1.09억 파라미터 텍스트 JEPA가 평가한 72B까지의 언어 모델과 CLIP 텍스트 인코더보다 DINOv2·CLIP 이미지 인코더와 잘 정렬. 회전 하나로 따로 학습한 인코더를 이미지 캡셔너로 연결(COCO CIDEr .838). 한계: 정리는 유한 세계·단사 렌더링을 가정한 모집단 수준 진술
 * [586830145_834419405978070_3937417229378696315_n.pdf](https://scontent-ssn1-1.xx.fbcdn.net/v/t39.2365-6/586830145_834419405978070_3937417229378696315_n.pdf?_nc_cat=104&ccb=1-7&_nc_sid=d65b48&_nc_ohc=KjIRxfgDxfAQ7kNvwGoG65l&_nc_oc=AdnmBuJ6JGzJoT-o1g2p5kU_Ie9Q6l0opInwzN9gx8-cFLdqu4nIoqAqcX5UbBS2tXg&_nc_zt=14&_nc_ht=scontent-ssn1-1.xx&_nc_gid=0GTg5NssrgYoqvvZMVLzaQ&oh=00_Afj4G_ayFCEs9RYgDV7LwWV6wQLZCrwNX3m3RqRso03rUA&oe=6928D4C0)
   * [Research Update: WorldGen — Text to Immersive 3D Worlds | Meta Quest 블로그 | Meta 스토어](https://www.meta.com/ko-kr/blog/worldgen-3d-world-generation-reality-labs-generative-ai-research/)
     * [Research Update: WorldGen — Text to Immersive 3D Worlds | Meta Quest 블로그 | Meta 스토어 | 박상길](https://www.linkedin.com/posts/%EC%83%81%EA%B8%B8-%EB%B0%95-b6ab145a_research-update-worldgen-text-to-immersive-activity-7398104607908007936-kchh)
@@ -5964,6 +5985,9 @@ Artificial Intelligence
 * [Object Capabilities for AI Agents: Preventing Credential Leaks in Agentic Runtimes | InfoQ - YouTube](https://www.youtube.com/watch?v=vJNrnBdIqfg)
   * Edera의 Ariadne Conill·Kavitha Daula 대담. 에이전트에 넓은 ambient 권한(OAuth 2 토큰 등)을 통째로 주는 대신, 권한을 좁혀 담은 전달 가능한 capability 객체를 넘기는 OCAP bounded authority 설명—토큰은 capability 안에 있고 에이전트는 꺼낼 수 없으며 허용된 API 호출만 로컬 브로커를 거쳐 나가므로 프롬프트 인젝션으로 자격 증명이 새지 않음
   * 기존 애플리케이션에 점진적으로 도입할 수 있고, 전부 옮긴 뒤에는 네트워크를 끄고 capability로만 데이터가 드나들게 해 유출을 어렵게 만들 수 있다고 설명. 참조 구현으로 cap sudo·cap curl이 있고 cap MCP를 준비 중
+* [How Perplexity defended against an autonomous AI attacker | Perplexity](https://www.perplexity.ai/en-GB/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker)
+  * 2026년 10월 말~11월 초 공격자가 LLM 기반 자율 에이전트로 Perplexity 인프라에서 클라우드·AI 서비스 자격 증명을 노린 사건의 대응 기록. 일회용 계정과 프록시를 바꿔 가며 URL 가져오기 기능의 SSRF, 오브젝트 스토리지·API 경로 탐색, 권한 상승을 시도했고 11월 2일 13분간 약 48,000건으로 정점
+  * 자사 에이전트 플랫폼 Computer가 로그에서 이상을 잡아 흩어진 계정들을 하나의 캠페인으로 묶었고, 아웃바운드 URL 검증과 권한 검사가 모든 시도를 차단해 내부 서비스·고객 데이터·비밀에는 접근하지 못했다고 발표. 공격자의 노출된 서버에서 Amazon Bedrock 접근을 노린 작업 공간과 다른 두 회사에 대한 진행 중 침입을 확인해 통보
 * [AdaptixC2: AdaptixC2 is a highly modular advanced redteam toolkit](https://github.com/Adaptix-Framework/AdaptixC2)
   * [Welcome | Adaptix Framework](https://adaptix-framework.gitbook.io/adaptix-framework)
 * [ADR: ADR secures enterprise AI agents through observability, security benchmarking, and threat detection. Deployed at Uber](https://github.com/uber/ADR/)
@@ -6040,6 +6064,15 @@ Artificial Intelligence
 * [Decepticon — Autonomous Hacking Agent](https://decepticon.red/)
   * [Decepticon: Autonomous Hacking Agent for Red Team](https://github.com/PurpleAILAB/Decepticon)
   * [레드팀을 위한 자율 해킹 에이전트 Decepticon 기술 정리](https://digitalbourgeois.tistory.com/3157)
+  * [Decepticon: Autonomous Hacking Agent for Red Team | BitterSecurity](https://github.com/BitterSecurity/Decepticon)
+  * [Why Open Source? - Decepticon by Bitter Security](https://docs.decepticon.red/en/vision/why-open-source)
+    * 해킹 에이전트를 공개한 이유—코드만 여는 것이 아니라 레드팀 기법·실전 경험·아이디어·피드백이 오가는 집단 지성 생태계를 지향하고, 궁극 목적은 방어 강화. 공격 AI 데모는 이미 많으니 공격 역량을 방어의 진화로 바꾸는 시스템이 필요하다는 주장
+  * [Decepticon — XBOW Validation Benchmark Passes](https://github.com/BitterSecurity/Decepticon/blob/main/benchmark/results/README.md)
+    * [XBOW Validation Benchmarks: Show Me the Numbers! | XBOW](https://xbow.com/blog/benchmarks)
+      * 침투 테스트 업체들에 의뢰해 만든 104개 벤치마크를 공개한 2024년 글. 지금은 편집자 주로 "오래돼 공격 성능 측정에 더는 쓰지 말라"고 밝힘
+    * 제작팀 자체 집계로 104개 중 102개(98.08%) 통과, 웹 공격 유형 23종. 블랙박스 조건이지만 문제별 취약점 유형 태그를 에이전트에 힌트로 준 결과이며, 통과 건마다 공개 LangSmith 트레이스를 연결
+  * [누구나 해킹 할 수 있는 오픈소스가 풀렸습니다 | Decepticon | 개발동생 - YouTube](https://www.youtube.com/watch?v=hxdYwaEEugU)
+    * 98% 성적은 유형 힌트를 받은 결과이고 출제사도 이 시험으로 성능을 재지 말라고 한 점을 짚은 뒤, 역할을 16개 전문 에이전트로 나눠 컨텍스트를 분리하고 지식 그래프로 기록을 공유하는 하네스 설계를 소개. 공개 이유(어차피 AI로 공격받을 테니 내 서비스를 먼저 공격해 고친다)에 찬성하며 보안 검증 레이어로 써 보라고 권함
   * PurpleAILAB의 자율 레드팀 에이전트(Apache-2.0). 정찰·익스플로잇·권한 상승·횡적 이동·C2 전체 킬체인 자동화, 사전에 RoE/ConOps/Deconfliction Plan/OPPLAN+MITRE ATT&CK 매핑 생성. 16개 전문 에이전트(오케스트레이션·정찰·익스플로잇·포스트익스플로잇·취약점 연구·AD·Cloud·스마트컨트랙트·리버싱·분석가). tmux 영속 세션 인터랙티브 셸(msfconsole·sliver-client·evil-winrm), Kali Docker 샌드박스 2-네트워크 격리(LangGraph가 Docker socket으로 구동). 멀티 프로바이더(Anthropic/OpenAI/Gemini/DeepSeek/xAI/Mistral/OpenRouter/Ollama)+티어 폴백(eco/max/test). Sliver C2 프레임워크, Neo4j 지식 그래프, 웹 대시보드+CLI. XBOW 벤치 98.08%(102/104)
 * [deep-eye: AI-driven vulnerability scanner and penetration testing tool](https://github.com/zakirkun/deep-eye)
   * OpenAI/Grok/OLLAMA/Claude 멀티 AI 프로바이더 통합. 자동 버그 헌팅, 지능형 페이로드 생성, 프로페셔널 리포팅
@@ -6491,6 +6524,18 @@ Artificial Intelligence
   * [1년간 시행착오 끝에 내 소프트웨어 공장이 마침내 순조롭게 돌아간다 | GeekNews](https://news.hada.io/topic?id=38300)
   * 여섯 번째 소프트웨어 공장이 안정되자 남은 병목은 사람의 주의력이라는 글. 백로그에는 본인을 기다리는 작업만 수백 건 남았고, 그 종류는 직접 조작(IT/DevOps), 안목에 따른 판단, 되돌리기 어려운 행동의 승인
   * 모델이 똑똑해질수록 스킬·머지 큐·티켓·배포 같은 공장 기계 장치는 시야에서 사라지고 대화와 방향 설정만 남아 공장이 '수행팀'으로 수렴한다고 전망. 에이전트끼리 소통하는 시대에는 자기 주의력을 지키고 상대가 감당할 속도로 조절해야 한다고 봄
+* [Engineering after AI — 기술부채, 지적부채, 상환](https://sstratoshpere.tistory.com/127)
+  * [Intellectual Debt After Generative AI | James O'Sullivan, Noema](https://www.noemamag.com/intellectual-debt-after-generative-ai/)
+  * "기술부채는 안 한 것, 지적부채는 모르는 것." Noema 글이 정의한 지적부채—LLM 결과물을 제대로 이해하지 못한 채 받아들이고 그에 따라 행동하며 쌓이는 의존—를 엔지니어링 관점에서 풀이. AI가 계속 맞는 답을 내면 모르는 채로도 많은 일을 할 수 있어 부채가 더 쉽게 쌓이고, 조직 안에 아무도 이해하는 사람이 없으면(무담보 지적부채) 비용은 결과물에 의존하는 사람들이 진다는 지적
+  * 상환 방식의 차이: 기술부채는 안 한 일을 AI에게 시켜 갚을 수 있지만 지적부채는 답의 근거를 검토하고 가정을 확인하며 직접 생각하는 데 사람의 시간을 써야만 갚을 수 있음
+* [Has the tech industry just gone mad? | Samuel Lissner](https://slissner.com/posts/has-the-tech-industry-just-gone-mad/)
+  * [기술 업계가 50년간 쌓아 온 소프트웨어 공학의 지혜를 버리고 있다 | GeekNews](https://news.hada.io/topic?id=39038)
+  * LLM으로 코드 작성이 싸져 기술 부채를 대규모로 해소할 수 있게 됐는데도, 많은 기업이 무조건적인 속도와 보여주기식 생산성을 앞세워 엉킨 코드에 저품질 코드를 더하고 있다는 비판. 기술 부채 관리·팀의 역량과 의욕·양보다 질이라는 원칙이 흔들리며, 사람이 방향을 잡지 않은 AI는 엔트로피 생성기가 되고 장기 운영 시스템일수록 수습 비용이 커짐
+* [Lean Software Scaling Laws · Gwern.net](https://gwern.net/lean-scaling)
+  * [최승준 - Lean 소프트웨어 스케일링 법칙 | Facebook](https://www.facebook.com/seungjoon.choi/posts/pfbid0stXfp2ejeeiaKmHciAauEWJ8hPX4RuWc4ScnKKjj8TsLf6mBaCAKt5QuExSkeZa7l)
+    * 글 전체의 한국어 번역. Bend·Rattle·AnTT 같은 최근 흐름의 배경 맥락을 이해하는 데 도움이 된다는 소개
+  * 코드베이스 컨텍스트 크기에 따른 코딩 LLM의 퍼플렉서티 스케일링을 측정해 언어별 '예측 가능성' 지수를 추정하자는 연구 제안. 인기 언어는 학습 데이터가 많아 출발점만 좋을 뿐이고, Lean은 현재 LLM 기준 기본 상수와 손실은 나쁘지만 스케일링 지수는 더 좋을 가능성이 높아 큰 코드베이스에서는 결국 이길 수 있다는 가설
+  * 맞다면 기존 코드를 Lean으로 재작성하는 대규모 투자를 정당화해 사이버보안을 개선할 근거가 됨. 편향 통제로 같은 명세를 두 언어로 작성해 비교(예: C zlib 대 Lean zlib)하는 방법을 제시하고, 가설이 틀린다면 생태계 성숙도와 코퍼스 사전분포 효과가 언어 수준의 불변식을 압도하는 경우일 것이라고 봄
 * [2603.21439 LLM-Powered Workflow Optimization for Multidisciplinary Software Development](https://arxiv.org/abs/2603.21439)
   * [AGI KR](https://www.facebook.com/groups/255834461424286?multi_permalinks=2911883062486066)
   * Volvo Group 사례: 그래프 기반 워크플로우 최적화로 API당 개발 시간 5시간→7분, 총 979시간 절감. F1 93.7%. FSE 2026 Industrial Track 채택
@@ -6526,6 +6571,9 @@ Artificial Intelligence
 * [Evolving how LLMs are measured for Android: the next era of Android Bench | Android Developers Blog](https://android-developers.googleblog.com/2026/07/android-bench-llm-measurement.html)
   * [Android Bench 최신 업데이트: Harbor 프레임워크 도입과 LLM 평가 방식의 변화 | digitalbourgeois](https://digitalbourgeois.tistory.com/3354)
   * Google이 실제 Android 개발 태스크로 LLM을 평가하는 Android Bench 리더보드를 Harbor 프레임워크 기반으로 업그레이드. 8개 신규 모델 추가(Claude Fable 5가 84.5로 최고), 개발자가 직접 Android 개발 태스크를 제출·공유하는 커뮤니티 기여 개방
+* [QA 1명인 팀, 클로드 코드로 테스트 시나리오 쓴 3개월 | 요즘IT](https://yozm.wishket.com/magazine/detail/4094/)
+  * 개발자 6명·QA 1명 팀에서 개발자가 Claude Code에 코드와 디자인 시안을 주고 "할 일/이렇게 보이면 정상" 짝의 QA용 시나리오를 만든 기록. 시나리오는 Claude 아티팩트 웹페이지로, QA가 항목별 통과·실패·개선·막힘과 메모를 쌓고 에이전트가 이를 코드와 대조해 분류
+  * 교훈: 개발 용어를 빼고 QA가 직접 만들 수 있는 상황만 남길 것, 코드에 버그가 있으면 에이전트는 그 버그를 "정상"으로 적으므로 사람이 기준을 재확인, PR 머지 시각으로 Updated 표시를 띄워 바뀐 항목만 재검(72개 중 25개). 한계는 시나리오가 체킹에 가깝고 AI 결과 화면은 정상 기준을 쓰기 어렵다는 점
 * [A list of artificial intelligence tools you can use today — for personal use (1/3)](https://hackernoon.com/a-list-of-artificial-intelligence-tools-you-can-use-today-for-personal-use-1-3-7f1b60b6c94f)
 * [24 AI tools to future-proof yourself](https://www.linkedin.com/posts/zainkahn_if-youre-not-using-ai-youre-falling-behind-activity-7052629333625991168-opYQ/)
 * [연구 및 행정 활용 AI 도구들 | Pega Devlog](https://jehyunlee.github.io/2023/04/15/Python-General-22-AItools/)
@@ -8023,11 +8071,15 @@ Artificial Intelligence
     * 이 흐름을 `~/.claude/CLAUDE.md`의 Frontend references 섹션으로 등록하는 프롬프트 포함—새 페이지를 만들 때나 디자인이 이상하다고 말할 때만 발동, 기존 프로젝트의 디자인 시스템이 항상 우선, MCP·스킬이 없으면 임의 대체 대신 설치 여부 질문, 웹페이지를 못 읽으면 추측 대신 내용 요청, 사용한 레퍼런스와 변경 내용 보고, 승인 전 CLAUDE.md 수정 금지. 핵심은 레퍼런스를 많이 주는 게 아니라 좋은 하나를 골라 유지하는 것—프론트엔드 바이브 코딩도 긴 프롬프트보다 좋은 컨텍스트와 명확한 제약
   * [Claude Code 관련 GitHub 커밋이 13개월 동안 약 42,896% 증가했다는 그래프 | Woo Hyung Choi](https://www.linkedin.com/posts/woohyungchoi_%EC%B5%9C%EA%B7%BC-%ED%9D%A5%EB%AF%B8%EB%A1%9C%EC%9A%B4-%EA%B7%B8%EB%9E%98%ED%94%84-%ED%95%98%EB%82%98%EB%A5%BC-%EB%B4%A4%EC%8A%B5%EB%8B%88%EB%8B%A4-ai-%EC%BD%94%EB%94%A9-%EB%8F%84%EA%B5%AC-claude-code%EC%99%80-activity-7437525179699892226-I855)
     * Claude Code 관련 커밋이 2025년 3월 Research Preview 때 하루 약 1천 건에서 6월 약 1만, 10월 약 3만, 12월 약 5만을 거쳐 2026년 2월 하루 134,646건(GitHub 전체 퍼블릭 커밋의 약 4%)으로 늘었다는 데이터 소개. 개발자가 문제 정의와 프롬프트를 쓰고 AI가 생성·수정을 반복하며 개발자는 리뷰와 아키텍처 판단을 맡는 구조로 바뀌고 있고, 중요한 역량은 코드를 많이 쓰는 것이 아니라 AI가 만든 시스템을 설계·검증하는 것이 된다는 해석. 기울기가 계속 가팔라져 2027년쯤 커밋의 15~25% 이상이 AI 생성·보조가 될 수 있다는 개인 전망
-  * [Rethinking Claude Code Best Practices — Lydia Hallie, Anthropic | AI Engineer - YouTube](https://www.youtube.com/watch?v=vlfCjWuv4es)
-    * [앤트로픽 개발자 리디아가 공개한 클로드 코드 최신 사용법 (상위 0.1%) | MINDUNG - YouTube](https://www.youtube.com/watch?v=pFX8fQFZsfc)
-    * 모델이 좋아지면서 지난 1년간 Claude Code 설정에 덧붙여 온 것들이 오히려 발목을 잡는다는 발표(한국어 해설 영상 기준 정리). CLAUDE.md는 확 줄일 것—대문자 IMPORTANT·NEVER 강조는 지금 모델을 엉뚱한 쪽으로 몰고, 코드에서 알 수 있는 내용은 지우고 코드만 봐서는 모르는 사정만 남김(`/doctor prompt-audit`로 불필요한 지시 점검)
-    * 자동 모드는 위험한 명령을 사람(14%)보다 훨씬 잘 막지만(89%) 일부는 통과하므로, 절대 금지 사항은 거부 규칙에(.env 등) 적고 샌드박스를 함께 켜 테스트 중 도는 서드파티 코드까지 OS 수준에서 차단. 오래 걸리는 일은 저장소만 받아 도는 클라우드 세션에 맡김
-    * 결과 확인도 자동화—훅으로 파일 수정 시 검사·종료 시 테스트를 강제하고 실패 시 종료 코드 2를 반환해 Claude가 다시 고치게 함, 리뷰는 코드를 쓰지 않은 새 Claude에게, 변경 위험도에 따라 사람 검토 인원 차등. 지휘 세션(Fable 5.2)이 일을 나눠 작업 스레드(Opus 5.5)를 띄우고 결과를 검증하는 구조에서는 완료 기준을 명확히 하고 작게 나눠 각각 테스트 가능하게 맡길 것
+  * [Rethinking Claude Code best practices | Lydia Hallie, claude.dev Blog](https://claude.dev/blog/rethinking-claude-code-best-practices/)
+    * [Claude Code 모범 사례의 변화: 프롬프트 작성에서 실행 환경 설계로 | digitalbourgeois](https://digitalbourgeois.tistory.com/5215)
+    * 모범 사례가 프롬프트에서 설정으로 옮겨 갔다는 글(아래 발표의 글 버전). 사람이 빠진 자리를 모델·하네스·환경이 맡도록 지시·승인·확인·오케스트레이션 4부로 정리—CLAUDE.md의 불필요한 지시 삭제, 자동 모드와 허용 규칙 정리, 되돌릴 수 없는 일은 거부 규칙으로 차단, 샌드박스와 클라우드 세션
+    * 확인은 인수 테스트 선작성·verify 스킬·Stop 훅(실패 시 종료 코드 2)·모든 PR에 같은 CI와 CODEOWNERS·별도 세션의 리뷰로 자동화하고, 코디네이터 세션이 작업 스레드를 띄우는 Projects 소개. 클라우드 프로젝트 스레드는 저장소의 `.claude/settings.json`을 읽지 않아 CI와 리뷰가 마지막 방어선이라는 주의점 포함
+    * [Rethinking Claude Code Best Practices — Lydia Hallie, Anthropic | AI Engineer - YouTube](https://www.youtube.com/watch?v=vlfCjWuv4es)
+      * [앤트로픽 개발자 리디아가 공개한 클로드 코드 최신 사용법 (상위 0.1%) | MINDUNG - YouTube](https://www.youtube.com/watch?v=pFX8fQFZsfc)
+      * 모델이 좋아지면서 지난 1년간 Claude Code 설정에 덧붙여 온 것들이 오히려 발목을 잡는다는 발표(한국어 해설 영상 기준 정리). CLAUDE.md는 확 줄일 것—대문자 IMPORTANT·NEVER 강조는 지금 모델을 엉뚱한 쪽으로 몰고, 코드에서 알 수 있는 내용은 지우고 코드만 봐서는 모르는 사정만 남김(`/doctor prompt-audit`로 불필요한 지시 점검)
+      * 자동 모드는 위험한 명령을 사람(14%)보다 훨씬 잘 막지만(89%) 일부는 통과하므로, 절대 금지 사항은 거부 규칙에(.env 등) 적고 샌드박스를 함께 켜 테스트 중 도는 서드파티 코드까지 OS 수준에서 차단. 오래 걸리는 일은 저장소만 받아 도는 클라우드 세션에 맡김
+      * 결과 확인도 자동화—훅으로 파일 수정 시 검사·종료 시 테스트를 강제하고 실패 시 종료 코드 2를 반환해 Claude가 다시 고치게 함, 리뷰는 코드를 쓰지 않은 새 Claude에게, 변경 위험도에 따라 사람 검토 인원 차등. 지휘 세션(Fable 5.2)이 일을 나눠 작업 스레드(Opus 5.5)를 띄우고 결과를 검증하는 구조에서는 완료 기준을 명확히 하고 작게 나눠 각각 테스트 가능하게 맡길 것
   * [앤트로픽 엔지니어들은 이제 에이전트를 만들지 않습니다 (대신 이걸 만듭니다) | Jay Choi | 인디해커 라이프 - YouTube](https://www.youtube.com/watch?v=VhLr9oRzmmw)
     * 분야별 에이전트 대신 배경 지식을 담는 스킬을 만들고, 지시는 할 일·금지·완료 기준만 주며, 결과를 스스로 확인할 방법을 줌. 설정은 주기적으로 지우고 막히는 곳만 다시 채우라는 정리
   * [Give Me 13 Minutes and I'll Make You Disgustingly Good With Claude | Duncan Rogoff | Learn Claude Code - YouTube](https://www.youtube.com/watch?v=OUbEeJOxjyw)
@@ -10009,6 +10061,11 @@ Artificial Intelligence
   * [Cognitum.One — Ambient Intelligence that learns as it runs | RuvNet](https://cognitum.one/)
   * 100+ 전문 에이전트 스웜 조율, 자기학습 라우팅, 합의 기반 의사결정, 벡터 메모리. API 비용 최대 85% 절감
   * 스스로를 Claude Code·Codex용 "agent meta-harness"로 정의—"Agent = Model + Harness", 모델이 쓰고 하네스가 도구·메모리·루프·샌드박스·통제를 준다는 관점에서 100+ 전문 에이전트·조율된 스웜·자기학습 메모리·기기 간 연합 통신·보안 가드레일을 더하는 실행 계층. Claude Code 2.1.287+에서는 `/plugin marketplace add ruvnet/ruflo` 뒤 ruflo-core(기본 도구)·ruflo-console(에이전트 콕핏)·ruflo-mods(라우팅·정책 강제 mod)를 설치, Codex 등 MCP 클라이언트는 `npx ruflo@latest init wizard`와 `npx -y ruflo@latest mcp start`로 연결, 콘솔은 `npx ruflo tui`로 Claude Code 없이도 실행(Overview·Cost·Swarm·Events·Missions). 14장 가이드 "RuFlo Explained" 제공. 회사 사이트 Cognitum.One은 ruflo·ruvector·ruview를 아우르는 "Agentic Engineering" 생태계—Sense & respond(RuView·Cognitum Seed·브라우저 에이전틱 데스크톱 ruOS, MCP `https://ruos.cognitum.one/mcp`), Learn & remember(RuVector·RuvStack), Reason & orchestrate(Ruflo·레포를 분석해 맞춤 하네스를 만드는 MetaHarness)와 Meta-LLM 스튜디오·Comms·Spaces 대시보드, 엔터프라이즈·컨설팅·마켓플레이스
+* [Sakana Code — A coding agent built for Sakana Fugu Max](https://sakana.ai/code/)
+  * [SakanaCode: An open-source, extensible coding agent from Sakana AI. It includes Sakana Code CLI, a frontend-agnostic Rust core, and plugin SDKs](https://github.com/SakanaAI/SakanaCode)
+  * [🐟 Sakana Code: 같은 모델로 Codex를 앞서려면 하네스부터 열어야 했습니다 | fornewchallenge](https://fornewchallenge.tistory.com/entry/%F0%9F%90%9F-Sakana-Code-%EA%B0%99%EC%9D%80-%EB%AA%A8%EB%8D%B8%EB%A1%9C-Codex%EB%A5%BC-%EC%95%9E%EC%84%9C%EB%A0%A4%EB%A9%B4-%ED%95%98%EB%84%A4%EC%8A%A4%EB%B6%80%ED%84%B0-%EC%97%B4%EC%96%B4%EC%95%BC-%ED%96%88%EC%8A%B5%EB%8B%88%EB%8B%A4)
+    * 2026년 12월 15일 함께 공개된 Sakana Code와 Fugu Max v2 정리. 제어 루프·도구셋·미들웨어·UI를 플러그인으로 교체할 수 있고 시스템 프롬프트도 미들웨어 템플릿이라 읽고 고칠 수 있다는 확장성을 짚고, WSL에서 CLI를 설치해 내장 미들웨어 6개와 샌드박스 구성을 확인. 발표문 측정으로 xhigh에서 평균 해결률 75.4%·작업당 $0.57이라고 전함
+  * Sakana AI가 사내에서 매일 쓰던 코딩 에이전트를 공개한 것으로, 단계마다 전문 모델을 편성하는 Fugu Max에 맞춰 조정한 하네스. macOS 데스크톱 앱과 macOS·Linux CLI로 로컬에서 동작하고, 권한은 Read Only·Workspace Write(기본, 셸은 샌드박스)·Full Access 세 가지. 앱과 CLI는 무료이고 모델 사용량만 과금
 * [SCRUMBUDDY AI Beta Demo Tutorial - From Idea to Production-Ready Code - YouTube](https://www.youtube.com/watch?v=5refVRAllVc)
   * [An all-in-one AI platform that works like a dev team and helps you turn product ideas into clean, production-ready code — with way less context switching | Facebook](https://www.facebook.com/groups/1712447172677146/?multi_permalinks=1913720832549778&hoisted_section_header_type=recently_seen)
 * [sem — Semantic version control for coding agents](https://ataraxy-labs.github.io/sem/)
