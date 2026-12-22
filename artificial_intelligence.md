@@ -6052,6 +6052,9 @@ Artificial Intelligence
 * [Anthropic-Cybersecurity-Skills: 817 structured cybersecurity skills for AI agents · Mapped to 6 frameworks: MITRE ATT&CK, NIST CSF 2.0, MITRE ATLAS, D3FEND, NIST AI RMF & MITRE F3 (Fight Fraud) · agentskills.io standard · Works with Claude Code, GitHub Copilot, Codex CLI, Cursor, Gemini CLI & 20+ platforms · 29 security domains · Apache 2.0 · GitHub](https://github.com/mukul975/Anthropic-Cybersecurity-Skills)
   * [Anthropic Cybersecurity Skills — 754+ AI-Ready Skills for Claude Code & More | Mahipal](https://www.mahipal.engineer/Anthropic-Cybersecurity-Skills/)
 * [ARTEX: AI 自主渗透测试系统 | 百度“agent+”攻防挑战赛冠军项目](https://github.com/Autumn-27/ARTEX)
+  * [artex-arsenal-kit: Complete upgrade kit for ARTEX: skills, custom tools, MCP presets, hardening rules, stealth profiles and a cross-platform installer | JoasASantos](https://github.com/JoasASantos/artex-arsenal-kit)
+    * 자율 공격 보안 플랫폼 ARTEX를 포크 없이 업그레이드하는 키트. 웹·네트워크·AD·클라우드·리버싱 등 29개 스킬, 표준 라이브러리 기반 커스텀 도구 29종, neurosploit·IDA·Ghidra·Burp·Metasploit 등 MCP 프리셋, 승인·차단 하드닝 규칙과 크로스플랫폼 설치기
+    * 서드파티 코드·원격 셸 파이프 실행을 막는 트립와이어, balanced·stealth·lab·opsec 환경 프로필, C2 어댑터, 디코이·허니팟 탐지를 포함. README는 승인된 보안 테스트에만 쓰라고 명시하며 권한을 대신 부여하지 않음
   * [artex-global: ARTEX 한국어판 · AI 자율 침투 테스트 프레임워크(upstream: Autumn-27/ARTEX, AGPL-3.0) · GitHub](https://github.com/jiwoochris/artex-global)
     * [Facebook](https://www.facebook.com/reel/4591463461173139)
 * [Awesome-AI-Security: Curated resources, research, and tools for securing AI systems](https://github.com/TalEliyahu/Awesome-AI-Security)
