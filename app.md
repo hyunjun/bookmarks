@@ -397,6 +397,8 @@ App
   * 악성코드 분석 도구·리소스 큐레이션
 * [awesome-osint-arsenal: Curated OSINT & recon toolkit for Kali Linux — 100+ tools, one-command installer](https://github.com/rawfilejson/awesome-osint-arsenal)
   * Kali Linux용 OSINT·정찰 도구 100+ 큐레이션. SOCMINT(소셜), GEOINT(지오로케이션), 네트워크 정찰, 다크웹, 포렌식 등을 원커맨드 설치 스크립트로 번들
+* [awesome-osint-mcp-servers: A curated list of OSINT MCP servers | soxoj](https://github.com/soxoj/awesome-osint-mcp-servers)
+  * OSINT 도구를 Claude·Cursor 같은 LLM에 연결하는 MCP 서버 큐레이션 목록. SOCMINT, 네트워크 스캔, 웹 스크래핑, 기업 정보, 공공 기록, 위협 인텔리전스, 지리·지정학, 미디어 검증, 블록체인 등 분야별로 나누고 오픈소스·무료·유료 여부를 표시
 * [Bruce — Predatory ESP32 Firmware](https://bruce.computer/)
   * [firmware: Predatory ESP32 Firmware | BruceDevices](https://github.com/BruceDevices/firmware)
   * ESP32 기반 공격형 보안 펌웨어(Flipper Zero류). WiFi·BLE·RF·NFC·인프라레드 등 무선 공격/테스트 도구 모음
