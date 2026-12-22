@@ -3728,6 +3728,14 @@ App
 * [Screego - open source screen sharing for developers](https://screego.net/)
   * [screego/server: screen sharing for developers](https://github.com/screego/server)
   * 셀프호스팅 WebRTC 화면 공유. 다중 사용자가 동시에 화면을 공유하고 최대 해상도·여러 화면을 지원, 계정 없이 방 생성 가능(선택적 사용자 인증). 내장 TURN 서버로 방화벽·NAT 뒤에서도 동작. 단일 바이너리 또는 Docker 배포
+* [TailRemote: 0.5 MB remote desktop, in your browser](https://tailremote.com/)
+  * [cokactail (CokacRemote): Password-protected remote desktop host for macOS over Tailscale. A fork of TailRemote | kstost](https://github.com/kstost/cokactail)
+    * [cokactail-viewer: CokacRemote Viewer | kstost](https://github.com/kstost/cokactail-viewer)
+      * CokacRemote나 TailRemote 호스트에 접속하는 macOS 앱. 브라우저에서는 `⌘Tab`, `⌘Q` 같은 시스템 단축키를 내 Mac이 가로채는데, 이 앱은 원격 화면이 앞에 있는 동안 모든 키를 호스트로 보냄
+    * TailRemote 포크로, 원격 접속마다 호스트에 설정한 패스워드를 요구하고 접속 기록을 남김. 평문 HTTP로 패스워드가 오가지 않게 LAN 모드를 끄고 Tailscale 전용으로 제한했으며 자동 업데이트도 없앰. macOS 호스트만 지원
+  * [컴퓨터 원격제어앱 끝판왕이 등장했습니다 | 코드깎는노인 - YouTube](https://www.youtube.com/watch?v=RIp1QtIywLQ)
+    * 빠른 이유로 Tailscale의 직접 연결, 화면을 모으지 않고 받는 즉시 표시, 약 0.2초 밀린 화면은 버리고 최신부터 재전송, 커서를 접속 쪽에서 직접 그리는 점을 듦. 아쉬운 점은 패스워드가 없어 tailnet 안의 사용자와 AI 에이전트가 모두 접속할 수 있다는 것과 단축키이며, 이를 보완해 CokacRemote를 만들었다고 설명
+  * macOS, Windows, Linux 데스크톱을 Tailscale이나 LAN 너머 브라우저에서 여는 무료 오픈소스 원격 데스크톱. 계정, 뷰어 앱, 중계 서버가 필요 없음
 
 # RSS feed
 * [Lighthouse - The feed reader for finding actionable content](https://lighthouseapp.io/blog/feed-reader-deep-dive)
