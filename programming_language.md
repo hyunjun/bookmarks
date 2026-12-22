@@ -522,6 +522,9 @@ Programming Language
 * [Kaitai Struct: declarative binary format parsing language](https://kaitai.io/)
 * [kinx: Looks like JavaScript, feels like Ruby, and it is a script language fitting in C programmers](https://github.com/Kray-G/kinx)
 * [Klong - A Simple Array Language](http://t3x.org/klong/index.html)
+* [Knave programming language: a Lisp that compiles to Rust](https://knave-lang.org/)
+  * [knave: A Lisp for humans and agents that infers types and ownership and compiles to readable Rust | knave-lang](https://github.com/knave-lang/knave)
+  * 사람과 에이전트를 위한 작은 Lisp. 대부분의 타입과 소유권을 추론해 사람이 직접 썼을 법한, 불필요한 clone이나 할당이 없는 읽기 쉬운 Rust로 컴파일. 반복할 때는 인터프리터로 돌리고 배포할 때 컴파일. 실험 단계라 문법·프렐류드·CLI가 수시로 바뀜
 * [Koka is a function-oriented programming language](http://research.microsoft.com/en-us/projects/koka/)
 * [Lasp - A Language for Distributed, Eventually Consistent Computations](http://lasp-lang.org/)
   * [Lasp: A language for distributed, coordination-free programming](http://blog.acolyer.org/2015/08/17/lasp-a-language-for-distributed-coordination-free-programming/)
