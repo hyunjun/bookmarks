@@ -7073,6 +7073,10 @@ NLP
   * [chatterbox_demopage](https://resemble-ai.github.io/chatterbox_demopage/)
   * [Chatterbox-TTS-Extended: Modified version of Chatterbox that accepts text files as input and no character restrictions. I use it to make audiobooks, especially for my kids](https://github.com/petermg/Chatterbox-TTS-Extended/)
   * Chatterbox-Turbo(350M): 저지연 음성 에이전트용, 1스텝 멜 디코더, 웃음·기침 등 paralinguistic 태그 지원. Multilingual(500M): 23+ 언어 제로샷 음성 복제. Perth 워터마커로 신경 워터마크 내장
+* [Chotu-TTS v0.3 | KingNish, Hugging Face](https://huggingface.co/KingNish/Chotu-TTS-v0.3)
+  * [chotu-tts: Sub-1MB streaming neural TTS (v0.1 to v0.5) with hybrid DSP vocoder, zero-shot voice cloning, and browser WASM demo | KingNish24](https://github.com/KingNish24/chotu-tts)
+  * 파라미터 약 79만 개, INT8 ONNX 파일 1MB 미만의 영어 스트리밍 TTS. LLM 토큰을 받으면서 동시에 24kHz 오디오를 내보내는 양방향 스트리밍으로 음성 에이전트의 문장 버퍼링 지연을 없애는 것이 목표
+  * 모델 카드 기준 CPU 코어 하나에서 첫 오디오까지 5ms, 실시간 대비 최대 125배 속도, 평균 UTMOS 4.35. 미국·영국 영어 음성 8종 내장, WASM으로 브라우저 실행
 * [Cohere Transcribe: state-of-the-art speech recognition](https://cohere.com/blog/transcribe)
   * [Cohere Transcribe - SOTA 오픈소스 음성 인식 모델 | GeekNews](https://news.hada.io/topic?id=28165)
   * [cohere-transcribe-03-2026 · CohereLabs](https://huggingface.co/CohereLabs/cohere-transcribe-03-2026)
