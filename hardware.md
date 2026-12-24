@@ -377,6 +377,11 @@ Hardware
 * [iotjs - Platform for Internet of Things with JavaScript http://www.iotjs.net ](https://github.com/Samsung/iotjs)
 * [iot-starterkit - This repository provides information and code for working with SAP HANA Cloud Platform (HCP) IoT Services. It enables users to get an End-to-End IoT solution with either real hardware or simulators up and running fast and start their own extensions and usage based on this](https://github.com/SAP/iot-starterkit)
 * [JerryScript - JerryScript A JavaScript engine for Internet of Things](http://samsung.github.io/jerryscript/)
+* [Muse Gadgets: Open source hardware for your Muse](https://gadgets.muse.ai/)
+  * [muse-gadget-sdk: Open source SDK to build Muse gadgets | Meta](https://github.com/meta/muse-gadget-sdk)
+  * [Muse Device 구동: 알리에서 산 ESP32 기기에 Muse 연동 | 장윤석 - Facebook](https://www.facebook.com/reel/1734654511787906)
+    * 개발자 모드로 토큰을 받아 ESP32 기기를 자기 Muse 계정에 연동한 후기. BLE 연결이 불안정해 Wi-Fi로 붙였고, Muse가 앱에서 내린 지시와 외부 기기에서 들어온 지시를 구분해 앱은 텍스트, 기기는 음성으로 응답하게 할 수 있었다고 함
+  * 시중 ESP32 보드나 Raspberry Pi·Linux 기기에 공개 SDK를 올려 Muse에 화면·버튼·마이크·센서 등을 직접 만들어 붙이는 프로그램. ESP32용과 Linux용 SDK, 보드별 예시 프로젝트(AMOLED 터치 화면, 전자잉크 디스플레이, Home Assistant 연동 등)를 제공
 * [RuView: Edge AI perception — WiFi signals to human pose estimation, vital signs, presence detection](https://github.com/ruvnet/RuView)
   * [ruvector: WiFi CSI signal processing framework](https://github.com/ruvnet/ruvector/)
   * [Cognitum.One — Intelligence Where the Physical World Happens (RuView)](https://cognitum.one/ruview)
@@ -553,6 +558,9 @@ Hardware
   * 저전력이라 항상 켜두는 프로젝트(대시보드·액자·상태 표시)에 적합. 버튼 4개와 Qwiic/STEMMA QT 커넥터 내장
 * [internet-pi: Raspberry Pi config for all things Internet](https://github.com/geerlingguy/internet-pi)
 * [MentorPi Open Source Robot Car: ROS2 & Raspberry Pi 5 - YouTube](https://www.youtube.com/watch?v=cUjPJp_xUIc)
+* [pectin: Run macOS directly on Raspberry Pi 5, Compute Module 5 and Raspberry Pi 500+ with hardware-accelerated Metal graphics and native hardware integration](https://github.com/Cosmo/pectin)
+  * 가상 머신 없이 Raspberry Pi 5·Compute Module 5·Pi 500+에서 macOS를 직접 부팅하는 실험적 프로젝트. macOS는 별도 드라이브에서 돌기 때문에 드라이브만 뽑으면 원래대로 돌아감
+  * Metal GPU 가속, 듀얼 디스플레이, Wi-Fi·Bluetooth·이더넷, USB·NVMe·microSD 부팅, GPIO가 동작하고 UART·I²C·SPI는 진행 중. Secure Enclave가 필요한 기능(Apple Pay 등)과 Neural Engine은 안 됨. 준비에는 Apple silicon Mac과 32GB 이상 여분 드라이브가 필요
 * Pi4J [Welcome to Pi4J - Pi4J](https://pi4j.com/)
   * [Having fun with Pi4J and JBang on the Raspberry Pi by Frank Delporte - YouTube](https://www.youtube.com/watch?v=w4AR4hWP3Qk)
 * [PiBox](https://pibox.io/)
