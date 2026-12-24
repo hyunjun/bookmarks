@@ -1193,6 +1193,10 @@ Artificial Intelligence
   * Google이 걸어간 길처럼 답변이 광고비에 따라 가중될 수 있고, 챌린지 우회를 막을 수 있다면 정부 요구도 따르게 할 수 있다는 우려. 그래서 홈랩에서 도는 로컬 모델을 원하며, "오픈 모델"은 학습 방식이 관건이라 FOSS와 그대로 대응되지 않는다는 점(중국 모델의 대만 관련 답변 거부 등)도 짚음. AI를 도구로 보는 입장에서 도구에 걸린 인위적 제한을 싫어한다는 결론
 * [21. OpenAI Agents SDK로 Deep Research 만들기 - 가드레일·샌드박스·호스티드 툴까지](https://doobeom-coding.tistory.com/99)
   * 구조화 출력, 가드레일, 샌드박스, 호스티드 웹 검색을 익힌 뒤 계획·검색·보고서·메일 발송 네 에이전트를 코드로 엮어 Deep Research를 만드는 강의 정리
+* [Evidence from scaling agents at Anthropic: What eight months of agents at work tells us about the future of AI in scientific research | Anthropic](https://assets.claude.com/0cc541ea7ca88ae952caee54060fba473d45947d.pdf)
+  * [Anthropic 내부 데이터로 본 에이전트 팀 확장: 직원 5,300명 대 에이전트 43,000개 | digitalbourgeois](https://digitalbourgeois.tistory.com/5195)
+  * 여러 Claude 인스턴스가 서로 조율해 일하는 에이전트 팀의 8개월 사내 운영 데이터를 정리한 보고서(모든 수치는 Anthropic 자체 보고). 2026년 10월 기준 직원 약 5,300명에 동시 실행 에이전트 약 43,000개, 사람이 일주일 이상 걸릴 작업 비중이 3월 4%에서 약 70%로 늘었다고 함
+  * 팀 규모를 키울 때 같은 성능에 도달하는 시간이 얼마나 줄어드는지를 '팀 스케일링 팩터'(0~1)로 측정—14개 내부 테스트에서 0.38~0.91. 항체 설계·현미경 제어·개방형 연구 사례와, 에이전트가 늘수록 커지는 감독·검증 부담(출력의 약 3분의 1이 상호 검증에 쓰임, 과잉 조심 현상)도 다룸
 * [2506.02153 Small Language Models are the Future of Agentic AI](https://arxiv.org/abs/2506.02153)
   * [NVIDIA의 Peter Belcak가 소개하는 소형 언어 모델(SLM)이 에이전트 AI의 미래인 이유](https://www.arizekorea.com/insights/post/nvidias-small-language-models-are-the-future-of-agentic-ai-paper-jNrUOzqlulGhemG)
   * [Demystifying Agentic AI Using Small Language Models - YouTube](https://www.youtube.com/watch?v=nk5BNz8v_9E)
@@ -3173,6 +3177,10 @@ Artificial Intelligence
   * [AI가 스스로 메모리 관리 전략을 개선한다: Meta FAIR의 Self-Improving Memory 기술 분석 | digitalbourgeois](https://digitalbourgeois.tistory.com/4620)
   * 에이전트가 파일 기반 메모리 관리법을 스스로 찾아내고 그 능력을 가중치에 넣는 2단계 방법(Meta FAIR·UW·JHU). 하위 작업마다 빈 컨텍스트로 시작하고 메모리 디렉터리만 이어지는 설정에서, 작업 후 저장하는 OFFLOAD와 작업 전 불러오는 LOAD 프롬프트가 메모리를 제어. ①하네스 최적화: 메타 에이전트가 사람이 쓴 시드 4종(Summary·Retrieval·Skill·Hypothesis)에서 출발해 궤적·점수·최종 메모리를 읽고 두 프롬프트를 고쳐 쓰며, 보이지 않는 홀드아웃으로 선택 ②하네스 증류: 최적화 프롬프트로 실행한 기록에서 프롬프트만 일반 버전으로 되돌린 뒤 LoRA로 미세조정
   * Continual Learning Bench 3개 과제(Database·Codebase·Spectrum) 평균에서 스스로 찾은 프롬프트 56.0 vs 사람이 쓴 최선 44.6(Codebase가 +20.6으로 최대), 증류 후에는 일반 프롬프트만으로 43.1 vs 일반 궤적 학습 37.6. 탐색은 잡음이 커서 생성된 수정안 44개 중 37개가 이전 최고를 넘지 못함. 메타·작업 에이전트 모두 Kimi-K2.6, 코드는 미공개. MarkTechPost 글은 ALMA·MemEvolve·Harness-Zero와 비교
+* [the bitter lesson is still upon us | Adrian Tame, plicara labs](https://plicara.ai/essays/bitter-lesson-still-upon-us/)
+  * [‘쓰라린 교훈’은 지금도 계속된다 | GeekNews](https://news.hada.io/topic?id=39567)
+  * 모델이 빠르게 좋아지는 동안에는 지금의 약점을 메우려고 하네스에 짜 넣은 절차가 다음 세대 모델의 제약이 된다는 주장. 근거로 OpenAI·Anthropic이 공개한 사전학습 손실 곡선이 여전히 내려가고 있다는 점과, 약 200단어 프롬프트와 Bash 도구 하나뿐인 FreeHand가 최상위 모델에서 각 개발사 하네스를 앞섰다는 실험(글쓴이 인용: 11개 설정 평균 5.1점 높고 비용 45% 낮음)을 듦
+  * 덜어낼 것은 모델에 어떻게 생각할지 지시하는 계층이고 권한·승인·실행 기록·비용 한도는 남겨야 함. 이미 모델 성능이 충분한 업무에서는 특화 설계가 유효하며, 문제는 엔지니어링이 무의미하다는 게 아니라 그 유효기간이 짧아지고 있다는 점
 * [2604.14228 Dive into Claude Code: The Design Space of Today's and Future AI Agent Systems](https://arxiv.org/abs/2604.14228)
   * [Dive-into-Claude-Code: Build Your Own AI Agent - A Design Guide](https://github.com/VILA-Lab/Dive-into-Claude-Code)
   * [Claude Code 아키텍처 분석: 에이전트 성능은 모델이 아니라 시스템 전체의 결과 | digitalbourgeois](https://digitalbourgeois.tistory.com/3257)
@@ -7038,6 +7046,8 @@ Artificial Intelligence
     * 알리바바가 사내에서 2년간 쓰며 개발자 2만 명이 리뷰를 300만 번 넘게 돌린 도구를 공개. 볼 파일 고르기·묶기·코멘트 위치 잡기는 정해진 코드가 하고 판단만 AI가 맡아, 큰 변경에서 일부 파일만 보거나 줄 번호가 어긋나는 문제를 줄임. 알리바바 테스트에서 같은 모델의 Claude Code 대비 정확도는 두 배 이상, 시간은 13분→1분 23초, 토큰은 1/9. Claude Code 플러그인으로 설치하면 별도 키 없이 쓰던 Claude로 동작
   * [Alibaba가 사내 개발자 수만 명이 2년 동안 쓰던 AI 코드리뷰 도구를 통째로 오픈소스로 풀었습니다 | HaYeJin Kang](https://www.linkedin.com/posts/h4y3j1n_alibaba-alibaba-tgkrgureerze-share-7530506610163777536-BQWE/)
     * 비결은 "전부 AI에게 맡기지 않는다"—리뷰할 파일 고르기·관련 파일 묶기·코멘트 위치 확정처럼 틀리면 안 되는 단계는 일반 코드로 고정하고 판단만 에이전트에게. 같은 모델 기준 Claude Code 대비 정밀도·F1은 높고 토큰은 약 1/9(대신 재현율은 낮음—오탐을 줄이는 쪽을 택한 설계), 실제 PR 200개·10개 언어·시니어 엔지니어 80명+이 검증한 이슈 1,505개 벤치마크, `ocr review`(diff)·`ocr scan`(레포 전체), Apache 2.0. "리뷰 봇 코멘트가 너무 많아 다들 무시하는" 팀에 권함
+  * [Open Code Review: 정밀도를 고른 리뷰어, 리콜 42%를 감수했습니다 | fornewchallenge](https://fornewchallenge.tistory.com/entry/%F0%9F%94%8E-Open-Code-Review-%EC%A0%95%EB%B0%80%EB%8F%84%EB%A5%BC-%EA%B3%A0%EB%A5%B8-%EB%A6%AC%EB%B7%B0%EC%96%B4-%EB%A6%AC%EC%BD%9C-42%EB%A5%BC-%EA%B0%90%EC%88%98%ED%96%88%EC%8A%B5%EB%8B%88%EB%8B%A4)
+    * v1.15.1을 WSL2에 설치해 직접 돌려 본 후속 기록(글쓴이 실측: 2파일 44줄 변경에 21초·코멘트 7건). 파일을 거르는 여섯 관문과 3층 규칙 파일 구조, 네이티브·위임 모드를 설명하고, 공식 AACR-Bench v2.1 순위표 1위(Qwen3.8-Flash, F1 36.23%·정밀도 31.68%·재현율 42.29%)가 벤더 순위표라는 점과 독립 벤치마크 논쟁을 함께 다룸
   * Alibaba 규모에서 검증된(수백만 실제 태스크) AI 코드 리뷰 도구. 결정론적 파이프라인+LLM 에이전트 하이브리드 구조로 정확한 라인 단위 코멘트, 다국어 내장 룰셋(NPE·스레드 안전성·XSS·SQL 인젝션), OpenAI·Anthropic 호환—어떤 LLM이든 연결하고 데이터는 완전 프라이빗 유지. `npm i -g @alibaba-group/open-code-review`, OpenSSF Gold
 * [openai-cs-agents-demo: Demo of a customer service use case implemented with the OpenAI Agents SDK](https://github.com/openai/openai-cs-agents-demo)
   * [OpenAI + Temporal: Building Durable, Production Ready Agents - Cornelia Davis, Temporal - YouTube](https://www.youtube.com/watch?v=k8cnVCMYmNc)
@@ -10128,6 +10138,8 @@ Artificial Intelligence
 * [skills: Agent Skills for Google products and technologies | Google](https://github.com/google/skills)
   * [migrate-to-rust: Migrate Legacy Codebases to Safe Rust | google/skills](https://github.com/google/skills/tree/main/skills/developers/migrate-to-rust)
     * GitHub URL이나 로컬 디렉터리의 레거시 코드(C++·Fortran·Java·Python·C·Shell)를 분석·계획해 100% Safe Rust(`#![forbid(unsafe_code)]`)로 옮기는 스킬. Stage 0에서 저장소를 받아 기존 빌드·실행 명령을 사용자에게 확인받고 기준 성능을 측정 → Stage 1에서 레거시 코드를 감사해 아키텍처 청사진 작성 → Stage 2에서 Rust 워크스페이스 구현, SoA·SIMD 커널, 테스트·clippy 실패 시 최대 5회 자가 수정, 여러 시드에 대한 A/B 출력 일치 검증, LLVM PGO 최적화까지 진행. 단계마다 텔레메트리를 `migration_telemetry.json`에 기록하고 벤치마크 4단계와 과정을 담은 보고서·인터랙티브 HTML 인포그래픽을 생성
+  * [google/skills: 13개로 시작한 구글 공식 스킬이 8개월 만에 244개가 됐습니다 | fornewchallenge](https://fornewchallenge.tistory.com/entry/%F0%9F%94%B5-googleskills-13%EA%B0%9C%EB%A1%9C-%EC%8B%9C%EC%9E%91%ED%95%9C-%EA%B5%AC%EA%B8%80-%EA%B3%B5%EC%8B%9D-%EC%8A%A4%ED%82%AC%EC%9D%B4-8%EA%B0%9C%EC%9B%94-%EB%A7%8C%EC%97%90-244%EA%B0%9C%EA%B0%80-%EB%90%90%EC%8A%B5%EB%8B%88%EB%8B%A4)
+    * Google Cloud Next 2026에서 13개로 공개된 저장소를 글쓴이가 직접 클론해 세어 보니 SKILL.md가 244개이고 그중 218개가 cloud 영역(이어서 ads 17개). 폴더 구조와 frontmatter, 기계용 카탈로그 index.json, skills CLI와 Claude Code·Codex·Antigravity CLI 플러그인 설치 경로를 정리
   * Google 제품·기술용 에이전트 스킬 모음. 코딩 에이전트가 Google 도구·서비스를 잘 다루도록 하는 SKILL.md 큐레이션
 * [skills](https://github.com/huggingface/skills) Agent Context Protocol (ACP) definitions for AI/ML tasks like dataset creation, model training, and evaluation
   * [We Got Claude to Fine-Tune an Open Source LLM](https://huggingface.co/blog/hf-skills-training)
