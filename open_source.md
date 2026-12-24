@@ -452,6 +452,9 @@ Open Source
 * [오픈소스 라이센스 표시 :: iOYES](https://green1229.tistory.com/381)
 * [Opensource License - GPL LGPL Apache BSD MIT](https://www.notion.so/1003/e7e20a25ade841fd82c9dc21a5ba61f0?pvs=4#8af707b924f245b2beac7d9341f1889c)
 * [KubeSphere kills open source edition • The Register](https://www.theregister.com/2025/08/01/kubesphere_open_source_edition/)
+* [mitnc: MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC](https://github.com/the-shop/mitnc)
+  * MIT식 허용 조건을 주되 Anthropic과 그 계열사·크롤러·학습 및 평가 파이프라인만 모든 권리에서 제외하고 텍스트·데이터 마이닝 권리를 유보하는 라이선스. README는 Anthropic이 공개 사용자의 LLM 사전학습 연구를 막겠다고 발표한 것을 만든 이유로 듦
+  * 특정 조직을 겨냥한 제한이라 OSI 오픈소스가 아닌 소스 공개(source-available) 라이선스임을 스스로 밝히고, 저장소 적용 방법과 SPDX 표기(`LicenseRef-MITNC-1.0`)를 안내
 * [Olive Platform : 카카오에서 제공하는 오픈소스 관리 서비스 – tech.kakao.com](https://tech.kakao.com/2021/02/22/olive-platform/)
   * [오픈소스 검증 도구: OLIVE CLI 소개 – tech.kakao.com](https://tech.kakao.com/2022/06/09/olive-cli/)
   * [if(kakao)dev2022 - 오픈소스 더 똑똑하게 관리하자](https://if.kakao.com/2022/session/92)
