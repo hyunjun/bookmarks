@@ -437,6 +437,10 @@ Vision
 * [FIGR-8 - Few-shot Image Generation with Reptile: the dataset](https://github.com/marcdemers/FIGR-8)
 * [GluonCV: a Deep Learning Toolkit for Computer Vision](https://gluon-cv.mxnet.io/)
 * [Hand Keypoint Detection in Single Images using Multiview Bootstrapping](http://www.cs.cmu.edu/~tsimon/projects/mvbs.html)
+* [humanoit: Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation](https://github.com/azakhary/humanoit)
+  * [Humanoit](https://humanoit.dev)
+  * 브라우저에서 3D 캐릭터의 몸·얼굴 조형, 가닥 단위 헤어 손질, 2D 패턴을 재봉해 드레이프를 시뮬레이션하는 의상 제작을 한 편집기에서 처리. README는 MetaHuman Creator·Ornatrix·Marvelous Designer의 작업 흐름을 하나로 묶었다고 소개
+  * Three.js 기반 편집기로 데스크톱 Chrome·Edge에서 동작하고 GLB·OBJ로 내보냄. 천 시뮬레이션 같은 네이티브 도구는 별도 Companion이 필요
 * [imgaug - Image augmentation for machine learning experiments. http://imgaug.readthedocs.io](https://github.com/aleju/imgaug)
 * [Image Recognition using Machine Learning Techniques](http://praful.org/img-1/)
 * [Image Text Recognition in Python](http://francescopochetti.com/text-recognition-natural-scenes/)
