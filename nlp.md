@@ -7351,6 +7351,9 @@ NLP
 * [speech-recognition: Develop speech recognition models with Tensorflow 2](https://github.com/cosmoquester/speech-recognition)
 * [speech_recognition: Speech recognition module for Python, supporting several engines and APIs, online and offline](https://github.com/Uberi/speech_recognition#readme)
   * [Make a Voice Assistant with Python - YouTube](https://www.youtube.com/watch?v=iwVaAAEE4fo)
+* [speedwagon-sts-win-client: Windows client for speedwagon-sts real-time EN-KO speech interpretation (local whisper/cohere/Hy-MT/Supertonic engine, VB-Audio cable routing)](https://github.com/gnh1201/speedwagon-sts-win-client)
+  * 회의·영상용 실시간 영어↔한국어 음성 통역 Windows 앱. 마이크나 앱 소리를 받아 통역한 음성을 고른 출력 장치(VB-Audio Virtual Cable 등)로 내보내 회의 앱이 듣게 함
+  * 로컬 엔진(음성 인식 Cohere Transcribe 2, 번역 Hy-MT3, 합성 Supertonic 2)으로 인터넷 없이 PC에서 처리하거나 speedwagon-sts 서버에 연결해 사용. Apple Silicon용 macOS 클라이언트도 있음
 * [SSML-prosody-library: A collection of pre-built speech synthesis settings used to convey emotion](https://github.com/brycehowitson/SSML-prosody-library)
 * [stable-audio-open-demo](https://github.com/Stability-AI/stable-audio-open-demo)
   * Stable audio는 오토인코더와 T5 텍스트 임베딩을 사용한 DiT 구조를 차용, 크리에이티브 커먼즈 데이터로 훈련
