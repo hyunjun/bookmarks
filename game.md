@@ -154,6 +154,10 @@ Game
 * [Kaboom: an unusual Minesweeper](https://pwmarcz.pl/blog/kaboom/)
 * [LDtk by Deepnight Games](https://deepnight.itch.io/ldtk)
 * [LEd – 2D map editor](https://deepnight.net/tools/led-2d-level-editor/)
+* [LemmingsR: Lemmings R | A picture guide, 120 rescue puzzles and a soundtrack for every stage. 레밍스 게임과 그림 안내서](https://github.com/jvisualschool/LemmingsR)
+  * [Lemmings R — 브라우저에서 플레이](https://jvisualschool.github.io/LemmingsR/)
+  * 설치 없이 브라우저에서 하는 레밍스 게임(메뉴는 한국어). 스스로 걷는 워커들에게 8가지 역할을 맡겨 출구로 보내는 퍼즐 120개를 네 난이도로 제공하고, 스테이지마다 다른 배경음악과 그림 안내서·스테이지별 힌트가 있음
+  * Rust 엔진과 웹 앱은 Oh My Lemmings를 기반으로 하고, Jinho Jung이 캐릭터 모델·애니메이션, 인터페이스, 음악·효과음을 새로 만듦. Windows·Mac용 다운로드도 제공
 * [magictools: :video_game: A list of Game Development resources to make magic happen](https://github.com/ellisonleao/magictools)
 * [Messenger](https://messenger.abeto.co/)
   * [작은 행성에서 메시지를 전달하는 WebGL 게임 | GeekNews](https://news.hada.io/topic?id=23315)
