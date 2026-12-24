@@ -682,6 +682,8 @@ Apache
   * [Kafka broker와 java client의 버젼 하위호환성 정리](https://blog.voidmainvoid.net/193)
 * [Finding Kafka’s throughput limit in Dropbox infrastructure](https://blogs.dropbox.com/tech/2019/01/finding-kafkas-throughput-limit-in-dropbox-infrastructure/)
 * [Kafka, Producer 부터 Consumer 까지](https://docs.google.com/presentation/d/16ZoY4QLpbAqHcCISaURCKXGNGs9sG809Pi4MHLsdKNA/)
+  * [7년 전 Kafka 발표 자료를 모션그래픽으로 다시 만들어 봄 | 강한구, KAFKA 한국 사용자 모임](https://www.facebook.com/groups/440383046403024/posts/2704923433282296/)
+    * 발표자 본인이 메시지가 Producer에서 Broker를 거쳐 Consumer까지 가는 과정을 모션그래픽 영상으로 다시 만든 후기. 부족했던 건 도구가 아니었고, 답은 AI가 줘도 질문은 아는 만큼 나온다는 소회
 * [kafka-multiprocessing-producer.py](https://gist.github.com/outtoin/12d1334b1345403c57372fcc6653c11b) 정상 동작하는 지 점검 필요
 * [kafka-tutorials.com](https://www.kafka-tutorials.com)
 * [Kafka, Java, and Bitcoin](https://medium.com/pharos-production/kafka-java-and-bitcoin-cf0009767645)
