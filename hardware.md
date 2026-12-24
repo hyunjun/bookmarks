@@ -164,6 +164,9 @@ Hardware
 * [aec-model-bridge: Open-source Revit MCP server: let Claude and other AI assistants read and edit BIM models, with human approval on every change | Sam-AEC](https://github.com/Sam-AEC/aec-model-bridge)
   * 열어 둔 Revit 모델(2024~2027)에 대해 Claude·Codex·Cursor 등 MCP 클라이언트로 질문하고 수정하는 오픈소스(Python MCP 서버+네이티브 Revit 애드인, GPL-3.0+상용 라이선스). 읽기 도구는 즉시 실행, 모델 변경은 기본적으로 사람이 계획을 승인한 뒤에만—BIM 코디네이터·매니저가 스크립트 없이 모델 품질 점검·영향 요소 찾기·파라미터 수정 준비를 AI에 맡기되 모든 변경을 통제하는 용도. 같은 서버로 IFC 파일 검사, Rhino·Grasshopper 자동화, Speckle 연결. dev 브랜치 기준 mock 모드 도구 241개
   * 프리릴리스(2026-10)—실제 Revit 세션에서 검증된 것이 아직 없고(Python 서버는 mock 프로바이더 테스트, CI는 애드인 컴파일만) README가 설명하는 Revit 동작은 전부 UNVERIFIED로 취급하라는 경고. 프로젝트 복사본에서 먼저 시험할 것
+* [Agentic-EDA: Official code and artifacts for "LLM Agents Can Beat Commercial EDA Tool from Scratch" | lamda-bbo](https://github.com/lamda-bbo/Agentic-EDA)
+  * 난징대·Huawei Noah's Ark Lab 논문의 코드와 산출물. 기존 배치·배선 엔진 없이 LLM 에이전트(GPT-6.3-Astra)가 PPA·검증 피드백만으로 칩 물리 설계 도구를 C++로 처음부터 만들게 한 연구로, 논문은 RISC-V 설계 7종(45nm·7nm)의 최종 레이아웃 14개가 검증을 통과하고 OpenROAD와 상용 플로우를 PPA 5개 지표에서 앞섰다고 보고
+  * 진화시킨 도구 코드(`solver/v5`)와 엔지니어링 지침(`SKILL.md`)을 재사용하면 오픈 웨이트 모델도 DRC 없는 레이아웃을 냈다는 결과, ISPD 2026 타이밍 최적화 대회와 3D 적층 실험도 포함
 * [Cognitum — AI Agent Platform: Seed Device, MCP Tools & Developer SDK](https://cognitum.one/)
   * WASM 런타임·암호화 ID·벡터 스토리지 내장 Seed 하드웨어 + Rust/Node.js/Python SDK
 * [gpu-unlock: Your GeForce runs AI at half speed. This fixes it for 20/30/40 series cards. Up to 2× FP16 / BF16 / TF32 tensor throughput | Zagitta](https://github.com/Zagitta/gpu-unlock)
