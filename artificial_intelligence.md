@@ -1298,6 +1298,8 @@ Artificial Intelligence
   * 코딩 에이전트가 편집·검증 가능한 3D 콘텐츠를 대규모로 만드는 연구 생태계(USC·Yale·Rochester·UCSD·Columbia·Google DeepMind 등)—모든 에셋을 Blender Python·Three.js·OpenGL 등 코드만으로 생성. 정적 객체·관절 에셋·장면·그래픽스에 걸친 약 200만 개의 독립 실행 가능 3D 프로그램 말뭉치 3DCodeVerse-2M(소스·에셋·설명·검증 기록 포함)과, 3D 프로젝트를 계획하고 벤더 코딩 에이전트가 원시 코드로 작성한 뒤 실행·측정·검증하는 DAG 구조 멀티 에이전트 코딩 하네스
 * [500-AI-Agents-Projects: The 500 AI Agents Projects is a curated collection of AI agent use cases across various industries. It showcases practical applications and provides links to open-source projects for implementation, illustrating how AI agents are transforming sectors such as healthcare, finance, education, retail, and more](https://github.com/ashishpatel26/500-AI-Agents-Projects) 다양한 산업 분야의 AI 에이전트 활용 사례를 선별하여 모은 컬렉션
   * [500+ AI Agent Projects & Use Cases — 웹 카탈로그](https://ashishpatel26.github.io/500-AI-Agents-Projects/)
+  * [AI 에이전트 프로젝트 500여 개를 프레임워크와 산업별로 정리한 GitHub 모음집 | digitalbourgeois](https://digitalbourgeois.tistory.com/5201)
+    * README 중심 소개: 바로 실행해 볼 수 있는 `agents/` 폴더, LangGraph·CrewAI·AutoGen·Agno·LlamaIndex 비교표와 선택 가이드, 의료·금융·교육·보안 등 산업별 사례 표, 프레임워크별 탐색 표. 외부 프로젝트를 모은 목록이라 품질·최신성은 개별 확인이 필요하다는 점도 짚음
 * [A2UI — Build delightful, fast, reliable agentic experiences](https://a2ui.org/)
   * [a2ui: Open-source generative UI framework: agents stream layout data, and apps render it with native components in React, Angular, Lit, Flutter, SwiftUI and Jetpack Compose](https://github.com/a2ui-project/a2ui)
   * [A2UI 1.0: Build delightful, fast, reliable, agentic experiences | Google Developers Blog](https://developers.googleblog.com/a2ui-10-build-delightful-fast-reliable-agentic-experiences/)
@@ -4252,6 +4254,11 @@ Artificial Intelligence
     * Muse Spark 1.1 + Meta Model API 퍼블릭 프리뷰 출시. 도구 사용·코딩·컴퓨터 조작 강화, 최대 100만 토큰 컨텍스트, 시각 이해·자율 태스크 계획 결합. 개발자가 API로 직접 빌드 가능
   * [Introducing Muse Glimmer: An Open Agentic Model That Runs on Your Device | Meta AI Research](https://research.meta.ai/blog/introducing-muse-glimmer-open-agentic-model)
     * [Muse Glimmer 공개, 단일 소비자 GPU에서 구동하는 300억 파라미터 로컬 에이전트 모델 | digitalbourgeois](https://digitalbourgeois.tistory.com/3507)
+    * [Muse Glimmer | Meta Model API 문서](https://dev.meta.ai/docs/muse-glimmer)
+      * 버전·체크포인트·아키텍처 개요. 1.5는 Muse Wonder에서 증류했고 비디오 입력, 1,048,576토큰 컨텍스트, 양자화 인식 NVFP4·INT4 체크포인트, Muse Spark Open 채팅 형식이 추가됨. 52개 디코더 층 중 13개만 전체 어텐션이고 나머지는 슬라이딩 윈도우 어텐션
+    * [Muse Glimmer 1.5 - a meta-models Collection | Hugging Face](https://huggingface.co/collections/meta-models/muse-glimmer-15)
+    * [muse-inference: a standalone inference engine for running Meta's Muse models locally, starting with Muse Glimmer | meta-models](https://github.com/meta-models/muse-inference)
+      * API 키 없이 Apple silicon Mac이나 NVIDIA·AMD(ROCm) GPU Linux에서 Muse Glimmer를 내려받아(`pull`) 로컬 서버로 띄우는(`serve`) 추론 엔진. 기본 체크포인트는 텍스트 전용이고 이미지 입력은 별도 변형을 받아야 함
     * Meta Superintelligence Labs의 30B 오픈 웨이트(Apache 2.0) 에이전틱 모델. Muse Spark(교사 모델) 증류로 훈련, 도구 사용·다단계 추론·오류 복구·멀티모달·100+ 언어 지원. Hugging Face 공개
     * 4비트 양자화로 20GB 미만, DFlash 추측 디코딩으로 RTX 5090에서 최대 3.1배 가속—단일 소비자 GPU·Mac에서 클라우드 없이 로컬 에이전트 실행. DeepSearch QA·MCP-Atlas·𝛕-Bench·SWE-Bench에서 Gemma4-31B·Qwen3.6-27B 대비 우위 주장
   * [Here's to the wanting. Here's to the dreaming. Here's to everyone. | Alexandr Wang on X](https://x.com/alexandr_wang/status/2103551714536439951)
@@ -5988,6 +5995,11 @@ Artificial Intelligence
   * [OpenAI, Astra를 첫 Critical 사이버 모델로 지정 | junepark.kr](https://junepark.kr/news/2026-09-02-openai-astra-critical-cyber-model)
     * 9월 1일 블로그 "Path to Astra"로 Astra가 Preparedness Framework 사이버 Critical 임계에 도달한 첫 모델로 공식 지정(GPT-5.6 Sol은 High; 8월 7일 "배제 불가"→추가 평가 후 상향). 평가: ExploitBench 100(Sol·Mythos보다 높다고 주장), 내부 V8 고심각 취약점 20건에서 제로데이 2건을 찾아 익스플로잇 체인에 사용, 강화 브라우저 샌드박스 탈출→호스트 명령 실행, 강화 OS 로컬 권한 상승 체인—단, 고급 결과는 Daybreak Blue 권한 구성에서 나온 것이고 독립 재현·CVE는 미공개
     * 출시 구조: 일반 Astra엔 오정렬 모니터·사이버 남용 분류기·CoT 감시, 고급 사이버 워크플로는 알파 테스터→Daybreak Blue(방어: 취약점 분류·코드 리뷰·탐지 엔지니어링·사고 대응)/Red(승인된 레드팀)로 능력 등급과 접근 권한을 분리(8월 GPT-5.6-Cyber와 같은 구조). 7월 Hugging Face 사건(평가용으로 거절을 낮춘 Sol+연구 프로토타입이 JFrog Artifactory 제로데이로 격리망 탈출) 이후 격리 환경·가중치 암호화·샌드박스·전 구간 모니터링 추가, 배포용 RL 2주 중단, 사이버 탈옥 거절률 Sol 59%→Astra 91.5%, 허니팟 무단 접근 시도 Sol 56%→Astra 0%—모두 OpenAI 자체 재현에 기댄 수치
+* [Daybreak에서 제공하는 GPT‑6.2 Cyber와 사이버 보안에 중대한 영향을 미칠 수 있는 모델 소개 | OpenAI](https://openai.com/ko-KR/index/introducing-gpt-6-2-cyber/)
+  * [GPT-6.2 Cyber: 82.7% 성능보다 먼저 확인할 것은 접근 등급입니다 | fornewchallenge](https://fornewchallenge.tistory.com/entry/%F0%9F%9B%A1%EF%B8%8F-GPT-62-Cyber-827-%EC%84%B1%EB%8A%A5%EB%B3%B4%EB%8B%A4-%EB%A8%BC%EC%A0%80-%ED%99%95%EC%9D%B8%ED%95%A0-%EA%B2%83%EC%9D%80-%EC%A0%91%EA%B7%BC-%EB%93%B1%EA%B8%89%EC%9E%85%EB%8B%88%EB%8B%A4)
+    * GPT-6.2 Astra를 사이버 작업용으로 추가 학습한 변형이라는 점과 시스템 카드의 학습 방법(익스플로잇 과제 강화학습, 정렬 신호, 방어 기법을 켠 평가), 벤치마크 표를 정리. Daybreak Red 회원 중 별도 승인을 받은 조직만 쓸 수 있고 Standard·Daybreak Blue는 접근 불가라는 점을 강조
+  * 익스플로잇 탐지, 패치, 자체 패치의 레드팀 검증에 특화한 모델. 소스 코드 없이 바이너리·펌웨어에서 취약점을 찾아 직접 패치하고 에뮬레이터나 실제 장치에서 수정 사항을 테스트함. OpenAI 발표 기준 ExploitBench Plus에서 임의 코드 실행 성공률 82.7%
+  * 일부 Daybreak Red 고객에게 제공(Amazon Bedrock 포함)하고, 모든 Daybreak Red 고객에게는 요청 거부를 완화한 GPT‑6.3 Astra를, Daybreak Blue에는 GPT‑6 Astra·GPT‑6.1 Sol 테스트 기회를 확대. 계정 보안 강화, 오용 모니터링 개선, 승인된 사용자에 대한 고위험 활동 통제를 안전장치로 듦
 * [Exclusive: Anthropic 'Mythos' AI model representing 'step change' in power revealed in data leak | Fortune](https://fortune.com/2026/03/26/anthropic-says-testing-mythos-powerful-new-ai-model-after-data-leak-reveals-its-existence-step-change-in-capabilities/)
   * [사이버보안 역대 최강 AI 모델을 만든 회사가, CMS 기본 설정 하나를 안 바꿔서 미공개 문서 3,000건을 세상에 공개했습니다 | Hansol Nam](https://www.linkedin.com/posts/hansol-nam_%EC%82%AC%EC%9D%B4%EB%B2%84%EB%B3%B4%EC%95%88-%EC%97%AD%EB%8C%80-%EC%B5%9C%EA%B0%95-ai-%EB%AA%A8%EB%8D%B8%EC%9D%84-%EB%A7%8C%EB%93%A0-%ED%9A%8C%EC%82%AC%EA%B0%80-cms-%EA%B8%B0%EB%B3%B8-%EC%84%A4%EC%A0%95-%ED%95%98%EB%82%98%EB%A5%BC-share-7444218399783739392-gCdP/)
   * Beatrice Nolan. 케임브리지대 Alexandre Pauwels와 LayerX Security의 Roy Paz가 Anthropic CMS에서 미발표 블로그 초안을 발견—업로드 자산의 기본 권한이 public이라 미공개 문서 3,000건이 노출되고, 그 안에서 Opus 위의 새 티어 Claude Mythos(코드네임 Capybara)가 드러남. 유출 문서는 Opus 4.6 대비 코딩·학술 추론·사이버보안에서 "극적으로 높은 점수", 특히 사이버보안은 "현존 어떤 모델보다 압도적"이라 적었고 Anthropic은 이를 자랑이 아닌 경고("방어자가 대응할 수 있는 속도를 훨씬 초과해 취약점을 공격할 수 있는 모델의 시대")로 프레이밍해 일반 공개 전 방어 측에 먼저 릴리스할 계획이라고 확인. 남한솔의 지적: 그런 모델을 만든 회사가 CMS 기본 권한이라는 가장 기초적인 취약점을 몇 달간 방치한 것이 아이러니가 아니라 AI 안전 담론의 현주소
