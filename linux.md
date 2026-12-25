@@ -446,6 +446,9 @@ Linux
   * [dual-boot Linux on the iPhone 8 Plus — WORKING | iPhOmarchy docs](https://github.com/ryzensnyper/iPhOmarchy/blob/main/docs/dual-boot.md)
     * iOS 파티션은 그대로 두고 내부 저장소의 두 번째 파티션에 Arch Linux ARM을 올려 부팅한 작업 기록. checkra1n은 이 호스트에서 checkm8 경쟁을 한 번도 이기지 못했고 palera1n으로 해결(usbmuxd가 켜져 있어야 함). PongoOS에서 m1n1 페이로드를 보내 RAM Linux로 부팅한 뒤 ext4 루트 이미지를 기록하며, 커널은 루트 파일시스템이 아니라 페이로드에서 로드되므로 다른 배포판은 커널 모듈을 맞추거나 페이로드를 다시 빌드해야 함
   * OrchardLinux 기반으로 iPhone 8 Plus에서 Omarchy-A 데스크톱을 iOS와 나란히 구동(테더드 부팅: checkm8→PongoOS→Orchard 페이로드). README 기준 저장소·USB 네트워킹·디스플레이·터치·Wi-Fi·절전·배터리·모션 센서가 동작하고 Touch ID와 홈 버튼은 미지원
+* [omamobile: an independent community project running Omarchy on phones. Arch Linux ARM, Hyprland and Omarchy on a mainline kernel (work in progress)](https://github.com/omamobile/omamobile)
+  * 폰에서 Arch Linux ARM·Hyprland·Omarchy 패키지를 메인라인 커널로 직접 구동하는 커뮤니티 프로젝트. 기준 기기는 Pixel 7 Pro이고 다른 Pixel 포팅이 진행 중이며, Waydroid로 Android 앱을 돌리는 것은 이후 목표
+  * 설치는 부트로더를 푼 폰의 슬롯 B와 userdata에만 쓰고 순정 Android는 슬롯 A에 복귀용으로 남김. 카메라·지도·NFC 앱, 센서·GNSS·오디오·지문·모뎀용 패키지를 따로 제공하지만 긴급 전화는 아직 동작하지 않음
 
 # Automation
 * [Python and SSH: sending commands over SSH using Paramiko](https://daanlenaerts.com/blog/2016/01/02/python-and-ssh-sending-commands-over-ssh-using-paramiko/)
