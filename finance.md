@@ -625,6 +625,10 @@ Finance
 * [OctoBot — Crypto trading bot for automated strategies](https://www.octobot.cloud/)
   * [OctoBot: Free open source crypto trading bot to automate AI, Grid, DCA and TradingView strategies](https://github.com/Drakkar-Software/OctoBot)
   * AI·Grid·DCA·TradingView 전략을 자동화하는 오픈소스 암호화폐 트레이딩 봇. Binance·Hyperliquid 등 15개+ 거래소 지원, 자금은 사용자가 직접 보관(non-custodial)
+* [OpenBar: The Best Open-Source Native TradingView Alternative for Desktop Charting (Windows, macOS & Linux)](https://github.com/margbug01/OpenBar)
+  * [OpenBar 공식 사이트](https://margbug01.github.io/OpenBar/)
+  * Electron·WebView 없이 Go + MyGo로 만든 네이티브 데스크톱 차트 앱(이전 이름 Candle). 로그인·구독·거래소 API 키 없이 암호화폐·선물·외환·주식 공개 시세를 한 검색창과 관심 목록에서 다룸
+  * 차트 8종, 내장 지표·전략 38종, Pine Script v5/v6 지표와 `strategy()` 백테스트, 멀티 차트 레이아웃 41종, 가격 알림, 모의 매매가 되는 Bar Replay, 로컬 AI 에이전트용 선택형 loopback HTTP API를 제공
 * openbb [Investment research for everyone](https://openbb.co/)
   * [OpenBB: Investment research for everyone, everywhere](https://github.com/OpenBB-finance/OpenBB)
   * 오픈소스 투자 리서치 플랫폼. 주식, 옵션, 암호화폐, 외환, 거시경제 데이터 분석. Python 기반, 터미널 UI 및 SDK 제공
