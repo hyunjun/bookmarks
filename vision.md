@@ -403,6 +403,9 @@ Vision
 # Library
 * [Albumentations: fast and flexible image augmentations](https://albumentations.ai/)
   * [쉽게 Computer Vision 성능을 높여보자!](https://brunch.co.kr/@fermat39/108)
+* [animate-anything-blender: Animate Anything Blender add-on for automatic rigging and animation | Anything World](https://github.com/anythingworld/animate-anything-blender)
+  * 두 발 캐릭터·동물 등 다양한 오브젝트의 리깅과 애니메이션을 자동 생성하는 Blender 애드온. 처리는 Anything World의 클라우드 AI가 맡아 API 키와 인터넷 연결이 필요
+  * 오브젝트(하위 파트 포함)를 선택해 애니메이션 종류를 고르고 업로드하면 처리 후 결과가 자동으로 임포트됨
 * [anymove: Motion capture for any creature from one AI video: two cameras in one frame, a DINOv2 joint reader, the rig fitted in both views, a GLB out | patch-gg](https://github.com/patch-gg/anymove)
   * AI 영상 하나로 리깅된 생물의 애니메이션을 만드는 파이프라인. 영상 모델이 한 프레임에 정면과 측면 두 카메라로 찍게 하고, 그 생물 전용으로 학습한 관절 판독기가 두 뷰에서 관절을 찾아 3D로 고정한 뒤 리그를 프레임마다 맞춰 GLB로 내보냄
   * 포효·내려찍기 같은 큰 단일 동작과 두 발·네 발 보행에 강하고, 여덟 다리 보행·눕기·새 날개·꼬리 휘두르기는 약하다고 README가 밝힘. NVIDIA 카드와 Blender가 필요하며 README 기준 쓸 만한 동작 하나에 약 3달러, 캡처한 클립의 58%만 검사를 통과
@@ -411,6 +414,10 @@ Vision
   * [ComfyUI-BEN3: ComfyUI custom nodes for BEN3 (Background Erase Network) with safetensors support](https://github.com/yebisu0529-ship-it/ComfyUI-BEN3)
     * `.safetensors`·`.pth` 체크포인트를 불러오는 모델 로더와 배경 제거 노드. 정밀도(fp16·bf16·fp32) 선택, 이미지 배치·영상 프레임 묶음 처리, 투명 RGBA 또는 단색 배경 합성과 마스크 출력 지원
   * 다중 가설 분할과 DINOv3 인코더 기반의 이미지·영상 배경 제거 모델. 공개본은 다중 가설 생성기까지이고, 경계 보정을 맡는 융합 네트워크가 든 전체 모델은 backgrounderase.com 웹 데모·API·라이선스로만 제공
+* [BlendAnything: SIGGRAPH 2026 Posters - A Blender Plugin for Cross-Topology Motion Blending - Official implementation | mmlab-cv](https://github.com/mmlab-cv/BlendAnything)
+  * [BlendAnything 프로젝트 사이트](https://mmlab-cv.github.io/BlendAnything/)
+  * Blender NLA 에디터에서 기준 스트립과 대상 스트립을 고르면 로컬·원격 서버가 신경망으로 모션 블렌딩·리타기팅을 수행해 결과를 NLA 스트립으로 되돌려 주는 애드온. Truebones·Mixamo·커스텀처럼 서로 다른 스켈레톤 사이에서도 동작
+  * 스트립별 강도 곡선, Blender를 멈추지 않는 비동기 작업, 서버 카탈로그의 체크포인트 교체 지원. 서버는 Linux와 NVIDIA CUDA GPU가 필요하고 Neural Motion Blending 모델을 서브모듈로 사용
 * [CLOUD VISION API](https://cloud.google.com/vision/)
   * [구글 클라우드 비젼 API 사용하기 (Google Cloud Vision API)](http://bcho.tistory.com/1075)
   * [Explore the Galaxy of images with Cloud Vision API](https://cloud.google.com/blog/big-data/2016/05/explore-the-galaxy-of-images-with-cloud-vision-api)
