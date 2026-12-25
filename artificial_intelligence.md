@@ -4605,6 +4605,13 @@ Artificial Intelligence
 * [paper-reviewer: Generate a comprehensive review from an arXiv paper, then turn it into a blog post. This project powers the website below for the HuggingFace's Daily Papers (https://huggingface.co/papers)](https://github.com/deep-diver/paper-reviewer)
   * [AI Paper Reviews by AI](https://deep-diver.github.io/ai-paper-reviewer/)
   * [AGI KR | 💡 오픈소스 프로젝트 공유 | Facebook](https://www.facebook.com/groups/agikr/posts/-%EC%98%A4%ED%94%88%EC%86%8C%EC%8A%A4-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B3%B5%EC%9C%A0arxiv%EC%97%90-%EC%B6%9C%EA%B0%84%EB%90%9C-%EB%85%BC%EB%AC%B8%EC%9D%84-%EB%8C%80%EC%83%81%EC%9C%BC%EB%A1%9C-%EC%A0%95%EB%B3%B4%EB%A5%BC-%EC%B6%94%EC%B6%9C%ED%95%98%EA%B3%A0-%EB%B8%94%EB%A1%9C%EA%B7%B8-%ED%8F%AC%EC%8A%A4%ED%8A%B8%EB%A1%9C-%EB%B3%80%ED%99%98%ED%95%98%EB%8A%94-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-ai-paper-reviewer%EB%A5%BC-/2442249912782719/)
+* [Personal Agent Protocol](https://personalagentprotocol.org/)
+  * [personal-agent-protocol: Personal Agent Protocol, "poppy" for short](https://github.com/personal-agent-protocol/personal-agent-protocol)
+  * [Introducing Personal Agent Protocol | Bret Taylor, Clay Bavor, Sierra](https://sierra.ai/blog/introducing-personal-agent-protocol)
+  * [Poppy(포피)란? 쏟아지는 개인 AI 에이전트 용어, 직접 정리했습니다 | 채널톡](https://channel.io/kr/blog/articles/what-is-poppy-82c84c7b)
+    * 발견 파일(poppy.json)·세션·로그인·연속성·채널 5가지 구성 요소를 호텔 체크인에 비유해 설명하고, MCP(AI↔도구)·A2A(에이전트↔에이전트)·Poppy(개인 에이전트↔기업)의 차이와 기업이 정할 허용 범위·응대 통로를 실무자 눈높이로 정리
+  * 개인 AI 에이전트와 기업이 함께 일하는 방식을 정한 개방형 프로토콜(별칭 Poppy). Meta와 Sierra가 Shopify·Stripe·Walmart 등과 함께 발표했고, 에이전트가 사용자인 척 로그인하거나 기업이 전면 차단하는 양자택일 대신 중간 단계를 만드는 것이 목적
+  * 에이전트는 기업 사이트에서 제공 범위를 발견해 게스트 세션으로 시작하고, 계정이 필요하면 사용자가 기업 페이지에서 로그인해 허용 범위만큼 접근권을 줌. OAuth·JWT·OpenAPI·MCP 등 기존 표준 위에서 웹사이트·API·기업 에이전트 중 기업이 연 통로로 일하며 세션은 통로를 넘어 이어짐
 * [phidata: Build AI Agents with memory, knowledge, tools and reasoning. Chat with them using a beautiful Agent UI](https://github.com/phidatahq/phidata)
   * [Agents - Phidata](https://docs.phidata.com/agents)
   * [🛠️Phidata Agents: 코드 4줄로 완성하는 강력한 AI 에이전트 프레임워크](https://fornewchallenge.tistory.com/entry/%F0%9F%9B%A0%EF%B8%8FPhidata-Agents-%EC%BD%94%EB%93%9C-4%EC%A4%84%EB%A1%9C-%EC%99%84%EC%84%B1%ED%95%98%EB%8A%94-%EA%B0%95%EB%A0%A5%ED%95%9C-AI-%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8-%ED%94%84%EB%A0%88%EC%9E%84%EC%9B%8C%ED%81%AC)
@@ -8682,6 +8689,8 @@ Artificial Intelligence
     * [디자이너가 자기 게임 만들던 절차를 통째로 풀었다 — Meng To의 Three.js 게임 스킬 35개 | Codedeck - YouTube](https://www.youtube.com/watch?v=dMXlMAo2OMo)
       * Design+Code 창립자 Meng To가 자기 게임을 만들며 쓰던 절차를 SKILL.md로 정리한 묶음 중 게임 개발 스킬 35개 해설. 전부 Three.js 웹게임용이며 토대·전투·플레이어 시스템·캐릭터 파이프라인·비주얼·성능과 QA의 여섯 그룹
       * 맵 에디터 같은 제작 도구와 변경 기록 같은 운영 단계까지 스킬로 만들었고, 거의 모든 스킬에 결정적 테스트와 실제 브라우저 증거로 검증하는 절차가 들어 있다는 점을 짚음
+    * [MengTo/Skills: 310개 스킬의 정체는 프롬프트가 아니라 절차와 데모였습니다](https://fornewchallenge.tistory.com/entry/%F0%9F%8E%A8-MengToSkills-310%EA%B0%9C-%EC%8A%A4%ED%82%AC%EC%9D%98-%EC%A0%95%EC%B2%B4%EB%8A%94-%ED%94%84%EB%A1%AC%ED%94%84%ED%8A%B8%EA%B0%80-%EC%95%84%EB%8B%88%EB%9D%BC-%EC%A0%88%EC%B0%A8%EC%99%80-%EB%8D%B0%EB%AA%A8%EC%98%80%EC%8A%B5%EB%8B%88%EB%8B%A4)
+      * 글쓴이가 직접 클론해 세어 본 결과 SKILL.md 310개·카테고리 12개(웹 디자인 117, 게임 개발 52, 3D 51 등)·실행 데모 160개. 스킬은 frontmatter와 단계별 절차·주의점·확인 기준으로 된 마크다운이고, 전용 설치 명령 없이 SKILL.md를 에이전트에 건네거나 스킬 폴더에 복사해 씀
     * 화면 녹화를 상세 프롬프트로 바꾸는 웹 디자인 워크플로, 3D 렌더링, SVG 일러스트 스타일, 플레이 가능한 Three.js 시스템 등 디자이너·빌더용 스킬 모음. 각 스킬은 SKILL.md와 참고 자료로 된 이식 가능한 폴더
   * [meridian: Claude Code plugin for persistent project context and session continuity](https://github.com/markmdev/meridian)
     * 장시간 개발 작업의 세션 연속성 강화. 세션 시작/compact 시 프로젝트 컨텍스트 자동 재주입, 지능형 문서 라우팅, 인스트럭션 강화, 품질 체크포인트, 세션 학습, 워크트리 격리. 중대형 레포 멀티데이 작업용
