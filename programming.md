@@ -8238,6 +8238,10 @@ Programming
   * [요즘에는 BeOS의 후속작인 HaikuOS 를 쓸모있게 하는 일을 혼자서 뚝딱 뚝딱 하고 있습니다 | JunHaeng Lee (rainygirl) | LinkedIn](https://www.linkedin.com/posts/rainygirl_%EC%9A%94%EC%A6%98%EC%97%90%EB%8A%94-beos%EC%9D%98-%ED%9B%84%EC%86%8D%EC%9E%91%EC%9D%B8-haikuos-%EB%A5%BC-%EC%93%B8%EB%AA%A8%EC%9E%88%EA%B2%8C-%ED%95%98%EB%8A%94-%EC%9D%BC%EC%9D%84-%ED%98%BC%EC%9E%90%EC%84%9C-share-7486939940606550016-IG_m/)
   * Sony VAIO P(VGN-P70H, Atom Z520이라 x86_64 불가) 넷북용 부트·설치·하드웨어 패치(`vaio-p-patches.diff`)를 RenkuOS nightly가 빌드된 정확한 커밋 위에 적용해 32비트 `x86_gcc2h` 하이브리드 ISO를 만드는 셸 스크립트. 펌웨어가 전원 투입마다 두 번째 CPU 응답 여부를 정하므로 부트로더가 최대 8회 의도적으로 재부팅해 재시도(SMP reroll), 이 CPU에서 하드 행을 일으키는 `x86_acpi_cstates` 비활성화 등—`pkgman update`를 하면 패치가 되돌려져 부팅 불능이 되니 금지. 기술 노트는 AGENTS.md
   * LinkedIn 포스트: 1991년 BeOS의 후속 Haiku OS 커널을 Claude에게 시켜 손보는 1인 프로젝트. 32비트 i386 머신에서 10~20초 부팅, bash 터미널·OpenTTD·인터넷 라디오·C++로 재작성한 CLI 도구가 동작. 작은 글쓰기·비상용 터미널 머신으로 끌어올리는 것이 목표이며, 옛 기기에 역할을 다시 부여할 만큼 Haiku의 만듦새가 좋다는 소감
+* [impossible-os: A 64-bit operating system built from scratch for modern x86-64 hardware: UEFI boot, a compositing desktop, and a native Win32 API | rizonesoft](https://github.com/rizonesoft/impossible-os)
+  * [Impossible OS: A Modern Operating System with Native Win32 & Linux Compatibility](https://impossibleos.co/)
+  * Linux 커널 없이 자체 UEFI 부트로더·64비트 SMP 커널·컴포지팅 데스크톱까지 처음부터 만든 x86-64 운영체제. Win32가 네이티브 API이고 데스크톱은 Windows 11을 따르며, Linux 바이너리는 호환 계층으로 지원할 계획
+  * 선점형 멀티태스킹, 4단계 페이징 가상 메모리, AHCI·VirtIO와 FAT32·자체 파일시스템 IXFS, 네트워킹(IPv4·UDP·DHCP), 레지스트리는 구현됨. Win32 API 표면·Windows 11 셸·Secure Boot는 진행 중, NTFS·TCP·USB는 계획 단계. 실기기에서 부팅되지만 pre-alpha라 일상용은 아님
 * [mjg59 | What the fuck is an SBAT and why does everyone suddenly care](https://mjg59.dreamwidth.org/70348.html)
   * [SBAT란 무엇이며 왜 갑자기 모두가 관심을 가지는가 | GeekNews](https://news.hada.io/topic?id=16423)
 * netboot.xyz [Your favorite operating systems in one place! | netboot.xyz](https://netboot.xyz/)
