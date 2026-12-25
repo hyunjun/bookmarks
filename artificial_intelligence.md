@@ -4439,6 +4439,9 @@ Artificial Intelligence
         * 워크플로는 Skill로, 스크립트로 돌던 tool은 MCP로 구현해 둘의 장점을 살리고 MCP Apps와 함께 활용—실제 에이전트에 구현해 코드 공유, MCP는 AgentCore Runtime으로 배포, vault의 markdown 노트를 에이전트로 추가·수정·삭제
       * SEP-2640(Final) `io.modelcontextprotocol/skills` 확장 정리와 구현—서버가 도구와 함께 `SKILL.md`+지원 파일을 게시하고 호스트는 description만 먼저 본 뒤 필요할 때 본문을 로드(progressive disclosure)해 도구와 지침이 함께 배포·갱신되고 로컬 스킬 복사본이 불필요. 메서드 `skills/list`(uri·frontmatter·resources 매니페스트: URI+SHA-256 digest+size, entry는 complete)·`skills/get`·`resources/read`, 선택적 `resources/directory/read`(`directoryRead` 기본 false—정적 번들과 digest 검증 전제). `resources/read`만으로는 스킬이 활성화되지 않고 호스트의 검증·승인 경로를 거쳐야 하며, 식별자는 (원 서버 identity+skill URI)
       * 구현: Python SDK에서 `MCPServer(extensions=[apps, skills])`로 Extension을 넘기면 capabilities가 자동 advertise, 기동 시 스킬 디렉터리를 읽어 메모리 카탈로그와 digest를 고정. 문서에는 통합 전 로컬 스킬(my-vaults) 동작, 통합 설계, SEP-2640 대비 갭 검토, 검증 체크리스트 포함
+  * [올해 MCP를 만지면서 배운 것 | kyungw00k](https://kyungw00k.dev/2026/12/25/%EC%98%AC%ED%95%B4-mcp%EB%A5%BC-%EB%A7%8C%EC%A7%80%EB%A9%B4%EC%84%9C-%EB%B0%B0%EC%9A%B4-%EA%B2%83)
+    * 사내 MCP 서버 운영과 mnemo·업비트 CLI 작업에서 겪은 함정 정리—stdio 서버는 표준 출력에 로그 금지, HTTP 응답이 SSE일 수 있어 Content-Type 확인(Go bufio.Scanner의 64KB 줄 한도 주의), 메모리 세션은 서버를 늘리면 끊김, 기존 도구에 필수 인자 추가 금지
+    * 도구 설명도 컨텍스트를 차지하고(글쓴이의 업비트 CLI는 도구 28개에 목록 약 12KB), `confirm: true`는 모델이 채우므로 사용자 확인이 아니라서 elicitation을 써야 하며, Python SDK 2.x에서 FastMCP가 MCPServer로 바뀌었으니 버전을 고정하라는 조언
   * [2508.14704 MCP-Universe: Benchmarking Large Language Models with Real-World Model Context   Protocol Servers](https://arxiv.org/abs/2508.14704)
     * [MCP-Universe: Benchmarking Large Language Models with Real-World Model Context Protocol Servers | Andrei Lopatenko 🇺🇦](https://www.linkedin.com/posts/lopatenko_mcp-universe-benchmarking-large-language-activity-7365180977863716866-XVH-/)
   * [2511.21686 Matrix: Peer-to-Peer Multi-Agent Synthetic Data Generation Framework](https://arxiv.org/abs/2511.21686)
