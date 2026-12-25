@@ -3040,6 +3040,10 @@ App
 * [NewPipe - a free YouTube client](https://newpipe.net/)
 * [NoiseTorch: Real-time microphone noise suppression on Linux](https://github.com/lawl/NoiseTorch)
 * [NVIDIA Broadcast 앱: AI 기반 음성 및 영상 | NVIDIA](https://www.nvidia.com/ko-kr/geforce/broadcasting/broadcast-app/)
+* [ObsLite: Tinycorder: lightweight screen recorder for Windows and Linux. Hardware H.264 to MP4, desktop audio and mic, replay buffer, global hotkeys | 25Dark25](https://github.com/25Dark25/ObsLite)
+  * [Tinycorder | Lightweight Screen Recorder for Low-End PCs](https://25dark25.github.io/ObsLite/)
+  * 스트리밍·장면·플러그인을 빼고 녹화만 하는 Windows·Linux용 경량 화면 녹화기(macOS는 실험적). GPU 하드웨어 인코더로 H.264+AAC MP4를 만들고 내장 브라우저가 없음
+  * 디스플레이·창·영역·세로 9:16 녹화, 웹캠 오버레이, 앱별 오디오와 분리 트랙, RNNoise 마이크 잡음 제거, 최근 20초(조정 가능)를 메모리에 두는 리플레이 버퍼, 전역 단축키 지원. README 기준 Windows에서 1080p60 녹화 시 메모리 약 200MB·CPU 1.5%
 * [omni-clip](https://omniclip.app/)
   * [Omniclip - 오픈소스 웹 비디오 편집기 | GeekNews](https://news.hada.io/topic?id=14776)
 * [OpenFilm | The open source AI video agent](https://openfilm.dev)
