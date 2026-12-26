@@ -826,6 +826,12 @@ App
 * [Retriever AI — Free AI Browser Agent for Chrome and Cloud](https://rtrvr.ai/)
   * [This 100% FREE AI Agent Is Absolutely INSANE! | Rtrvr AI | Astro K Joseph - YouTube](https://www.youtube.com/watch?v=wy_22Obd03A)
   * 열린 웹과 로그인된 사이트를 가로질러 작업하고 결과물을 가져오는 무료(광고 지원) AI 브라우저 에이전트. Chrome 확장(지금 보는 페이지에서 시작)과 클라우드(스케줄로 브라우저 1,000개 실행), API·MCP·CLI/SDK·WhatsApp 연동. 웹 스크래핑·리드 보강·웹 모니터링·폼 작성·구직 지원·소셜 미디어·에이전틱 체크아웃 등 용도별 가이드. 700만+ 작업 자동화, 35,000+ 팀, Web Bench 1위(OpenAI·Anthropic 앞) 주장. 에이전트가 자율 결제·셋업할 수 있는 llms.txt 스토어프런트도 제공
+* [Search Browser — a fast, light web browser for the Mac](https://searchbrowser.app/)
+  * [Search | driceroland](https://github.com/driceroland/Search)
+  * [Search - Arc의 작업 공간과 Chrome 확장 프로그램을 지원하는 경량 macOS 브라우저 | GeekNews](https://news.hada.io/topic?id=39383)
+    * 댓글에는 설정 토글이 너무 많고 Arc·Dia와 같은 Space 구성이 안 됐으며 쓰던 확장이 전부 잘 동작하지 않았다는 사용 후기가 있음
+  * macOS 내장 WebKit을 써서 별도 엔진 없이 가볍게 도는 오픈소스 브라우저. Spaces·고정 탭·분할 보기·읽기 모드·광고 차단을 기본 제공
+  * Arc의 Spaces·고정 탭·폴더를 한 번에 가져오고 Chrome 웹 스토어 확장도 설치(macOS 15.4 이상). 쓰지 않는 탭은 절전시켜 메모리를 반환
 * [verso: A web browser that plays old world blues to build new world hope](https://github.com/versotile-org/verso)
   * [Verso - Servo 웹 엔진 기반 웹 브라우저 | GeekNews](https://news.hada.io/topic?id=16274)
 * [Zen Browser](https://www.zen-browser.app/)
@@ -951,6 +957,11 @@ App
 * [TabFS](https://omar.website/tabfs/) browser extension that mounts your browser tabs as a filesystem on your computer
 * [tampermonkey로 youtube 우측에 있는 비슷한 영상 목록 제거](http://ohyecloudy.com/pnotes/archives/tampermonkey-delete-youtube-recommendation-videos/)
 * ungoogled-chromium [Google Chromium, sans integration with Google | ungoogled-chromium](https://ungoogled-software.github.io/)
+  * [ungoogled-chromium: Google Chromium, sans integration with Google | ungoogled-software](https://github.com/ungoogled-software/ungoogled-chromium/)
+  * [ungoogled-chromium, 구글 서비스 의존성을 제거한 크로미엄 브라우저 살펴보기 | digitalbourgeois](https://digitalbourgeois.tistory.com/5189)
+    * 프로젝트 목표와 핵심·부가 기능, 플랫폼별 설치 경로, 공통 코드와 플랫폼별 저장소로 나뉜 소스 구성을 README 기준으로 정리
+  * 기본 Chromium 경험은 유지하면서 구글 웹 서비스로 가는 백그라운드 요청과 전용 코드, 미리 빌드된 바이너리를 걷어낸 Chromium
+  * 구글 도메인 문자열을 없는 도메인으로 치환해 내부 요청을 막고 Safe Browsing 등도 끄며, 프라이버시 강화 기능은 대부분 직접 켜야 동작
 
 # ChromeOS
 * [한글 입력을 지원하는 크롬OS 터미널을 찾아서](https://libsora.so/posts/find-chrome-os-terminal-which-support-cjk-input/)
@@ -1864,6 +1875,10 @@ App
   * 키보드 탐색, 폴더 지정 단축키, 파인더 이동 단축키, 시스템 설정 바로가기, 텍스트 편집 관련
 * [Your MacBook can do so much MORE! - YouTube](https://www.youtube.com/watch?v=DmB_g4u6J0I)
   * Byte Review. 새 맥 초기 설정, 필수 키보드 단축키·제스처, 생산성 단축키, iPhone·iPad 연동 팁, 맥에서 Windows 게임, 추천 도구·앱·액세서리까지 MacBook 활용 종합 가이드
+* [맥북·맥미니 쓰면서 이 설정 안 해두면, 비싼 돈 주고 성능 반도 못 뽑아 쓰고 있는 거임 | 돈벌고영 - X](https://x.com/db_goyoung/status/2135605102404886624)
+  * AI 코딩 도구가 파일을 대량으로 만들고 지우는 환경에서 맥의 발열·버벅임·용량 부족을 줄이는 기본 설정 6가지를 글쓴이 경험 기준으로 정리
+  * Spotlight 색인에서 작업 폴더와 `.claude`·`.cursor` 등 제외, Apple Intelligence 끄기, 투명도·동작 줄이기, iCloud 데스크탑·문서 폴더 밖에서 작업
+  * Time Machine에서 작업·빌드 폴더 제외와 `~/.claude` 기록 정리, 로그인 항목·백그라운드 앱 정리와 Chrome 메모리 절약 모드
 * [fastmac: Get a MacOS or Linux shell, for free, in around 2 minutes](https://github.com/fastai/fastmac/)
 * [OpenLogi — A local-first alternative to Logitech Options+, written in Rust](https://openlogi.org/)
   * [OpenLogi: A native, local-first alternative to Logitech Options+, written in Rust 🦀 — remap buttons, DPI, and SmartShift over HID++. No account, no telemetry | AprilNEA](https://github.com/AprilNEA/OpenLogi)
