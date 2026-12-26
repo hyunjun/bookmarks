@@ -159,6 +159,12 @@ Game
   * 설치 없이 브라우저에서 하는 레밍스 게임(메뉴는 한국어). 스스로 걷는 워커들에게 8가지 역할을 맡겨 출구로 보내는 퍼즐 120개를 네 난이도로 제공하고, 스테이지마다 다른 배경음악과 그림 안내서·스테이지별 힌트가 있음
   * Rust 엔진과 웹 앱은 Oh My Lemmings를 기반으로 하고, Jinho Jung이 캐릭터 모델·애니메이션, 인터페이스, 음악·효과음을 새로 만듦. Windows·Mac용 다운로드도 제공
 * [magictools: :video_game: A list of Game Development resources to make magic happen](https://github.com/ellisonleao/magictools)
+* [Matsynth: mathematically better textures - Photoreal PBR materials grown from math | xirtus](https://github.com/xirtus/Matsynth)
+  * [こりゃ新しいわ…Rust製のオープンソースライブラリ『Matsynth』 | StudioYebisu](https://x.com/studio_yebisu/status/2136629072973430791)
+    * [최근 3D 게임의 용량이 100GB를 쉽게 넘는 주요 원인 중 하나가 고해상도 텍스처 이미지다 | 최승호 - Facebook Reel](https://www.facebook.com/reel/1178679921633988)
+    * 사진 스캔을 배포하는 대신 소재의 구조와 형성 과정을 수십 KB로 배포해 필요한 해상도로 펼친다는 발상을 물리 모델링 신시사이저의 텍스처판으로 소개. 4K 석조 스캔(약 28MB)을 윤곽·배치·색·입자감만 남긴 85KB `.trace`로 줄이는 트레이스 압축, 잘라도 단면 나뭇결이 이어지는 3D 솔리드 소재 27종, 다층 토양 6종과 눈·얼음 모델도 설명
+  * 나무껍질이 줄기 성장으로 갈라지고 낙엽이 쌓여 썩고 암석이 풍화되는 과정을 시뮬레이션해 albedo·normal·roughness·height PBR 맵을 구워 내는 Rust 라이브러리. README 기준 소재 4종이 1K 스캔 11MB 대신 코드·커브 92KB로 충분하고 시드마다 다른 변형, 512~4K 이상 해상도 가능
+  * 숲 정도의 거리에서는 스캔과 구분하기 어렵지만 팔 길이 거리에서는 껍질·바위 균열에 합성 느낌이 남는다고 제작자가 밝힘
 * [Messenger](https://messenger.abeto.co/)
   * [작은 행성에서 메시지를 전달하는 WebGL 게임 | GeekNews](https://news.hada.io/topic?id=23315)
 * [micropolisJS - 오리지널 심시티 클론 | GeekNews](https://news.hada.io/topic?id=6105)
