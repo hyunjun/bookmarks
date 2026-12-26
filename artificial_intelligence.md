@@ -1522,6 +1522,12 @@ Artificial Intelligence
   * [2509.02544 UI-TARS-2 Technical Report: Advancing GUI Agent with Multi-Turn Reinforcement Learning](https://arxiv.org/abs/2509.02544)
   * 브라우저·셸·파일·MCP·VSCode Server·Jupyter를 Docker 컨테이너 하나에 묶은 ByteDance agent-infra의 에이전트 샌드박스(README가 Paper로 가리키는 UI-TARS-2 기술 보고서 2.2절 'All-in-One GUI Sandbox'의 컨테이너 브라우저 샌드박스 부분을 공개한 것). 기존 샌드박스는 브라우저·코드·셸 중 하나만 하는 단일 목적이라 파일 공유·기능 연계가 어려운데, 공유 파일시스템으로 브라우저에서 내려받은 파일을 셸·VSCode에서 바로 쓰고, VNC·CDP·MCP 세 경로의 브라우저 제어, 격리된 Python·Node.js 실행, 사전 구성 MCP 서버(browser·file·shell·markitdown), 포트 포워딩 프리뷰 프록시를 제공. `docker run … ghcr.io/agent-infra/sandbox:latest`(8080, `SANDBOX_API_KEY`로 API·JupyterLab·VNC 보호, 중국 본토용 Volcano Engine 미러), /v1/docs·/vnc·/code-server·/mcp 경로
   * SDK는 Python(`agent-sandbox`)·TypeScript(`@agent-infra/sandbox`)·Go, REST는 `/v1/shell/exec`·`/v1/file/read|write`·`/v1/browser/screenshot`·`/v1/jupyter/execute`. 예제: Playwright를 샌드박스 브라우저 CDP에 붙여 HTML을 받고 Jupyter에서 Markdown으로 변환해 파일로 읽기, browser-use·LangChain·OpenAI 함수 호출 통합. Docker Compose(shm 2GB·워크스페이스 볼륨)·Kubernetes 배포 예시, 클라우드에선 8080을 비공개로 두고 리버스 프록시·Ingress 권장
+* [ai-phone-assistant: Self-hosted AI phone assistant that screens calls, works through phone menus, waits on hold and connects you when a person answers | dante01yoon](https://github.com/dante01yoon/ai-phone-assistant)
+  * [AI Phone Assistant 브라우저 데모](https://dante01yoon.github.io/ai-phone-assistant/)
+  * [내 전화를 대신 받는 AI 비서, 처음부터 만들기 | 번호 연결부터 한국어 전사까지 | 단테 - YouTube](https://www.youtube.com/watch?v=ySCjU3OssZE)
+    * 번호를 SIP 트렁크로 서버에 연결하고 Asterisk와 Gemini Live를 붙인 뒤, 한국어 전사 모델 선택과 고유명사 단어장·파인튜닝 순서를 정리. 한국 번호 연결과 파인튜닝은 아직 해 보지 않았다고 밝힘
+  * 착신전환된 전화를 걸러 받고, ARS 메뉴를 눌러 지나가 대기음 동안 조용히 기다리다 사람이 받으면 AI임을 알리고 주인을 연결해 주는 셀프호스팅 전화 비서
+  * Ubuntu 호스트의 Asterisk + Twilio 미국 SIP 트렁크 + Vertex AI Gemini Live 조합만 지원하는 개발자 프리뷰. 한국어는 대화 언어로만 지원
 * [AI-Scientist-v2: Workshop-Level Automated Scientific Discovery via Agentic Tree Search](https://github.com/SakanaAI/AI-Scientist-v2)
   * [Towards end-to-end automation of AI research | Nature](https://www.nature.com/articles/s41586-026-10265-5)
     * AI Scientist 팀(Chris Lu·Cong Lu·Robert Tjarko Lange·Jakob Foerster 외 8인)의 Nature 게재 논문—과학 프로세스의 개별 요소 자동화를 넘어 **착상부터 논문 출판까지 연구 수명주기 전체를 자율 수행하는 파이프라인** 제시
@@ -2542,6 +2548,10 @@ Artificial Intelligence
   * [Skill for vercel-labs/agent-skills](https://skills.sh/vercel-labs/agent-skills)
     * [agent-skills](https://github.com/vercel-labs/agent-skills)
     * [🚀 Vercel Agent Skills: AI 코딩 에이전트 성능 끌어올리는 무료 스킬](https://fornewchallenge.tistory.com/entry/%F0%9F%9A%80-Vercel-Agent-Skills-AI-%EC%BD%94%EB%94%A9-%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8-%EC%84%B1%EB%8A%A5-%EB%81%8C%EC%96%B4%EC%98%AC%EB%A6%AC%EB%8A%94-%EB%AC%B4%EB%A3%8C-%EC%8A%A4%ED%82%AC)
+* [Skyfall for macOS - A local-first computer-use agent for macOS](https://skyfallmac.github.io/)
+  * [skyfall: A local-first macOS computer-use agent powered by Gemma and Apple Core AI | PycKamil](https://github.com/PycKamil/skyfall)
+  * 메뉴 막대에 상주하며 말이나 글로 요청하면 접근성 트리와 스크린샷으로 화면을 읽고 클릭·입력·스크롤 등 다음 동작을 제안하는 컴퓨터 사용 에이전트
+  * 단순 요청은 규칙으로, 나머지는 Mac에서 도는 Gemma 4 E2B 튜닝 모델로 처리해 화면·프롬프트가 외부로 나가지 않으며, 기본은 미리보기이고 삭제·제출은 항상 확인을 받음
 * [SLayer - The open-source semantic layer for AI agents | Motley](https://motley.ai/slayer/)
   * [slayer: An embeddable, expressive semantic layer for AI agents and humans | MotleyAI](https://github.com/MotleyAI/slayer)
   * [AI 에이전트를 위한 시맨틱 레이어, SLayer의 주요 기능과 활용 방법 | digitalbourgeois](https://digitalbourgeois.tistory.com/3695)
@@ -6744,6 +6754,12 @@ Artificial Intelligence
   * [에이전틱 테스팅: E2E 테스트 스택에서 에이전트의 자리 | digitalbourgeois](https://digitalbourgeois.tistory.com/3284)
   * [에이전틱 테스팅 - E2E 테스트 스택에서 에이전트의 역할 | GeekNews](https://news.hada.io/topic?id=30744)
   * "테스트는 여정을 강제하고, 에이전트는 목표를 검증한다." Slack의 200+ 실험—Agent+Playwright MCP/CLI vs AI 생성 Playwright 테스트 비교. MCP 에이전트는 단순 작업 거의 0% 실패(복잡 0~12%), 생성 테스트는 가장 빠르나 복잡 워크플로에서 저하, 에이전틱 실행 비용 $15~30/회. 결정론적 E2E를 대체가 아닌 보완(탐색·디버깅·프로덕션 이슈 재현)
+* [Testing for coding agents | Addy Osmani](https://x.com/addyosmani/status/2133821323004760171)
+  * [코딩 에이전트의 성능을 좌우하는 테스트 전략: 단위 테스트부터 TLA+ 명세까지 | digitalbourgeois](https://digitalbourgeois.tistory.com/5212)
+    * 원문을 검증 조건, 테스트 종류별 활용법, E2E 스위트 구축 절차, 테스트가 위임 범위를 정한다는 관점 순으로 한국어로 정리
+  * 에이전트 성능을 높이는 가장 효과적인 방법은 스스로 결과를 확인할 수단을 주는 것이며, 검증은 한 번에 실행되고 통과·실패가 분명하고 결정적이며 빨라야 한다고 설명
+  * 단위·통합·E2E·속성 기반 테스트와 TLA+ 명세의 역할을 나누고, 에이전트가 코드와 테스트를 같은 방향으로 틀리지 않게 입출력을 직접 주고 실패부터 확인하라고 권함
+  * 테스트 스위트의 수준이 에이전트에게 맡길 수 있는 변경의 크기를 정하고, 기능의 가치·UI/UX·유지보수성·보안은 여전히 사람이 판단해야 한다고 결론
 * [ai-employees: Open source AI Employees. 8 scheduled business roles, 60 routines, on Claude Code and 10 other harnesses. They drive your browser the way you do and improve every run. You own the files](https://github.com/markfulton/ai-employees)
   * 비즈니스 역할 하나를 폴더 하나로 만든 스케줄 루틴 킷 8종—GTM 엔지니어, SEO/AEO, 웹 개발, 소셜미디어, 광고 매니저, 세일즈, 고객만족, 비서실장(Chief of Staff). 자기 PC에서 이미 쓰는 에이전트 위에 올려 돌리고 매일 아침 브리핑하며, API가 아니라 브라우저·PC를 사람처럼 조작하고 실행 로그로 다음 실행을 개선. Chief of Staff는 다른 직원들의 실행 로그를 읽어 **조용히 멈춘 것**을 찾아내고 다음 수 세 가지를 가져오는 역할이라는 설계가 특징
   * 설치는 킷 ZIP을 받거나 `npx ai-employees hire gtm-engineer --to <folder>` 후 그 폴더에서 에이전트에게 "Install the GTM Engineer from this folder"라고 말하면 웹사이트로 사업을 조사해 대시보드를 만들고 자기 루틴을 스케줄링. Claude Code 외 OpenClaw·Hermes·OpenCode·Grok Bot·Codex·Antigravity·Pi·Cline·Qwen Code·DeepSeek 지원(OneDrive·Dropbox·Google Drive·iCloud 안쪽 폴더는 피할 것). 돈이 움직이는 광고 변경은 승인 필요, 소셜 포스트는 veto 창 제공
