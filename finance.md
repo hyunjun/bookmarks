@@ -392,6 +392,8 @@ Finance
   * [Anthropic just open-sourced Wall Street (11.4k stars) - YouTube](https://www.youtube.com/watch?v=E4GNZxJQqfM)
   * [GitHub - anthropics/financial-services | 박상길](https://www.linkedin.com/posts/%EC%83%81%EA%B8%B8-%EB%B0%95-b6ab145a_github-anthropicsfinancial-services-share-7457524869207851008-0aCT)
   * 10개 명명 에이전트(Pitch/Market Researcher/Earnings Reviewer/Model Builder/Meeting Prep/GL Reconciler/Month-End Closer/Statement Auditor/Valuation Reviewer/KYC Screener), 7개 버티컬 플러그인, 11개 MCP 데이터 커넥터(FactSet/S&P Global/Morningstar/Moody's/PitchBook/LSEG/Daloopa 등). Claude Code/Managed Agents 양쪽 배포
+* [finBERT: Financial Sentiment Analysis with BERT | ProsusAI](https://github.com/ProsusAI/finBERT)
+  * BERT를 대규모 금융 말뭉치로 추가 학습해 금융 텍스트 감성 분류용으로 미세 조정한 사전 학습 NLP 모델. 모델은 Hugging Face에서 받을 수 있고, 저장소 라이선스는 학습 코드에만 적용되며 가중치와 학습 데이터(Financial PhraseBank)는 별도 조건
 * [FinRobot: An Open-Source AI Agent Platform for Financial Applications using Large Language Models | AI4Finance-Foundation](https://github.com/AI4Finance-Foundation/FinRobot)
   * [finrobot.ai](https://finrobot.ai)
   * 금융 의사결정용 에이전트 프레임워크. 원칙은 "모델은 추론하고, 소프트웨어는 계산하고, 에이전트는 조율하고, 시스템은 검증한다"—모델은 바꿀 수 있고 신뢰성은 도구·워크플로·검증·출처 추적에서 나온다는 관점으로, 단일 모델 방식의 FinGPT와 달리 주식 리서치·퀀트 트레이딩·리스크 분석 등의 종단 간 워크플로를 지원. 세 프로젝트로 구성—실제 리서치용 네이티브 데스크톱 워크스테이션(V2), 티커를 HTML/PDF 보고서로 만드는 셀프 호스팅 웹 앱(V1), 백서의 바탕이 된 교육용 AutoGen 라이브러리(V0, `pip install finrobot`)
@@ -591,6 +593,10 @@ Finance
 * [코인 시세 1초만에 보는 크롬 확장 프로그램 만들기 - peterkimzz](https://www.peterkimzz.com/%EC%BD%94%EC%9D%B8-%EC%8B%9C%EC%84%B8-1%EC%B4%88%EB%A7%8C%EC%97%90-%EB%B3%B4%EB%8A%94-%ED%81%AC%EB%A1%AC-%ED%99%95%EC%9E%A5-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8-%EB%A7%8C%EB%93%A4%EA%B8%B0/)
 * [게으른 퀀트 ::: 홈](https://lazyquant.xyz/)
 * [한국 Trading API](https://igotit.tistory.com/entry/%EC%A6%9D%EA%B6%8C%EC%82%AC-API-DMA%EC%A0%95%EB%A6%AC)
+* [Bloomberg cobra US $31,980 al año. Estos 10 repositorios gratuitos de GitHub pueden ayudarte a construir una alternativa | Puko](https://x.com/pukocharts/status/2136224241586405544)
+  * [연 $31,980 블룸버그 터미널 대신, 무료 GitHub 오픈소스 10선 | 민형기](https://www.facebook.com/hypermin/posts/pfbid04kM9xgass5GV8u9ohuU3EpS1qz8ehxAp46pjdMqQ9W4jC8JPzzfG1L1cLXJ9Lft5l)
+    * X 원문을 한국어로 정리—데이터·시각화 코어(OpenBB·Lightweight Charts·Perspective), 리서치·거시·감성·공시(FinanceDatabase·FinanceToolkit·fredapi·FinBERT·edgartools·yfinance), 모바일 알림(ntfy)으로 묶고 각각을 블룸버그 기능 코드(WEI·GP·FA·GC 등)에 대응
+  * 블룸버그 터미널 핵심 분석 기능의 상당 부분을 무료 오픈소스 저장소 10개를 AI 에이전트에 연결해 직접 구축할 수 있다는 정리. 기관 메신저 네트워크(IB Chat), 거래소 라이선스 기반 초저지연 호가, 딜러 채권 견적은 대체할 수 없다고 한계를 밝힘
 * [akshare: AKShare is an elegant and simple financial data interface library for Python, built for human beings! 开源财经数据接口库](https://github.com/akfamily/akshare)
   * 주식·선물·옵션·펀드·채권·외환·암호화폐 등 금융 데이터를 간결한 인터페이스로 가져오는 오픈소스 Python 라이브러리
 * [Finance: 150+ quantitative finance Python programs to help you gather, manipulate, and analyze stock market data](https://github.com/shashankvemuri/Finance)
@@ -598,11 +604,15 @@ Finance
 * [Finance Database | Jeroen Bouma](https://www.jeroenbouma.com/projects/financedatabase)
   * [FinanceDatabase: This is a database of 300.000+ symbols containing Equities, ETFs, Funds, Indices, Currencies, Cryptocurrencies and Money Markets](https://github.com/jerbouma/FinanceDatabase)
   * 주식·ETF·펀드·지수·통화·암호화폐·머니마켓 30만+ 심볼을 담은 오픈소스 Python 패키지
+* [FinanceToolkit: Transparent, open-source financial analysis in Python with 1,400+ metrics for ratios, valuation models, risk, performance, technical indicators, options, bonds, econometrics and macroeconomics from 30+ sources | JerBouma](https://github.com/JerBouma/FinanceToolkit)
+  * 같은 지표도 사이트마다 계산법이 달라 값이 어긋나는 문제(예: 같은 날 Microsoft PER이 출처별로 28.93~34.4)에서 출발해, 재무 지표 산식을 모두 풀어 써서 공개한 Python 툴킷. Claude·ChatGPT 등에서 쓰는 MCP 서버 포함
 * [FinceptTerminal: Open-source financial analysis platform — Bloomberg Terminal alternative](https://github.com/Fincept-Corporation/FinceptTerminal)
   * [Fincept Terminal — The Private AI Research Terminal](https://fincept.in/)
   * [Fincept Terminal - 금융 분석 플랫폼 오픈소스 | GeekNews](https://news.hada.io/topic?id=29089)
   * C++20+Qt6 네이티브 앱. DCF·포트폴리오 최적화·리스크 지표, 37개 AI 트레이딩 에이전트(멀티 LLM), 100+ 데이터 소스, 16개 브로커 실시간 거래, QuantLib 기반 퀀트 분석
   * Enterprise 에디션은 계획·위임하는 에이전틱 리서치, 백테스팅 퀀트 랩, 파생·매크로 커버리지, 프라이빗 데이터룸 등 41개 모듈. 월 $99/유저(블룸버그 단말 $27,000 대비)
+* [fredapi: Python API for FRED (Federal Reserve Economic Data) and ALFRED (Archival FRED)](https://github.com/mortada/fredapi)
+  * 세인트루이스 연준의 FRED 웹 서비스를 감싼 Python 래퍼로 결과를 pandas Series·DataFrame으로 반환. ALFRED의 vintage 날짜를 이용해 수정 이력이 있는 지표에서 '그 시점에 알려진 값'을 조회하는 메서드 제공
 * [freqtrade — Free, open source crypto trading bot](https://www.freqtrade.io/)
   * [freqtrade/freqtrade: Free, open source crypto trading bot](https://github.com/freqtrade/freqtrade)
   * 파이썬 오픈소스 암호화폐 트레이딩 봇. 백테스팅·전략 최적화(하이퍼옵트)·텔레그램/웹UI 제어, 주요 거래소 지원
@@ -620,6 +630,8 @@ Finance
 * [KIS Developers](https://apiportal.koreainvestment.com/intro) 한국투자증권
   * [open-trading-api: Korea Investment & Securities Open API Github | koreainvestment](https://github.com/koreainvestment/open-trading-api)
   * 한국투자증권 Open API(KIS Developers) 공식 샘플 코드 저장소—ChatGPT·Claude 같은 LLM과 Python 개발자 모두가 쓰기 쉽게 구성(`llms.txt` 제공). `examples_llm/`(인증·국내주식·국내채권·해외주식·선물옵션 등 기능 단위 샘플), `examples_user/`(상품별 통합 자동매매 예제), `strategy_builder/`(비주얼 UI로 매매 전략 설계·시그널 생성), `backtester/`(QuantConnect Lean 기반 백테스팅). 2026년 10월 23일부터 포털에서 API 질문·샘플 작성·오류 해결을 돕는 OpenAPI AI 에이전트(로그인 후 챗봇)와 개발환경 없이 웹에서 전략을 만드는 투자전략 플레이그라운드(AI도구 메뉴) 제공
+* [lightweight-charts: Performant financial charts built with HTML5 canvas | TradingView](https://github.com/tradingview/lightweight-charts)
+  * TradingView가 공개한 작고 빠른 금융 차트용 HTML5 캔버스 라이브러리. 웹 페이지에 인터랙티브 차트를 넣거나 정적 이미지 차트를 대체하는 용도이며 커스텀 플러그인으로 확장 가능
 * [nofx: Your AI trading terminal assistant for US stocks, commodities, forex, and crypto | NoFxAiOS](https://github.com/NoFxAiOS/nofx)
   * 내 머신에서 돌리는 오픈소스 트레이딩 시스템(Docker Compose로 설치, 브라우저 UI). Frontier 모드는 차트 옆에서 AI와 대화하며 시장가·지정가·분할(ladder)·TWAP 진입 계획을 진입가·손절·목표·레버리지와 함께 비교하고 사용자가 명시적으로 승인해야 주문이 나감. Autopilot 모드는 전략을 계속 실행. Binance USDT 무기한·Hyperliquid·OKX·Bitget을 지원하고 설정한 모델과 거래소 계정을 사용
 * [OctoBot — Crypto trading bot for automated strategies](https://www.octobot.cloud/)
@@ -638,6 +650,8 @@ Finance
   * README 기준 UI는 바이너리에 포함된 약 120KB HTML 파일 하나, 4개 시장의 시세 상태는 메모리 약 8MB, 런타임 의존성 없음. 핵심 도메인 타입에 `requires`/`ensures` 계약을 달아 AnTT로 검사
 * [pennywiseai-tracker: PennyWise AI — Free & Open-Source, private SMS-powered expense tracker](https://github.com/sarim2000/pennywiseai-tracker)
   * 은행이 보내는 거래 문자를 읽어 지출 내역으로 바꿔 주는 Android 가계부. SMS 읽기 권한만 주면 금액·가맹점·범주·날짜를 추출하고 새 문자를 실시간으로 반영하며, 파싱·저장·AI가 모두 기기 안에서 돌아 계정도 서버도 없음. 26개국 176개 은행 형식을 지원하고 다중 통화, 패턴 규칙 기반 자동 분류, 예산 그룹, 차트·히트맵 분석, 구독 파악, 다중 계좌 잔액 추적을 제공. "식비로 얼마 썼지?" 같은 질문에 답하는 온디바이스 AI 어시스턴트(Qwen 2.5) 내장. 규칙 무제한·PDF 명세서 가져오기 등은 유료 Pro
+* [perspective: A data visualization and analytics component, especially well-suited for large and/or streaming datasets](https://github.com/perspective-dev/perspective)
+  * 대용량·실시간 스트리밍 데이터용 데이터 그리드·피벗 테이블·차트 컴포넌트. C++로 작성한 스트리밍 쿼리 엔진이 WebAssembly로 브라우저에서 돌거나 Python·Node.js·Rust 서버에서 동작하며, 테이블이 증분 갱신되고 Apache Arrow·CSV·JSON을 지원
 * [PineWASM: An independent Rust compiler for Pine Script® v6 source, targeting WebAssembly | AI Edge](https://github.com/artificial-intelligence-edge/PineWASM)
   * [Optimize TradingView Strategies in Seconds (Free & Open-Source) | Justin Dehorty - YouTube](https://www.youtube.com/watch?v=PYdMBZD2wj0)
     * PineWASM과 그 위에 만든 브라우저용 AI Edge Studio·Optimizer 소개. 백테스트 한 번으로는 부족하다는 문제의식에서 설정값 수천 개를 브라우저에서 시험하며, 모든 백테스트가 사용자 하드웨어에서 돌아 무료. JavaScript로 변환하지 않는 이유, Lean 4 정리·보조정리 38,000여 개로 컴파일러를 형식 검증한 과정, 4시간봉 비트코인 전략을 설정만 바꿔 250회 시험하는 시연
@@ -655,6 +669,8 @@ Finance
   * [Wallstreetlocal – 미국 최대 투자자들의 투자 현황 조회 오픈소스 | GeekNews](https://news.hada.io/topic?id=13732)
 * [Woori Bank digitalwooribank](https://github.com/digitalwooribank)
   * [우리은행 Developer](https://developer.wooribank.com/about-openapi)
+* [yfinance: Download market data from Yahoo! Finance's API](https://github.com/ranaroussi/yfinance)
+  * Yahoo Finance 공개 API에서 시세·재무 데이터를 가져오는 Python 라이브러리. 단일·다중 티커 조회, 일괄 다운로드, WebSocket 실시간 스트리밍, 섹터·산업 정보, 스크리너를 제공. Yahoo와 무관한 비공식 도구로 연구·교육용이라고 명시
 
 # Payment
 * [Payment 시장을 둘러싼 경쟁](http://www.venturesquare.net/580911)
