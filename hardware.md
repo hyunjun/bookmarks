@@ -78,6 +78,10 @@ Hardware
   * 이후 PowerPC(RISC)가 한때 애플에서 성공했지만 전력/발열 한계에 부딪혔고, 오늘날은 ARM/애플 실리콘 등 RISC 계열로 흐름이 재정렬
 * [Open source chip design with Tiny Tapeout - Hackware Oct 2026 | Engineers.SG - YouTube](https://www.youtube.com/watch?v=XrnZu4UchzE)
   * Tiny Tapeout을 만든 Matt Venn의 발표(싱가포르 Hackware 밋업). 오픈소스 도구로 직접 설계한 디지털 회로를 여러 참가자의 설계와 한 칩에 묶어 실제 실리콘으로 제작하는 저비용 칩 설계 교육 프로젝트
+* [LibreLane: A powerful and versatile ASIC infrastructure library | FOSSi Foundation](https://fossi-foundation.org/librelane)
+  * [librelane: ASIC implementation flow infrastructure, successor to OpenLane](https://github.com/librelane/librelane)
+  * OpenLane의 후속으로, 오픈소스·상용 EDA 도구를 엮어 ASIC 디지털 구현 플로를 만드는 인프라 라이브러리. 오픈소스 도구만으로 된 참조 플로 2종(Classic·Chip)을 포함하고 설정 파일 하나로 전체 플로를 구성
+  * 단계마다 설정·상태 스냅샷을 남겨 되돌려 탐색할 수 있고 Python 스크립트·플러그인으로 확장. sky130·gf180mcu·ihp-sg13 PDK를 지원하며 Tiny Tapeout이 기본 Verilog→GDS 플로로 사용
 * [Mario Bros. Clock : 7 Steps (with Pictures) - Instructables](https://www.instructables.com/Mario-Bros-Clock/)
 * [Building a Budget Homelab NAS Server (2022 Edition) · mtlynch.io](https://mtlynch.io/budget-nas/)
 * [가성비 끝판 대장 N100 미니 PC로 고성능 NAS 만들기 - YouTube](https://www.youtube.com/watch?v=KUICRLV3NGE)
