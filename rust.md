@@ -480,6 +480,9 @@
   * [Rhai - Rust를 위한 내장 스크립팅 언어 | GeekNews](https://news.hada.io/topic?id=23155)
 * [rsedis - Redis re-implemented in Rust](https://github.com/seppo0010/rsedis)
 * [ruffle: A Flash Player emulator written in Rust](https://github.com/ruffle-rs/ruffle)
+* [rune: Native UI framework | anomalyco](https://github.com/anomalyco/rune)
+  * macOS·Windows·Linux·iOS·Android·웹용 네이티브 GPU 렌더링 Rust UI 프레임워크로, 렌더러·텍스트·레이아웃·스프링 애니메이션을 자체 구현
+  * 모든 앱을 헤드리스로 실행해 PNG 렌더링·요소 트리 덤프·스크립트 입력이 가능해 코딩 에이전트가 자기 작업을 스스로 검증하도록 설계. 프로젝트 생성·핫 리로드·데스크톱 패키징용 CLI와 React·Electron 이전 가이드 제공, 아직 프리릴리스
 * [Rusoto, an AWS SDK for Rust](http://blog.dualspark.com/aws/api/rust/sdk/2015/10/05/introducing-rusoto.html)
 * [rust-analyzer - an implementation of Language Server Protocol for the Rust programming language](https://rust-analyzer.github.io/)
 * [rust-anything: Rewrite your whole app in Rust, one piece at a time, checked against the original's recorded behavior at every step. CLIs, HTTP servers and libraries in TypeScript, Python, C, Go, Ruby and Java](https://github.com/erkamyaman/rust-anything)
