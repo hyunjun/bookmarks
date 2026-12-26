@@ -3988,6 +3988,9 @@ App
 * [LICEcap simple animated screen captures](http://www.cockos.com/licecap/)
 * [LittleBigMouse: DPI Aware mouse move across screens](https://github.com/mgth/littlebigmouse)
   * 멀티 모니터 환경에서 해상도(DPI)가 다른 화면 간 마우스 커서가 정확한 위치로 넘어가게 해주는 Windows 오픈소스 앱(4K+FHD 혼용 등). 화면 간 무한 스크롤, 디스플레이 크기 조정, 경계 저항, 색상·밝기 조정. C#/HLab
+* [MacDock: Native Rust macOS-style Liquid Glass dock for Windows 11 — Genie bounce-back, snow/rain glass effects & desktop widgets | Yuniuy](https://github.com/Yuniuy/MacDock)
+  * Windows 11용 macOS 스타일 독. 커서를 쓸면 아이콘이 물결처럼 솟고 눈·비 유리 효과가 있으며, 작업 표시줄 고정 앱 가져오기, 좌우 배치, Stage Manager, 사이드 버튼으로 앱을 바꾸는 Quick Switcher를 제공
+  * 첫 실행 시 Windows 작업 표시줄을 기본으로 숨기고(메뉴의 Quit Dock으로 복원), 배포 파일이 서명되지 않아 Smart App Control에 막힐 수 있다고 README가 안내
 * [mactype: Better font rendering for Windows](https://github.com/snowie2000/mactype)
 * [minifb: MiniFB is a small cross platform library to create a frame buffer that you can draw pixels in](https://github.com/emoon/minifb)
 * [mimikatz를 이용하여 윈도우 계정 정보 알아내기 :: Secure my life](https://securitynote.tistory.com/28)
