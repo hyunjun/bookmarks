@@ -3952,6 +3952,9 @@ App
 * [프라이버시 악몽 같은 Windows Recall | GeekNews](https://news.hada.io/topic?id=15131)
 * [Copilot+ Recall은 2줄의 코드만으로 윈도우의 모든 입력과 보고 있는 것을 훔치 | GeekNews](https://news.hada.io/topic?id=15124)
 * [MS에서도 인정한 직장인 필수 무료 프로그램 4가지 (Everything, Monitorian, Snipaste, Zoomit) - YouTube](https://www.youtube.com/watch?v=MX07pCmi0To)
+* [프롬프트 하나 넣었더니 PC가 신급이 됐대요 | 권구민 - Facebook Reel](https://www.facebook.com/reel/4525830804219927)
+  * 구글 제미나이 4 네온에 윈도우 최적화를 맡긴 사용자 후기 소개. 부품 상태(CPU·RAM·GPU·SSD)·와이파이·크롬·엣지 메모리·마우스 끊김·시작 프로그램·디스크 6가지를 먼저 진단하고, 복원 지점을 만든 뒤 변경마다 허락을 받으며 디펜더·업데이트는 건드리지 않는 프롬프트
+  * 안티그래비티에 붙여 넣어 쓰고 클로드 코드에서도 된다고 함. 속도 개선은 사용자 후기라 PC마다 다르다고 밝히며 프롬프트 전문은 댓글에 있음
 * 복구
   * [시놀로지 액티브 백업, 매번 윈도우 재설치 & 세팅이 필요없는 이유 (신나따 Ep.03) - YouTube](https://www.youtube.com/watch?v=pgRrusI5raE)
   * [recuva](https://www.piriform.com/recuva)
