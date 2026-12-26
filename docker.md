@@ -3317,6 +3317,11 @@ Docker
 * [MAAS | Metal as a Service](https://maas.io/)
   * [MAAS Integration with VirtualBox (vboxpower) | by Saeid Bostandoust | ITNEXT](https://itnext.io/maas-integration-with-virtualbox-20d850381c21)
   * [MAAS Terraform Ansible Integration | by Saeid Bostandoust | ITNEXT](https://itnext.io/maas-terraform-ansible-integration-adb57e09caf2)
+* [macos: macOS inside a Docker container | dockur](https://github.com/dockur/macos)
+  * [Docker 컨테이너에서 macOS를 실행하는 dockur/macos 설치와 설정 방법 | digitalbourgeois](https://digitalbourgeois.tistory.com/5200)
+    * 기본값은 macOS 15 Sequoia·2코어·4GB·64GB 디스크이고, 버전·자원·네트워크 방식을 환경 변수로 바꾸는 방법을 정리
+  * KVM 가속으로 컨테이너 안에서 macOS를 돌리며 설치 이미지를 자동으로 내려받아 설치하고, 8006 포트 웹 뷰어로 화면에 접속
+  * KVM을 쓸 수 있는 리눅스 호스트와 AVX2 CPU가 필요하고, README는 Apple EULA상 Apple 하드웨어에서만 허용된다고 밝힘
 * [magicpak enables you to build minimal docker images without any bothersome preparation such as static linking](https://github.com/coord-e/magicpak)
 * [miniboss: The most versatile way to manage containers locally](https://github.com/afroisalreadyinu/miniboss)
 * [Moby](https://mobyproject.org/)
