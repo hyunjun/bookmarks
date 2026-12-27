@@ -9574,6 +9574,9 @@ Artificial Intelligence
 * [Impeccable: The missing design vocabulary for agents](https://impeccable.style/)
   * [impeccable: The design language that makes your AI harness better at design | pbakaus](https://github.com/pbakaus/impeccable)
   * [Impeccable: AI 코딩 에이전트의 프론트엔드 디자인 품질을 개선하는 방법 | digitalbourgeois](https://digitalbourgeois.tistory.com/3767)
+  * [2027년, 웹 디자인은 이제 이렇게 한다! | 노마드 코더 Nomad Coders - YouTube](https://www.youtube.com/watch?v=aKrowqixwRI)
+    * Claude Code에서 기존 웹사이트를 `/impeccable audit`으로 점검하고 `harden`·`typeset`·`bolder`·`clarify`로 예외 처리, 글꼴, 카드 디자인, 문구를 차례로 개선. 평가와 수정을 반복할수록 고칠 부분이 줄어든다고 설명
+    * 새 디자인은 제품에 대한 질문으로 시작해 시안 3개 중 하나를 고르고, 구현 화면을 목업과 비교한 뒤 별도 AI 검수자가 통과시킬 때까지 수정. `/impeccable live`로는 브라우저에서 고른 부분의 대안 3개를 바로 비교
   * Paul Bakaus(pbakaus)의 에이전트용 디자인 스킬·플러그인—"AI slop을 자랑스럽게 배포할 인터페이스로". 코딩 에이전트에 디자인 전문성(가독성·시각 위계·레이아웃·색·애니메이션)을 주어 처음부터 만들기, 기존 UI 개선, 프로젝트 디자인 시스템 준수를 돕고, `/polish`·`/distill`·`/clarify` 같은 명령으로 자연어 변경 요청을 처리하며 디자인 품질을 자동 점검. 사이드탭 보더·"AI 베이지"·카드 속 카드·모호한 헤드라인·과다 필드·제네릭 CTA 같은 전형적 AI 디자인 냄새를 before/after로 보여줌
   * Codex CLI·Claude Code·GitHub Copilot·Cursor·Gemini CLI·Grok Build·Antigravity·OpenCode·Pi·Hermes Agent 지원. 무료 공개, 2026-10 현재
 * [jarvis: JARVIS — a voice assistant for Claude Code. Talk to your Mac and he brainstorms a project with you, builds it | ethanplusai](https://github.com/ethanplusai/jarvis/)
