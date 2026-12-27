@@ -120,6 +120,9 @@ Game
 * [Game Source Code Collection : Free Software : Free Download, Borrow and Streaming : Internet Archive](https://archive.org/details/gamesourcecode)
 * [isao의 IT,게임번역소 : 고전 게임의 소스코드를 다운로드 할 수 있는 「Game Source Code Collection」](http://isao76.egloos.com/2662070)
 * [돌핀 에뮬레이터](https://ko.dolphin-emu.org/)
+* [agent-sprite-forge: Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser | 0x0funky](https://github.com/0x0funky/agent-sprite-forge)
+  * 승인한 마스터 스틸 한 장에서 동작별 image-to-video 클립을 만들고, Python 도구가 키잉·루프·리타이밍해 Godot·Aseprite·웹 게임용 스프라이트 세트로 내보내는 에이전트 스킬
+  * Claude Code·Codex 등에서 쓰며, v1.0부터 HD-2D 보스전·횡스크롤·맵 탐험 같은 브라우저 게임까지 생성
 * [awesome-gamedev-agent-skills: 77 game-dev skills for AI coding agents — Godot, Unity, Unreal, Phaser, PixiJS, three.js, Bevy, pygame, LÖVE, Roblox. Portable SKILL.md Agent Skills, with a router that loads the right skill for your engine and task](https://github.com/gamedev-skills/awesome-gamedev-agent-skills)
   * [AI 게임 개발을 지원하는 74개 스킬 카탈로그, awesome-gamedev-agent-skills 분석 | digitalbourgeois](https://digitalbourgeois.tistory.com/4053)
   * AI 코딩 에이전트용 게임 개발 Agent Skills 모음. `npx skills add gamedev-skills/awesome-gamedev-agent-skills` 한 번으로 Claude Code·Cursor·Kiro·Codex·Copilot·Gemini CLI 등에 라우터+전체 스킬 설치—사용자가 스킬을 고르지 않고 라우터가 프로젝트 파일과 요청에서 엔진·작업을 감지해 맞는 것만 로드. Godot·Unity·Unreal·Ebitengine·Phaser·PixiJS·three.js·Bevy·pygame·LÖVE·Defold·Roblox 12개 엔진별 스킬 46개+개발 분야 15개+장르 9개+워크플로 4개(digitalbourgeois 작성 시점 74개, 현재 77개). 아트 디렉션 워크플로는 일회성 생성이 아니라 비주얼 타깃을 고정해 에셋 패밀리를 만들고 결정론적으로 정규화한 뒤 게임 안에서 검사. 모든 스킬은 1차 문서 기반·엔진 버전 고정·validator 검증
