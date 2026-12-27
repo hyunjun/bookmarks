@@ -1832,6 +1832,9 @@ Artificial Intelligence
   * TypeScript 자율 에이전트/워크플로 프레임워크. "Agent = Model + Harness" 철학—Claude Code/Codex 같은 코딩 에이전트 경험을 헤드리스·프로그래머블하게 재구성. 4계층 아키텍처: Model(토큰·도구·프롬프트)/Harness(스킬·메모리·세션)/Sandbox(bash·보안·네트워크)/Filesystem(read·write·grep·glob). 서브에이전트, 도구, durable execution(실패·재시작 생존), MCP 서버, OpenTelemetry/Braintrust/Sentry 옵저버빌리티, Slack/Teams/Discord/GitHub 챗 통합. vercel-labs/just-bash 가상 샌드박스 기본(컨테이너 스폰 없이 빠른 스케일), Daytona 등 원격 샌드박스 연결. Node.js/Cloudflare Workers/GitHub Actions/GitLab CI/CD 동일 빌드. 민감 토큰(GITHUB_TOKEN) 분리. Apache-2.0 (Experimental). "다른 사람의 에이전트를 임대하지 말라" 철학
   * [미친 프레임워크 등장 👀 | 노마드 코더 Nomad Coders - YouTube](https://www.youtube.com/watch?v=qP2pj1JI8J0)
     * React처럼 훅(useModel·useSandbox·useSkill·useTool)으로 상태·도구를 관리하는 TypeScript 에이전트 프레임워크 소개—조건부 훅, MCP, 서브에이전트, 샌드박스, DB 교체·REST API·React UI 연결까지 직접 구현하던 기능이 기본 내장. withastro/flue
+* [freedive: An open-source Skydive alternative for Android | LarryWg](https://github.com/LarryWg/freedive)
+  * 음성이나 글로 부탁하면 도우미 Pip이 Android 앱 화면을 읽고 단계별로 대신 조작하는 앱. 진행 과정을 지켜보다 도중에 지시를 바꾸거나 멈출 수 있음
+  * ChatGPT 계정, OpenRouter, API 키, 기기 내 Gemini Nano, Ollama 같은 자체 서버 중 모델을 선택. 화면 텍스트 공유와 스크린샷은 각각 따로 켜야 하며, 베타는 작업이 끝나기 전에 성공했다고 알릴 수 있어 결과 확인이 필요
 * [freefall: The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model | walidboulanouar](https://github.com/walidboulanouar/freefall)
   * 말로 지시하면 맥 화면을 보고 클릭·입력·스크롤을 대신하는 음성·화면 에이전트. 화면과 음성을 스트리밍해 말이 끝나기 전에 움직이기 시작하고, 빠른 판단은 작은 결정 모델에 넘겨 큰 모델은 계획만 세움
   * OpenAI, Anthropic, Gemini, OpenRouter와 Ollama 같은 로컬 모델을 고를 수 있고 키는 로그인 키체인에 저장. Apple silicon의 macOS 14 이상용이며 아직 서명되지 않아 첫 실행 때 보안 설정에서 허용해야 함. 실제로 누르지 않고 계획만 보여 주는 dry run과 키 없는 Demo 모드 제공
