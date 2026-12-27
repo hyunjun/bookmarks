@@ -4852,6 +4852,9 @@ NLP
   * [스트라이프가 오픈라우터를 인수한다고 합니다 — OpenRouter·Vercel AI Gateway·Cloudflare AI Gateway·LiteLLM 비교 | Minsub Youm | LinkedIn](https://www.linkedin.com/posts/minsub-youm-a45052335_github-berriailitellm-the-fastest-litest-share-7487023229388382208-9UR3/)
     * Stripe의 OpenRouter 인수 소식에 붙인 해설—400개+ 모델을 API 하나·결제 계정 하나로 잇는 'AI 멀티탭'으로 업무별 모델 교체, 같은 모델의 빠르거나 싼 공급사 우선, 장애 시 폴백. 크레딧 구매 수수료 5.5%·미사용 크레딧 365일 후 소멸, 요청 데이터는 저장 안 하지만 공급사 정책은 별도 확인. 선택 기준: Vercel 환경이면 Vercel AI Gateway, 인프라·캐싱·보안이면 Cloudflare AI Gateway, 자체 서버·데이터 통제권이면 LiteLLM, 폭넓은 모델·통합 결제면 OpenRouter
 * [openset-llm: Fast local LLM inference on plain CPUs. No GPU, 8 GB of RAM. OpenAI-compatible server](https://github.com/opensetlabs/openset-llm)
+  * [⚡ openset-llm: GPU 없이도 27B를 돌리는 추론 방식이 따로 있습니다 | fornewchallenge](https://fornewchallenge.tistory.com/entry/%E2%9A%A1-openset-llm-GPU-%EC%97%86%EC%9D%B4%EB%8F%84-27B%EB%A5%BC-%EB%8F%8C%EB%A6%AC%EB%8A%94-%EC%B6%94%EB%A1%A0-%EB%B0%A9%EC%8B%9D%EC%9D%B4-%EB%94%B0%EB%A1%9C-%EC%9E%88%EC%8A%B5%EB%8B%88%EB%8B%A4)
+    * README 벤치마크의 조건을 풀어 설명. 약 4배는 ik_llama.cpp와 비교한 값이고, 19.67 tok/s도 투기적 디코딩을 끄면 10.01로 떨어짐. 8GB에서는 문맥을 기본 4k보다 늘리면 투기적 디코딩이 자동으로 꺼짐
+    * AVX-512가 없는 CPU는 일반 디코딩 6.1~7.7 tok/s 수준이고 Apple Silicon은 미지원. 글쓴이가 WSL2에서 직접 실행했을 때는 3줄 시 요청에 73.2초, 한 문장 요약에 11.9초
   * GPU 없이 일반 CPU와 8GB 메모리에서 27B 모델(3진 가중치 Qwen3.8-27B)을 돌리는 로컬 추론 엔진. 행렬 곱 커널·디코딩·어텐션·캐시를 다시 작성했고 OpenAI 호환 서버를 제공. README 자체 측정으로 8 vCPU 머신에서 17~20 tok/s
 * [open-webui: User-friendly WebUI for LLMs (Formerly Ollama WebUI)](https://github.com/open-webui/open-webui)
   * [FREE Local LLMs on Apple Silicon | FAST! - YouTube](https://www.youtube.com/watch?v=bp2eev21Qfo)
