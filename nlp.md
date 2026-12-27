@@ -1824,6 +1824,9 @@ NLP
 * [prompt-poet: Streamlines and simplifies prompt design for both developers and non-technical users with a low code approach](https://github.com/character-ai/prompt-poet)
   * [Introducing Prompt Poet](https://blog.character.ai/introducing-prompt-poet/)
     * [뉴테크프라임 » AIPromptSmarteasy 사용해 보기 – 나 교수와 글 읽기 – Introducing Prompt Poet](http://www.umlcert.com/aipromptsmarteasy_prompt-poet/)
+* [prompts.chat: f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community | f](https://github.com/f/prompts.chat)
+  * ChatGPT용으로 시작해 Claude·Gemini 등 어느 모델에나 쓰는 커뮤니티 프롬프트 모음. 사이트에서 등록한 프롬프트가 저장소와 CSV·Hugging Face 데이터셋으로 동기화
+  * 조직 내부용 셀프호스팅을 지원하고, 상시 구동 AI 봇과 봇 팀을 공유하는 기능도 추가
 * [prompttools: Open-source tools for prompt testing and experimentation, with support for both LLMs (e.g. OpenAI, LLaMA) and vector databases (e.g. Chroma, Weaviate, LanceDB)](https://github.com/hegelai/prompttools)
 * [Prompty makes it easy to create, manage, debug, and evaluate LLM prompts for your AI applications. Prompty is an asset class and format for LLM prompts designed to enhance observability, understandability, and portability for developers](https://github.com/microsoft/prompty)
 * [smarter-prompt: 모두의AI에서 제공하는 SMART+ER Prompt](https://github.com/modu-ai/smarter-prompt)
