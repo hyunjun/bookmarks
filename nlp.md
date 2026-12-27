@@ -2428,6 +2428,10 @@ NLP
 * [The Easiest Part of LLM Applications is the LLM](https://generatingconversation.substack.com/p/the-easiest-part-of-llm-applications)
 * [Want to learn how to 𝗳𝗶𝗻𝗲-𝘁𝘂𝗻𝗲 𝗮𝗻 𝗟𝗟𝗠, build a 𝘀𝘁𝗿𝗲𝗮𝗺𝗶𝗻𝗴 𝗽𝗶𝗽𝗲𝗹𝗶𝗻𝗲, use a 𝘃𝗲𝗰𝘁𝗼𝗿 𝗗𝗕, build a 𝗳𝗶𝗻𝗮𝗻𝗰𝗶𝗮𝗹 𝗯𝗼𝘁 and 𝗱𝗲𝗽𝗹𝗼𝘆 𝗲𝘃𝗲𝗿𝘆𝘁𝗵𝗶𝗻𝗴 using a serverless solution?](https://www.linkedin.com/posts/pauliusztin_machinelearning-mlops-deeplearning-activity-7105074644193308673-qe-0/)
 * [Why Large Language Models Hallucinate and How to Reduce it If you are a power user of ChatGPT you have probably been bitten by the hallucination bug. The LLM lulls you into getting comfortable with it and then springs a convincing but totally made-up story, playing you for a… https://t.co/CP5GxbNpJr / X](https://twitter.com/bindureddy/status/1699975747786641855)
+* [Getting started with open models | abalashov](https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0)
+  * [오픈 웨이트 AI 모델 입문 가이드 - 모델 선택부터 로컬 실행, API 비용 관리까지 | GeekNews](https://news.hada.io/topic?id=39681)
+  * 에이전트 하네스·추론 API 서버·모델은 서로 갈아 끼울 수 있는 부품이라는 관점에서 오픈 웨이트 모델을 빠르게 써 보는 길을 안내하는 개인 의견 중심 입문서
+  * 큰 모델은 OpenRouter로, 작은 모델은 LM Studio 같은 로컬 런타임으로 시작하고 하네스는 OpenCode부터 써 보라고 권하며, 작업별 추천 모델과 비용·데이터 보호까지 다룸
 * [2509.11208 Predictable Compression Failures: Order Sensitivity and Information Budgeting for Evidence-Grounded Binary Adjudication](https://arxiv.org/html/2509.11208)
   * [2309.10668 Language Modeling Is Compression | Google DeepMind](https://arxiv.org/html/2309.10668)
     * Delétang·Ruoss 외(ICLR 2024). 예측 모델은 무손실 압축기로 변환 가능하고 그 역도 성립하므로 LLM을 압축 관점에서 평가—Chinchilla 70B가 텍스트로만 학습했는데도 ImageNet 패치를 43.4%, LibriSpeech를 16.4%로 압축해 범용 예측기임을 보이고, 압축 관점이 스케일링 법칙·토크나이제이션·in-context learning에 새 통찰을 줌
