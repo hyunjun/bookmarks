@@ -5112,6 +5112,9 @@ Business
 * [Hotjar: Website Heatmaps & Behavior Analytics Tools](https://www.hotjar.com/)
   * [생산성을 높여요 - 인프런이 일하는 법 - 인프런 | 스토리](https://www.inflearn.com/pages/weekly-inflearn-31)
   * [웹기획 / UX 툴 소개 핫자(Hotjar) 시각적인 데이터분석 툴로 데이터드리븐 UX(Data-Driven UX)](https://ilsang2.tistory.com/223)
+* [open-ui: A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers | 21ar](https://github.com/21ar/open-ui)
+  * 실제 앱의 탭·스와이프·드래그 반응을 녹화한 UI 인터랙션 라이브러리. 녹화마다 패턴을 옮겨 쓰기 위한 `DESIGN.md` 가이드가 붙음
+  * AI 에이전트가 `AI.md`와 가이드 색인으로 관련 사례를 찾아 기존 컴포넌트에 적용하도록 안내
 * [Primer Prism](https://primer.style/prism/)
   * [Accelerating GitHub theme creation with color tooling | The GitHub Blog](https://github.blog/2022-06-14-accelerating-github-theme-creation-with-color-tooling/)
     * GitHub에서 2020년 다크 모드를 공개한 이후 고대비 테마를 만들면서 Primer Prism이라는 색상 도구 제가
