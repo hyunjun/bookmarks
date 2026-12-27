@@ -88,6 +88,17 @@ Science
   * [🧬 CellGemma: 약물 1만 5천 개를 가상으로 먼저 시험하는 이유 | fornewchallenge](https://fornewchallenge.tistory.com/1953)
     * 세포 기저 상태와 처치 정보를 받아 유전자 발현 변화를 예측하는 동작 원리를 개념도로 설명하고, Hugging Face 스튜디오에서 약물 하나를 실행한 결과와 로컬 설치 지시문을 제공
   * 후보 치료에 대한 인간 세포의 반응을 예측하는 오픈 파운데이션 모델. Gemma 4 E4B 기반이라 워크스테이션 GPU 한 대에서 대규모 가상 스크리닝이 가능하고, 소분자 약물·사이토카인·CRISPR 교란·환자 종양 데이터 네 종류의 개입을 다룸. 발표에 따르면 학술 파트너와 함께 저항성 종양 세포를 CAR T 면역요법에 감작시키는 약물 후보를 찾아 실험실에서 검증
+* [BrainToken — Tokenizers for eight modalities in three species | BAAI](https://brainmu.com/braintoken)
+  * [braintoken: BrainToken converts neural and behavioral recordings from humans, monkeys, and mice into discrete tokens | BAAI-Brain-Inspired-Group](https://github.com/BAAI-Brain-Inspired-Group/braintoken)
+  * [brainmu-mcp: Brainμ MCP, a Model Context Protocol server for neuroscience research | BAAI-Brain-Inspired-Group](https://github.com/BAAI-Brain-Inspired-Group/brainmu-mcp)
+    * AI 에이전트를 BrainToken 모델과 BrainRosetta 데이터에 연결해, 자연어로 신경 기록을 토큰화하고 원본·복원 신호에 같은 분석을 돌려 비교하게 하는 MCP 서버
+  * [BrainRosetta - An AI-Ready Neuroscience Data Sharing Platform](https://brainrosetta.baai.ac.cn/home)
+  * [北京智源人工智能研究院与清华大学合作成果登上国际学术期刊《科学》 | 清华大学](https://www.tsinghua.edu.cn/info/1182/126688.htm)
+    * 수면 중 기억 재활성화가 수면 동태 조절에 관여한다는 BAAI·칭화대 공동 연구가 Science에 실렸고, 다중 모달 데이터 분석에 뇌과학 기반 모델 Brainμ0가 쓰였다는 소식
+  * [#중국AI미래지도 | 바이브 코딩에서 브레인 코딩으로 - 생물지능과 인공지능의 결합, 기초과학이 프론티어 AI를 만날 때 | 임선영 - Facebook](https://www.facebook.com/seonyoung.im.10/posts/pfbid02MZV6RYzZXPYZ2X9K4DXsCvgS6pKM5gFurfxRuyCMciVmfLAA7FJZ22T2H2uLL6kal)
+    * BAAI의 BrainToken·BrainRosetta·Brainμ-MCP 공개를 소개하며, 신경과학 전문 모델과 데이터는 직접 쌓고 추론·코딩·실험 설계는 Claude Code·Codex 등 외부 에이전트에 맡긴 연구 구조에 주목. 생물지능과 인공지능의 상호 학습을 글쓴이는 "브레인 코딩"이라 부름
+  * EEG·fMRI부터 단일 뉴런 스파이크와 행동까지 8가지 모달리티의 사람·원숭이·생쥐 기록을 하나의 이산 토큰 어휘로 바꾸고 다시 복원하는 토크나이저
+  * 기록을 패치로 잘라 24층 Transformer 인코더로 임베딩한 뒤 4,096개짜리 코드북 8개에서 고른 인덱스 묶음을 토큰 하나로 삼으며, 종별 3개와 행동 1개 모델로 구성
 
 # Biology
 * [영장류의 움켜잡기 능력에 대한 새로운 연구](http://newspeppermint.com/2015/04/28/primate-grip/)
