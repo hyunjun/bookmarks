@@ -4269,6 +4269,11 @@ Artificial Intelligence
     * [Muse Glimmer 1.5 - a meta-models Collection | Hugging Face](https://huggingface.co/collections/meta-models/muse-glimmer-15)
     * [muse-inference: a standalone inference engine for running Meta's Muse models locally, starting with Muse Glimmer | meta-models](https://github.com/meta-models/muse-inference)
       * API 키 없이 Apple silicon Mac이나 NVIDIA·AMD(ROCm) GPU Linux에서 Muse Glimmer를 내려받아(`pull`) 로컬 서버로 띄우는(`serve`) 추론 엔진. 기본 체크포인트는 텍스트 전용이고 이미지 입력은 별도 변형을 받아야 함
+    * [뮤즈 글리머 16GB gpu 최적화 상세 - AI 로컬 홈랩 채널](https://arca.live/b/aihomelab/193035399)
+      * [여기 나오는 모든 용어들 개념들 초등학생한테 설명하듯 아주 자세히 설명해줘 | AI Agents KR](https://agentpla.com/channels/1572466922182672386/1586623101049765888)
+        * 위 글의 용어를 AI 봇이 비유로 풀어준 대화. VRAM·오프로딩·양자화·KV 캐시·투기적 디코딩부터 비트 패킹·링 버퍼·워프·KLD까지 설명
+      * Muse Glimmer 1.5 30B(4.125bpw)를 DFlash 2, INT8 KV, 256K 컨텍스트, 동적 비전과 함께 RTX 5070 Ti 16GB 한 장에서 돌린 기록. 무손실 비트 패킹으로 VRAM을 줄이고, 비어 있는 KV 공간에 오프로딩한 행렬을 임시로 올려 PCIe 전송을 줄임
+      * 글쓴이 측정으로 128K 슬롯 대화 속도가 초기 버전 64.6에서 177 tok/s로, 240K까지 찬 상태에서는 119.8 tok/s. 효과가 없어 접은 시도와 다른 추론 엔진에 적용할 때 쓸 프롬프트도 수록
     * Meta Superintelligence Labs의 30B 오픈 웨이트(Apache 2.0) 에이전틱 모델. Muse Spark(교사 모델) 증류로 훈련, 도구 사용·다단계 추론·오류 복구·멀티모달·100+ 언어 지원. Hugging Face 공개
     * 4비트 양자화로 20GB 미만, DFlash 추측 디코딩으로 RTX 5090에서 최대 3.1배 가속—단일 소비자 GPU·Mac에서 클라우드 없이 로컬 에이전트 실행. DeepSearch QA·MCP-Atlas·𝛕-Bench·SWE-Bench에서 Gemma4-31B·Qwen3.6-27B 대비 우위 주장
   * [Here's to the wanting. Here's to the dreaming. Here's to everyone. | Alexandr Wang on X](https://x.com/alexandr_wang/status/2103551714536439951)
