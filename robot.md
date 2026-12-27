@@ -129,6 +129,9 @@ Robot
   * 자율주행 오픈소스 소프트웨어 프로젝트
 * [awesome-vla-wam: A Curated List of Vision-Language-Action (VLA) and World Action Models (WAM) Research and Beyond | DravenALG](https://github.com/DravenALG/awesome-vla-wam)
   * VLA·월드 액션 모델(WAM) 연구 큐레이션
+* [berkeley-humanoid-lite: Codebase for Berkeley Humanoid Lite | HybridRobotics](https://github.com/hybridrobotics/berkeley-humanoid-lite)
+  * 3D 프린팅한 모듈형 기어박스와 구하기 쉬운 부품으로 만드는 오픈소스 휴머노이드 로봇(README 기준 5,000달러 미만)의 작업 공간
+  * Isaac Lab 규약을 따라 정책 학습 환경, URDF·MJCF·USD 로봇 기술 파일, 실물 로봇용 저수준 코드로 나뉘며 sim2sim 검증·모션 캡처·원격 조작까지 포함
 * [dimos: Agentic operating system for physical space — program humanoids, quadrupeds, drones with natural language](https://github.com/dimensionalOS/dimos)
   * ROS 불필요. 자연어+Python으로 로봇 프로그래밍, SLAM 네비게이션, 다중 에이전트, MCP 인터페이스
 * [FarmBot | Open-Source CNC Farming](https://farm.bot/)
