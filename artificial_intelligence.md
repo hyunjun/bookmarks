@@ -10840,6 +10840,11 @@ Artificial Intelligence
   * [H3-World](https://github.com/Danzer1xxxxChan/H3-World)
   * [H3-World 데모 영상 | Facebook](https://www.facebook.com/watch/?v=1641075517469213)
   * 33B MiniMax-H3 비디오 생성 모델을 인터랙티브 월드 모델로 전환하는 프레임워크. 전용 액션 모듈 없이 자연어(캐릭터+카메라 지시)를 시간 정렬된 비디오 latent에 결합, temporal attention routing으로 액션 간 제어 누출 방지. 게임플레이 샘플 8,000개·LoRA 10,000스텝·학습 파라미터 0.199%의 경량 적응만으로 정밀한 시간 단위 월드 제어 달성
+* [Martel: A Persistent 3D World Generator | World Labs](https://worldlabs.ai/blog/martel)
+  * [Martel: A Persistent 3D World Generator 기술 보고서 PDF | World Labs](https://wlt-ai-cdn.art/martel/assets/tech-report/261221/martel.pdf)
+  * 이미지 한 장으로 3D 세계를 만드는 연구 모델. 시점별 이미지를 생성해 합치는 자사 Atlas와 달리 복셀 격자에 형태를 직접 만들어, 돌아다니다 되돌아와도 사물이 제자리에 있음
+  * 전체 배치를 거친 복셀로 먼저 잡고 10m 블록 단위로 세부를 채운 뒤, 가우시안 스플랫이나 조명을 바꿀 수 있는 PBR 재질 메시로 출력. 위에서 본 지도로도 생성·수정하고 사물을 3D에서 옮기거나 복사 가능
+  * 3D 학습 데이터 부족은 3D 에셋과 RGB-D 촬영 데이터를 같은 볼륨 표현으로 합쳐 보완. 형태와 외형 모델은 Atlas 가중치에서 시작한 14B 디퓨전 트랜스포머
 * [tinyworldformer: Tiny world model generates games and stream ac plays them all on Pico 2W | SheepSeb](https://github.com/SheepSeb/tinyworldformer)
   * [tinyworldformer 블로그 글](https://sheepseb.github.io/stealth/posts/tinyworldformer.html)
   * [tinyworldformer - Raspberry Pi Pico 2 W에서 게임을 생성하는 초소형 월드 모델 | GeekNews](https://news.hada.io/topic?id=36274)
