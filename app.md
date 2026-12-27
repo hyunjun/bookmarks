@@ -3475,6 +3475,11 @@ App
   * [claudesidian: Claude Code + Obsidian Starter Kit](https://github.com/heyitsnoah/claudesidian)
   * [Copilot for Obsidian - The Ultimate AI Assistant for Your Second Brain](https://www.obsidiancopilot.com/)
     * [obsidian-copilot: THE Copilot in Obsidian](https://github.com/logancyang/obsidian-copilot)
+  * [docker-obsidian: linuxserver/obsidian - LinuxServer.io](https://docs.linuxserver.io/images/docker-obsidian/)
+    * [Setup Obsidian in Docker: The Ultimate 2026 GPU & Wayland Guide | Core Lab](https://corelab.tech/obsidian/)
+      * 위 이미지를 CPU 전용, Intel/AMD 내장 GPU, NVIDIA GPU 세 단계 Compose 설정으로 나눠 설명. 한 기기에서만 쓴다면 네이티브 앱이 낫고, 여러 기기에서 설치 없이 접속할 때 적합하다고 봄
+    * 데스크톱 Obsidian을 컨테이너에서 실행하고 Selkies로 화면을 브라우저에 스트리밍하는 Docker 이미지. GPU는 선택 사항이고 연결하면 자동 감지
+    * 기본 인증이 없고 웹 화면에서 비밀번호 없이 sudo를 쓸 수 있어, 인터넷에 공개하려면 인증을 갖춘 리버스 프록시 뒤에 두라고 경고
   * [easy-gate](https://github.com/reallygood83/easy-gate)
     * [옵시디언에서 Gemini, NotebookLM 바로 쓴다! 이지게이트 플러그인 완벽 가이드 - YouTube](https://www.youtube.com/watch?v=M-5a2Ug5oZE)
   * Excalidraw
@@ -3489,6 +3494,9 @@ App
     * [Maps of the Ideaverse | Obsidian community plugin](https://community.obsidian.md/plugins/ideaverse-maps)
     * [Obsidian Just Got a Universe Mode | Linking Your Thinking with Nick Milo - YouTube](https://www.youtube.com/watch?v=TaMHh9ki114) 플러그인 시연 소개 영상
     * Linking Your Thinking의 Nick Milo가 만든 무료 오픈소스 Obsidian 플러그인(JavaScript, 노트를 바꾸지 않음). 볼트의 모든 노트를 종류·링크 방식에 따라 자리를 정해 여러 인터랙티브 맵으로 시각화—Emergence(Idea Emergence 5단계 띠, 생성 연도·폴더 기준 배치, Space-Time·Planetarium 변형), Ideaverse(3D 구체, 허브·맵이 두드러짐), Gravity(5단계를 동심원으로), Starfield(큰 허브가 은하 핵이 되고 노트가 가장 가까운 허브로 모임, 3D·타임랩스), Sensemakers(Synthesizer·Producer·Inner Guide·Creative 4분면), 기본 graph view보다 훨씬 빠른 Obsidian 그래프 재구현, Chord·Corona·Tesla·Treemap·Mosaic·Tree. Play를 누르면 볼트가 자라는 과정을 재생, 테마 Play·Soft Paper·LYT Mode
+  * [ignis: Run Obsidian as a self-hosted web app. Not remote desktop, an actual web app | Nystik-gh](https://github.com/Nystik-gh/ignis)
+    * Obsidian이 쓰는 Electron API를 브라우저용으로 대신 구현해, 원격 화면 전송 없이 실제 Obsidian을 브라우저에서 실행. 볼트는 서버에 두고 Obsidian은 첫 실행 때 공식 배포처에서 내려받음
+    * 대부분의 커뮤니티 플러그인과 여러 볼트, 탭 간 실시간 동기화 지원. Node 네이티브 모듈이 필요한 플러그인은 안 되고, 자체 인증이 없어 외부 공개 시 인증과 HTTPS를 앞에 둬야 함
   * [JSON Canvas — An open file format for infinite canvas data](https://jsoncanvas.org/)
     * [NEW 🎉 Obsidian JSON Canvas (Game Changer) - YouTube](https://www.youtube.com/watch?v=c3NSxQmKCss)
     * [Announcing JSON Canvas: an open file format for infinite canvas data - Obsidian](https://obsidian.md/blog/json-canvas/)
@@ -3568,6 +3576,9 @@ App
     * 정적 지도 이미지를 줌·팬 가능한 인터랙티브 맵으로 만들어 세계를 연결하는 Obsidian 플러그인(Johannes Schwartz, TypeScript)—위치 마커·커스텀 마커, 지역 블록아웃, 여러 베이스 이미지와 PNG/WebP 오버레이 레이어, 호버 미리보기, 거리 측정 룰러, 모바일용 Canvas 렌더 모드. 영상은 Bag of Tips의 사용법: 설치·설정→맵 만들기→마커·커스텀 마커→레이어→그리기·텍스트·측정 도구→프레임
   * [voice-writing](https://github.com/reallygood83/voice-writing)
     * [노션 버리고 옵시디언 쓰는 이유 | AI 플러그인으로 노트가 나를 위해 일한다 (음성 에이전트 포함) - YouTube](https://www.youtube.com/watch?v=PydFmXOiXlY)
+  * [webobsidian: Web based Obsidian Notes App | xnohat](https://github.com/xnohat/webobsidian)
+    * 서버의 마크다운 폴더를 브라우저에서 편집하는 자체 호스팅 웹 앱. Obsidian을 띄우는 것이 아니라 볼트 형식이 호환되는 별도 구현이라 같은 파일을 데스크톱 Obsidian과 함께 쓸 수 있음
+    * 위키링크·그래프·전문 검색·GitHub 동기화, AI 에이전트용 REST API 제공. 단일 사용자용이며 커뮤니티 플러그인은 일부만 지원. 기본 비밀번호가 공개돼 있어 바로 바꿔야 함
   * [word-smith: Dedicated Writing Studio for Obsidian](https://github.com/Sadsnake1/word-smith)
     * [I built a free Scrivener alternative inside Obsidian | Word-Smith - YouTube](https://www.youtube.com/watch?v=HLq91cDWx0s)
       * 소개. 배우·작가 Max Shippee 내레이션으로 인터페이스→집필 모드→문법·산문 검사→집필 리포트→테마→집필 이력→Organizer→내보내기→미리보기 순서로 시연
