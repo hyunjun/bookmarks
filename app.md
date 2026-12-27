@@ -233,6 +233,10 @@ App
   * [Pipes - Yahoo Pipes의 정신적 후계자 | GeekNews](https://news.hada.io/topic?id=15637)
 * [pixlr.com](http://pixlr.com/) 온라인 포토샵
 * [Plot - a program for plotting time-based data without hassle](http://xkr47.outerspace.dyndns.org/progs/plot/)
+* [plugged: See what's plugged into your computer, how it's connected, and whether it runs at full speed | TriptoAfsin](https://github.com/TriptoAfsin/plugged)
+  * [Plugged 공식 사이트](https://plugged.t21.dev)
+  * USB·PCIe·NVMe·메모리·모니터 등 연결된 장치가 낼 수 있는 속도와 실제 속도를 비교해, 느린 원인이 포트·허브·슬롯·장치 중 어디인지 한 문장으로 알려 주는 Windows·macOS·Linux 앱
+  * 드라이브 끊김 횟수와 상태, 빈 포트, 네트워크 링크 속도도 표시. 터미널 명령과 AI 에이전트용 읽기 전용 MCP 서버 제공. 초기 단계라 Windows에서 가장 자세한 정보를 보여 줌
 * [QR-Code-generator: High-quality QR Code generator library in Java, TypeScript/JavaScript, Python, C++, C, Rust](https://github.com/nayuki/QR-Code-generator)
   * [Creating a QR Code step by step](https://www.nayuki.io/page/creating-a-qr-code-step-by-step)
 * [Jim's TrueType QR Code Font](https://qr.jim.sh/)
