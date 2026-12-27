@@ -443,6 +443,9 @@ Vision
 * [fb-vision-bot](https://github.com/jshin49/fb-vision-bot)
 * [FIGR-8 - Few-shot Image Generation with Reptile: the dataset](https://github.com/marcdemers/FIGR-8)
 * [GluonCV: a Deep Learning Toolkit for Computer Vision](https://gluon-cv.mxnet.io/)
+* [GNM: An open ecosystem of parametric human models and perception stacks, starting with GNM Head | google](https://github.com/google/GNM)
+  * 사람의 형상을 표현하는 3D 파라메트릭 통계 모델군. 고정밀 머리 모델 GNM Head와 몸·머리·손 통합 모델 GNM Body 프리뷰를 공개
+  * 단안 이미지에서 머리 모델을 추론·피팅하는 GNM Head Prediction도 함께 제공
 * [Hand Keypoint Detection in Single Images using Multiview Bootstrapping](http://www.cs.cmu.edu/~tsimon/projects/mvbs.html)
 * [humanoit: Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation](https://github.com/azakhary/humanoit)
   * [Humanoit](https://humanoit.dev)

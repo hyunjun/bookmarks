@@ -1214,6 +1214,9 @@ Web
   * [tailwind-dashboard-template: Mosaic Lite is a free admin dashboard template built on top of Tailwind CSS and fully coded in React. Made by](https://github.com/cruip/tailwind-dashboard-template)
   * [ui - 깔끔한 애니메이션을 지원하는 UI 컴포넌트 라이브러리 | GeekNews](https://news.hada.io/topic?id=17711)
     * [Lukacho UI | Components | Charts | Animations](https://ui.lukacho.com/)
+* [transitions.dev: UI motion agent, a library of 66+ crafted transitions, skills that fits your workflow | Jakubantalik](https://github.com/Jakubantalik/transitions.dev)
+  * 카드 리사이즈·모달 열기·아이콘 교체 같은 인터랙션별 CSS 트랜지션 모음. 카드마다 어디든 붙여 넣을 수 있는 독립 CSS 스니펫을 복사 제공
+  * 스니펫은 CSS 커스텀 속성과 `t-*` 클래스, reduced-motion 가드를 포함하고, 코딩 에이전트용 레퍼런스와 스킬도 제공
 * [XP.css - A design system for building faithful recreations of old UIs](https://botoxparty.github.io/XP.css/)
 
 ## CSS-in-JS

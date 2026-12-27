@@ -1375,6 +1375,9 @@ Artificial Intelligence
   * [agentmemory: #1 Persistent memory for AI coding agents based on real-world benchmarks](https://github.com/rohitg00/agentmemory)
   * [agentmemory - AI 코딩 에이전트용 영구 메모리 시스템 | GeekNews](https://news.hada.io/topic?id=29754)
   * 로컬 실행, 외부 DB 불필요. AI 코딩 에이전트용 영구 메모리 벤치마크 1위. LongMemEval-S R@5 95.2%(mem0 68.5%·Letta 83.2% 대비), 240 observations 22K+ 토큰→1,900 토큰 92% 감소. 트리플 스트림(BM25+Vector+Graph RRF)+한국어/CJK 분할. 4-tier 메모리(Working→Episodic→Semantic→Procedural, sleep consolidation 영감). 51 MCP 도구, 임베딩 자동 감지(로컬 무료~Gemini/OpenAI/Voyage/Cohere/OpenRouter), port 3113 라이브 뷰어(지식 그래프·세션 재생). iii 엔진 기반, Postgres/Redis 불필요
+* [agent-memory: Long-term memory runtime for AI agents — plain Markdown as the source of truth, local ranked retrieval, and an independent sleep-time Manage layer | tigerless-labs](https://github.com/tigerless-labs/agent-memory)
+  * Markdown 파일을 단일 진실 원천으로, 옆의 SQLite 인덱스는 지워도 되는 캐시로 두고 Claude Code·Codex 등이 한 저장소를 공유하는 장기 기억 런타임
+  * 검색은 로컬에서 순위를 매겨 본문 대신 경로로 답하고, 쓰기는 대화 경계에서 자동 실행되며, 수면 시간 패스가 기억을 통합·망각
 * [Agent-Memory-Paper-List: AI 에이전트 메모리 연구 논문 큐레이션](https://github.com/Shichun-Liu/Agent-Memory-Paper-List)
   * 형태(토큰/파라메트릭/잠재), 기능(사실/경험/작업), 동태(형성/진화/검색) 분류 체계
 * [Agent-Native — A framework for building agentic apps | BuilderIO](https://www.agent-native.com/)
@@ -2084,6 +2087,9 @@ Artificial Intelligence
 * [mnemos: Production-grade memory operating system for agentic AI](https://github.com/mnemos-os/mnemos)
   * 다중 LLM 프로바이더·에이전트 간 영구·감사 가능한 메모리. PostgreSQL+pgvector / SQLite+sqlite-vec 다중 백엔드, GRAEAE 추론 버스(합의 점수+서킷 브레이커), 압축 콘테스트(APOLLO vs ARTEMIS), DAG 버전 관리(git-like 분기·머지·감사 로그), 페더레이션·웹훅·OAuth/OIDC. REST API + MCP + OpenAI 호환 게이트웨이
 * [MobiAgent: The Intelligent GUI Agent for Mobile Phones](https://github.com/IPADS-SAI/MobiAgent/)
+* [mobile-dive: Control your iPhone by voice with Skydive. Standalone iOS app with on-device pairing, live screen sharing and touch control | PallavAg](https://github.com/PallavAg/mobile-dive)
+  * Skydive에 말로 시키면 iPhone에서 탭·스와이프·입력·앱 전환을 대신 수행하는 독립 실행형 iOS 앱. 개발자 모드 페어링과 화면 공유로 동작
+  * ChatGPT 계정으로 로그인하는 비공식 실험적 연동이며, 결제는 사용자가 직접 허용해야 진행
 * [Mobile-use: 자연어로 스마트폰을 자동화하는 AI 에이전트](https://www.facebook.com/groups/9546662462016100/posts/27061598440095898/)
 * [MolmoWeb 2: Advancing open visual web agents with reinforcement learning | Ai2](https://allenai.org/blog/molmoweb2)
   * [molmoweb | allenai](https://github.com/allenai/molmoweb)
@@ -9319,6 +9325,9 @@ Artificial Intelligence
   * [GitHub Spark - Dream it. See it. Ship it. · GitHub](https://github.com/features/spark)
   * [localpilot](https://github.com/danielgross/localpilot) GitHub Copilot을 인터넷 연결 없이도 로컬에서 사용할 수 있게 하는 앱
   * [Mastering-GitHub-Copilot-for-Paired-Programming: A multi-module course teaching everything you need to know about using GitHub Copilot as an AI Peer Programming resource.](https://github.com/microsoft/Mastering-GitHub-Copilot-for-Paired-Programming)
+* [cost-xray: See what Claude Code and Codex actually send to the API — and what each part costs | tigerless-labs](https://github.com/tigerless-labs/cost-xray)
+  * Claude Code·Codex의 실제 로컬 API 트래픽을 가로채 시스템 프롬프트·도구 스키마·MCP 블록·도구 결과·캐시 읽기/쓰기별로 토큰과 비용을 귀속
+  * 로그만 읽는 사용량 도구와 달리 요청 시점에 조립된 컨텍스트를 보여 주며, 세션별 컨텍스트 창 점유와 MCP 서버별 비용을 TUI로 확인
 * [covert-coder: Covert Coder — a local-first sovereign AI development environment for governed models, workflows, execution, evidence, and verification](https://github.com/AnonymousNomad/covert-coder)
   * "모델은 교체 가능한 노동자일 뿐 권위가 아니다"를 원칙으로 한 로컬 우선(local by default, connected by choice) AI 소프트웨어 엔지니어링 워크벤치(구 AIDE Sovereign Workbench, Engineering Preview). 컨텍스트 선택→워크플로·스킬→오케스트레이터→모델 접근·역할 라우팅→실행 권한→리소스 승인→워커 모델·도구→검증(Veritas)→출처 추적(Ghost)→미션 영수증·메모리 루프를 Resident 어시스턴트 하나가 감싸고, Planner·Coder·Reviewer는 논리적 역할이라 한 모델이 여러 역할을 맡거나 로컬·클라우드 모델을 역할별로 혼합 가능
   * 설계 원칙: 모델이 툴 호출을 생성해도 머신 권한을 얻지 못하는 operator authority, 타입화된 실행(계약·capability 검사), 무음 폴백 금지, 발견·다운로드·검증·등록·실행·적격·준비 상태를 구분하는 truthful state, 나중의 green 재실행이 앞선 red를 지우지 못하는 failure preservation. 모델 선택도 논리 역할→모델 ID→아티팩트→프로바이더 경로→자격증명→어댑터→관측 응답까지 ID 체인으로 추적
@@ -9679,6 +9688,9 @@ Artificial Intelligence
   * [터미널에서 활용하는 오픈소스 AI 코딩 에이전트, Nanocoder의 주요 기능과 특징 | digitalbourgeois](https://digitalbourgeois.tistory.com/4434)
   * 회사가 아닌 커뮤니티 모임 Nano Collective가 만드는 터미널 코딩 에이전트(`npm install -g @nanocollective/nanocoder`, Homebrew·Nix도 지원). Ollama 로컬 모델이나 OpenRouter·Requesty·Anthropic·Google 등 OpenAI 호환 API 중 직접 고른 모델로 돌리며, 유료 등급·비공개 기능·프롬프트를 보내는 텔레메트리가 없고 특정 벤더에 묶이지 않는 것을 원칙으로 함. `--provider`·`--model`과 `run "작업"`으로 비대화형 실행, `--mode`로 normal·auto-accept·yolo·plan·architect 개발 모드 지정, 전체 화면(대체 화면 버퍼, 앱 내 스크롤)과 인라인(터미널 스크롤백에 기록 유지) 두 렌더링 방식
   * `nanocoder review <브랜치|PR 번호>`는 diff만 보고 버그·보안 문제·스타일 위반을 검토하는 초기 버전으로 대화형 터미널이 필요해 파이프·파일 저장은 안 됨. `nanocoder worktree <PR 번호>`는 인증된 `gh`로 PR을 형제 디렉터리 워크트리와 로컬 브랜치에 체크아웃해 그 안에서 세션을 시작하고 원래 작업 트리는 건드리지 않으며, 종료 후에도 워크트리와 브랜치는 남아 직접 지워야 함. 문서에는 스킬(명령·서브에이전트·도구·이벤트 트리거), 라이프사이클 훅, 프로젝트별 데몬, 체크포인트, 작업 관리, MCP 서버 설정이 정리돼 있음
+* [nanolize: Start nano. Stay nano. Nano code2video | NVlabs](https://github.com/NVlabs/nanolize)
+  * 에이전트가 처음부터 간결한 코드를 쓰게 하는 nano-skill과, 기존 저장소를 단순화하면서 지정한 동작이 유지되는지 검증하는 nanolize
+  * Nano Code2Video는 에이전트가 코드로 Blender 3D 장면·카메라·사운드를 만들어 영상을 렌더링하는 스킬과 Slurm 클러스터용 다중 에이전트 하네스
 * [OAB — Open Architecture Brain: Architecture intelligence for AI coding agents](https://oab.run/)
   * [Your coding agent has expensive taste | mhayk](https://www.mhayk.com/2026/08/17/your-coding-agent-has-expensive-taste/)
   * [OAB: Open Architecture Brain for AI-Generated System Designs | Mhayk Whandson da Silva Lima](https://www.linkedin.com/posts/mhayk_softwarearchitecture-opensource-ai-share-7495090631791378432-MgyI/)
