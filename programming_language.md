@@ -321,6 +321,9 @@ Programming Language
 * Basic
   * [GWBASIC 레거시 이야기](http://thdev.net/744)
 * [Beads Language Home site](https://beadslang.org/)
+* [blood: A stupidly fast language for building anything | anomalyco](https://github.com/anomalyco/blood)
+  * 네이티브 코드와 WebAssembly로 컴파일되는 범용 언어. GC·수명 매개변수 없이 컴파일 타임 소유권 검사로 메모리 안전을 확보하고 구조적 동시성을 지원
+  * 함수가 파일 시스템·시계 같은 서비스를 명시해 테스트에서 교체할 수 있고, 증분 검사·속성 기반 테스트·모델 검사를 내장. 초기 프리알파 단계
 * [Bosque programming language - an experiment in regularized design for a machine assisted rapid and reliable software development lifecycle](https://github.com/Microsoft/BosqueLanguage)
   * [Microsoft Launches Bosque: An Open Source Programming Language](https://www.technotification.com/2019/04/microsoft-launches-bosque-programming-language.html)
 * C2lang
