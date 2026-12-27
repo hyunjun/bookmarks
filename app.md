@@ -1281,6 +1281,9 @@ App
 * HTTP Toolkit [Intercept, debug & mock HTTP with HTTP Toolkit](https://httptoolkit.tech/)
   * [HTTP Toolkit - HTTP 디버깅용 오픈소스 | GeekNews](https://news.hada.io/topic?id=5589)
 * [insomnia - Debug APIs like a human, not a robot Finally, a REST client you'll love](https://insomnia.rest/)
+* [kurlo: The fast, free, open-source API client. HTTP, GraphQL, gRPC, Kafka, NATS, RabbitMQ, MQTT and SOAP, saved as YAML in your repo | stormhop](https://github.com/stormhop/kurlo)
+  * Electron 대신 Go와 시스템 WebView로 만든 API 클라이언트. 요청을 YAML 파일로 저장해 Git 저장소에서 팀과 공유하며 계정·유료 플랜·텔레메트리가 없음
+  * HTTP·GraphQL·gRPC·WebSocket부터 Kafka·MQTT·MCP까지 같은 환경을 공유하고, Postman·Insomnia·Bruno 가져오기, 목 서버, 캡처 프록시, 선택형 에이전트 모드 제공
 * [Paw – The most advanced API tool for Mac](https://paw.cloud/)
 * postman
   * [practice - test 예제](https://github.com/hyunjun/practice_private/blob/master/project-scala-restful-api-with-mysql-mvl-assignment/test.postman_collection.json)
