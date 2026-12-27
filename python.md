@@ -4154,6 +4154,9 @@ Python
   * 은행 명세서 PDF를 CSV로 변환하는 Python 라이브러리·CLI
 * [Monty — A secure Python sandbox, written in Rust, for code written by AI | Pydantic](https://pydantic.dev/docs/monty/)
   * [monty: A secure Python sandbox, written in Rust, for code written by AI | pydantic](https://github.com/pydantic/monty)
+  * [🐍 Monty: AI가 쓴 파이썬을 Docker 없이 1.2ms에 격리합니다 | fornewchallenge](https://fornewchallenge.tistory.com/entry/%F0%9F%90%8D-Monty-AI%EA%B0%80-%EC%93%B4-%ED%8C%8C%EC%9D%B4%EC%8D%AC%EC%9D%84-Docker-%EC%97%86%EC%9D%B4-12ms%EC%97%90-%EA%B2%A9%EB%A6%AC%ED%95%A9%EB%8B%88%EB%8B%A4)
+    * WSL2에 직접 설치해 본 기록. 파일·환경 변수·네트워크·프로세스 접근 등 탈출 시도 9종이 모두 거부됐고, 메모리 폭탄과 무한 루프도 설정한 한도에서 중단. 준비된 풀에서 `1 + 1` 실행은 글쓴이 측정 중앙값 0.156ms
+    * 호스트 함수 호출에서 멈춘 상태를 저장했다가 다른 세션에서 이어 실행하는 스냅샷도 확인. 1.7.0에는 `enum`·`logging`·`uuid`와 사용자 예외 클래스가 없어, 모델에게 지원 범위를 알려 주거나 오류를 보고 다시 시켜야 한다고 지적
   * LLM이 쓴 코드를 돌리는 컨테이너 기반 샌드박스의 지연·복잡성·비용을 피하는 Rust 구현 Python 3.14 샌드박스—OSS Monty(MIT 패키지, 로컬)와 Full Monty(원격). 새 샌드박스+10개 명령 에이전트 실행 합계가 OSS Monty 1.2ms·Full Monty 7ms로 WASI 200ms·로컬 Docker 900ms·Pyodide 2.7s보다 빠름
 * [MORPHiS is a global encrypted distributed datastore intended to replace the cloud for storage and far more](https://morph.is/)
 * [moviepy: Video editing with Python](https://github.com/Zulko/moviepy)
