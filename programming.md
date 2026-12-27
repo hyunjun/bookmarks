@@ -4,6 +4,8 @@ Programming
 * [github.com/bayandin/awesome-awesomeness](https://github.com/bayandin/awesome-awesomeness)
 * [github.com/sindresorhus/awesome](https://github.com/sindresorhus/awesome)
 * [awesome lists](https://www.prettyawesomelists.com/)
+* [300-free-resource-websites: 300 hand-picked free websites across 19 categories, each with an honest one-line review | Moh4696](https://github.com/Moh4696/300-free-resource-websites)
+  * 미디어·디자인·폰트·강의·개발 도구·보안 등 분야별 무료 사이트를 한 줄 평과 함께 정리. 완전 무료·무료 플랜·오픈소스 여부를 라벨로 구분
 * [handong1587.github.io/categories.html](https://handong1587.github.io/categories.html)
 * [okdevtv.com/md/list.html](https://okdevtv.com/md/list.html)
 * [GitHub Repos That Every Developer Should Know About](https://medium.com/better-programming/github-repos-that-every-developer-should-know-about-3f0bc8c316ba)
