@@ -700,6 +700,13 @@ Artificial Intelligence
   * Jared Kaplan이 OpenAI Jakub Pachocki의 사전학습 손실 기반 공통 한계선 제안에 답하며 Anthropic의 손실 곡선을 공개. 손실은 총 학습 연산량보다 나은 지표지만 RL이 만든 역량을 놓치고, 조작하기 쉽고, 손실만 제한하면 RL로 투자가 쏠린다는 세 가지 약점을 지적
   * 근거로 Claude 3.5·3.6·3.7 Sonnet은 손실이 거의 같은데 자체 종합 지수 AECI는 130, 133, 140. 제안은 학습 후 종합 역량, 모니터 회피 능력, AI가 AI 연구를 얼마나 가속하는지를 함께 추적하고 내부 접근권을 가진 평가자가 감사하는 것
   * Facebook 글은 그래프별 해설에 외부 반응을 더함. 글쓴이가 전한 수치로 미공개 내부 모델의 AECI는 186.3, Fable 5.2는 179.4이고, AECI가 독립 재현되지 않은 내부 지수라는 지적과 METR의 손실 하락 속도 추정을 소개
+* [Sam Altman Shows Me GPT 5... And What's Next | Cleo Abram - YouTube](https://www.youtube.com/watch?v=hmtuvNfytjM)
+  * [샘 알트만 65분 인터뷰 핵심 — "지금 22세는 역사상 가장 운 좋은 세대" | 민형기](https://www.facebook.com/hypermin/posts/pfbid02CjqTRHhXx7KmpAz7pLec9XawsUtfaYgrjNNQNVGKY1iW8GJvYUaMfa5d7eUixqEPl)
+    * 1인 10억 달러 기업 가능성, 22세보다 재교육이 어려운 62세가 더 걱정이라는 말, 오늘 태어난 아이와 AI, 육아 원칙의 네 갈래로 녹취를 정리
+  * [把 Sam Altman 这段 65 分钟完整专访看完 | 锦鲤同学 on X](https://x.com/loi_jinli/status/2136976353261920557)
+  * GPT-5 출시 직후 Cleo Abram이 진행한 Huge Conversations 대담. 투자·인재 경쟁 대신 2030·2035·2040년을 가정해 진위 판별, 새 직업, 건강·암 치료, 사회계약 변화를 묻는다
+  * Altman은 GPT-5의 특징으로 어려운 과학·기술 질문에 대한 답과 즉석 소프트웨어 생성을 꼽고, 범용 모델의 의미 있는 과학적 발견은 늦어도 2027년 말이면 대부분 인정할 것이라 전망
+  * GPT-1의 다음 단어 예측과 스케일링 법칙, 강화학습 기반 추론으로 이어진 연구 흐름과 너무 크게 만든 GPT-4.5(Orion)의 교훈, AI가 인류를 파멸시킨다고 믿으며 만드는 이들을 이해하기 어렵다는 답도 담김
 * [2503.23923 What the F*ck Is Artificial General Intelligence?](https://arxiv.org/abs/2503.23923)
   * [Wontae Lee - 이 논문은 AGI를 ‘인공 과학자’(human scientist)라고 부른다. 단순히 인간과... | Facebook](https://www.facebook.com/wontae.lee.9889/posts/pfbid0gWE7ecSj1rwEaR1gVjfBzSheUepHxYaAzwUTzFnmFeVVLCHWoWtEddyNhZKGsVQ3l)
 * [2512.05765 The Missing Layer of AGI: From Pattern Alchemy to Coordination Physics](https://arxiv.org/abs/2512.05765)
