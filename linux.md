@@ -234,6 +234,9 @@ Linux
 * [Busybox-based Linux distro from scratch – re-ws.pl](https://re-ws.pl/2020/11/busybox-based-linux-distro-from-scratch/)
 * [Tiny Core Linux, Micro Core Linux, 12MB Linux GUI Desktop, Live, Frugal, Extendable](http://tinycorelinux.net/)
   * [Tiny Core Linux is Basically Magic - YouTube](https://www.youtube.com/watch?v=sxeRCpg9mfc)
+* [gleam-os: One desktop. Every app. Any PC. Fast liquid-glass Debian 13 Wayland OS with universal app compatibility | Spidermonkey1234](https://github.com/Spidermonkey1234/gleam-os)
+  * Debian 13·Wayland 기반의 가벼운 반투명 유리풍 데스크톱 배포판. 낡은 저사양 노트북을 되살리는 것이 목표이고 구형 GPU에서는 Lite Mode로 자동 전환
+  * 파일 관리자에서 .exe·.apk·.dmg·.deb·.rpm·AppImage를 더블클릭으로 실행(호환 계층은 실행 때만 기동). GitHub Releases 기반 OTA 업데이트는 서명 검증·스냅샷 롤백 지원
 
 ## 배포판 AnduinOS
 * [Open Source & Linux - AnduinOS](https://www.anduinos.com/)
