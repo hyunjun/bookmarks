@@ -5097,6 +5097,9 @@ Python
     * [Use Ray on Kubernetes with kuberay | Google Cloud Blog](https://cloud.google.com/blog/products/containers-kubernetes/use-ray-on-kubernetes-with-kuberay)
 * [warp: A Python framework for high performance GPU simulation and graphics](https://github.com/NVIDIA/warp)
   * [Nvidia Warp - 고성능 GPU 시뮬레이션 및 그래픽을 위한 Python 프레임워크 | GeekNews](https://news.hada.io/topic?id=15404)
+  * [🌊 NVIDIA Warp: 150MB 휠에 CUDA 컴파일러를 넣어 파이썬 함수를 GPU에서 돌립니다](https://fornewchallenge.tistory.com/entry/%F0%9F%8C%8A-NVIDIA-Warp-150MB-%ED%9C%A0%EC%97%90-CUDA-%EC%BB%B4%ED%8C%8C%EC%9D%BC%EB%9F%AC%EB%A5%BC-%EB%84%A3%EC%96%B4-%ED%8C%8C%EC%9D%B4%EC%8D%AC-%ED%95%A8%EC%88%98%EB%A5%BC-GPU%EC%97%90%EC%84%9C-%EB%8F%8C%EB%A6%BD%EB%8B%88%EB%8B%A4)
+    * Warp 1.20.1 실행기. `@wp.kernel` 함수가 JIT 컴파일돼 CPU·GPU 커널이 되는 구조와 `wp.launch`·`wp.Tape` 자동미분을 설명
+    * 글쓴이 실측에서 README의 백만 입자 중력 예제 100스텝은 GPU가 CPU보다 스텝당 약 110배 빨랐고, 두 장치의 결과 위치는 크게 달라 수치 일치는 검증하지 않았다고 밝힘
 
 ## Library pdf
 * [Generate PDF with Python - Reportlab](https://morioh.com/p/81908a4730d4)
