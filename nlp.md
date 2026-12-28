@@ -7504,6 +7504,11 @@ NLP
   * [VoxCPM은 토큰화를 완전히 건너뛴다. 엔드투엔드 디퓨전 자동그레시브 아키텍처를 사용하여 연속 공간에서 오디오를 모델링](https://www.facebook.com/thanhhm/posts/pfbid02ctGPGCooHE12q8NEZH7zH1kAGHdjipTZE231mJrLnV6pQLPhhNSAHWhcYMBB7BHol)
     * 1. 문맥 인식 생성. 이것은 당신의 텍스트를 읽고 적절한 프로소디, 감정 및 페이싱을 자동으로 유도. 수동 조정이 불필요
     * 2. 제로샷 음성 복제. 짧은 오디오 클립을 주면 목소리뿐만 아니라 억양, 리듬, 감정적인 음색을 캡쳐
+  * [VoxCPM2 - Advanced AI Voice Generation & Cloning](https://voxcpm2.org/)
+  * [릴스 내레이션, 아직도 직접 녹음하세요? 오픈소스 음성 AI "VoxCPM2" | 권구민](https://www.facebook.com/reel/1193673003647033)
+    * 문장 앞 괄호에 원하는 목소리를 적는 보이스 디자인과 짧은 녹음으로 하는 음성 복제를 소개. NVIDIA GPU가 필요하고 타인 목소리 사칭은 금지라고 안내
+  * VoxCPM2는 MiniCPM-4 기반 2B 모델로 한국어 포함 30개 언어와 48kHz 출력을 지원. 참조 음성 없이 설명만으로 목소리를 만드는 Voice Design 추가
+  * 복제는 음색을 유지한 채 감정·속도를 지시하는 Controllable Cloning과, 참조 음성과 대본을 함께 줘 이어 말하게 하는 Ultimate Cloning 두 방식
 * [Zonos-v0.1 is a leading open-weight text-to-speech model trained on more than 200k hours of varied multilingual speech, delivering expressiveness and quality on par with—or even surpassing—top TTS providers](https://github.com/Zyphra/Zonos)
   * [AGI KR | 250220 모두에게 전하는 모두연 AI뉴스🥨 | Facebook](https://www.facebook.com/groups/agikr/posts/2523780197963023/) Zonos-v0.1: 고품질 오픈소스 TTS 모델 공개!
 
