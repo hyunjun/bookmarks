@@ -2932,6 +2932,10 @@ Programming
     | 협업 도구              | 엄격한 감사(audit) 요구사항 있는 곳                             |
     | 오프라인 지원이 필요한 모바일 앱 | 대규모 분석 데이터 처리 시스템                                   |
     | 개발자 도구, 개인 생산성 앱   | 기존 깊은 통합 시스템 또는 서버 거부 로직 있는 곳   ([bytemash.net][1]) |
+* [서버 멈춰도 문제없는 Local First POS설계 | 토스플레이스 | SlashLive | 토스 챌린저스 - YouTube](https://www.youtube.com/watch?v=YDzQ-pqbzX8)
+  * 서버가 멈춰도 매장의 주문·결제와 기기 연계가 이어지도록 읽기·쓰기·전파 문제로 나눠 푼 POS 설계. 읽기는 로컬 데이터를 먼저 보여 주고 변경분만 받는 Cache-First와 Delta Sync로 해결
+  * 쓰기는 화면을 먼저 갱신하고 로컬 트랜잭션 큐에 쌓아 재연결 때 동기화하며, 서버가 ID를 줄 수 없어 클라이언트가 식별자를 직접 생성
+  * 전파는 WireGuard·gVisor를 활용한 P2P 가상 네트워크 Place Network와 그 위의 Pub/Sub으로 POS·결제 단말기·프린터가 서버 없이 직접 통신
 * [The AT Protocol - Bluesky](https://blueskyweb.xyz/blog/10-18-2022-the-at-protocol)
   * 트위터를 만든 Jack Dorsey의 Bluesky 팀에서 기존에 발표했던 ADX를 AT 프로토콜(Authenticated Transfer Protocol)로 이름 변경
   * AT 프로토콜은 federated 소셜 네트워크로 최신 분산 기술을 공개 네트워크로 통합한 것
