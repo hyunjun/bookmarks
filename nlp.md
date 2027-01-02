@@ -7381,6 +7381,12 @@ NLP
   * [🗣️ tiny-voca: 거대 TTS 대신 18MB 모델을 CPU에서 돌리는 법 | fornewchallenge](https://fornewchallenge.tistory.com/1921)
     * 기존 TTS를 줄인 것이 아니라 처음부터 작게 학습한 모델이라는 점을 짚고, 설치→WAV 생성→ONNX 내보내기→한계 확인 순서의 에이전트용 지시문을 제공
   * 파형 생성기까지 18MB인 영어 TTS. 미국 영어 두 목소리(F2·M2)를 CPU·브라우저(PyTorch, ONNX Runtime, ONNX Runtime Web)에서 실행하고 README 기준 CPU 4스레드에서 실시간의 약 70배. 영어 전용이며 음성 복제 없음
+* [TinyASR | TelegramMessenger · Hugging Face](https://huggingface.co/TelegramMessenger/TinyASR)
+  * [tinyasr: Lightweight speech recognition library and collection of quantized INT4 models for 75 languages | dkaraush](https://github.com/dkaraush/tinyasr)
+  * [텔레그램이 공개한 초경량 음성 인식 모델 TinyASR, 허깅페이스 전체 1위 찍고 화제죠 | Sam Kim](https://www.linkedin.com/posts/sam0-kim_querypie-tfmqvztsvsxiaig-swxqyctsvsxiacp-share-7544572252558704640-1J7y/)
+    * 붙이기 전 확인할 점 정리. crates.io판은 GitHub과 달리 GPL-3.0이고, 한 세션에 언어 하나만 인식하며, 여러 명이 말하는 회의 음성(AMI)은 영어 오류율이 27.7%까지 오름. 글쓴이가 인용한 독립 테스트의 메모리는 최대 166MB
+  * 모델당 30~38MiB인 INT4 음성 인식 모델로 한국어 포함 75개 언어를 모바일·데스크톱·브라우저에서 오프라인으로 인식. 실시간 스트리밍 뒤 전체 문맥으로 다시 인식해 정확도를 높임
+  * 문장부호, 단어 타임스탬프, 문단 분리, 음성 구간·발화 종료 감지, 언어 식별을 내장하고 파인튜닝용 체크포인트와 학습 스크립트도 제공
 * [TontaubeV1.1-int4 | TontaubeAI · Hugging Face](https://huggingface.co/TontaubeAI/TontaubeV1.1-int4)
   * TontaubeV1.1의 4비트 양자화판이자 Tontaube 추론 서버의 기본 모델로, 작은 GPU와 x86-64 Linux CPU에서도 실행. TontaubeV1.1은 음성 복제·장문 생성·저지연 스트리밍용 다국어 TTS(영어·독일어 중심, 스페인어·프랑스어·이탈리아어·네덜란드어·포르투갈어 지원)이고, 말 속도·쉼·억양·음높이·발음 선명도 슬라이더로 스타일을 조절. 전용 추론 서버가 필요
 * [Toolkits for robust speech processing](https://www.slideshare.net/ChangGiMoon/toolkits-for-robust-speech-processing)
