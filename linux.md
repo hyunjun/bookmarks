@@ -247,6 +247,13 @@ Linux
 * [Dell Latitude E7240 Archlinux 설치하기 - 용균](https://edykim.com/ko/post/installing-the-dell-latitude-e7240-archlinux/)
 * [Arch Linux에서 커널 소스코드 다운로드 하는 법](http://kkamagui.tistory.com/898)
 * [Linux Memory Management at Scale - YouTube](https://www.youtube.com/watch?v=w9YQawAfkPw)
+* [Omarchy - Beautiful, fun & agentic Linux by DHH](https://omarchy.org/)
+  * [omarchy: Beautiful, Modern & Opinionated Linux | omacom](https://github.com/omacom/omarchy)
+  * [13년 된 2013 맥북 프로에 Omarchy 깔았더니… 손댄 것 0개, 7일째 현역 SSH 서브 노트북으로 돌아갑니다 | CoderRed - YouTube](https://www.youtube.com/watch?v=awLk7ed42js)
+    * Arch 기반 Omarchy 4.6.3을 설치하자 인텔 맥북의 난관인 Broadcom Wi-Fi·FaceTime 웹캠·레티나 배율·팬 제어가 추가 설정 없이 동작. 무거운 빌드는 주력 장비에 맡기고 SSH 단말기로 쓰는 역할 분담을 제안
+    * RAM 8GB의 부담은 개발 도구(5개 합계 618MB)보다 Firefox(약 2.4GB)가 컸고 zram 압축으로 버팀. VP9·AV1 하드웨어 디코딩이 없어 `enhanced-h264ify`로 H.264를 쓰게 하자 영상 디코딩 CPU 점유율이 50~73%에서 5~7%로 감소
+  * DHH가 도구와 기본값을 미리 골라 둔 개발자용 리눅스. 설치 직후 바로 쓸 수 있는 데스크톱을 주되 모든 것을 바꿀 수 있고, x86·ARM·Snapdragon PC와 Apple Silicon 맥용 설치판 제공
+  * 첫 부팅 때 기본 AI 에이전트를 고르고, 앱이 죽으면 알림을 눌러 크래시 덤프 진단을 맡기며, 내장 스킬로 앱·플러그인·테마를 만들게 하는 "에이전트 시대의 OS"를 표방
 
 ## 배포판 CoreOS
 * [CoreOS : 설치부터 컨테이너 배포까지](http://www.slideshare.net/subicura/coreos-38279596)
