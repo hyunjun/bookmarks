@@ -1745,6 +1745,11 @@ SQL
   * [PolarDB for PostgreSQL | GeekNews](https://news.hada.io/topic?id=4362)
 * [Pongo - Mongo but on Postgres and with strong consistency benefits](https://github.com/event-driven-io/Pongo)
   * [Pongo - Postgres 기반 Mongo with Strong Consistency | GeekNews](https://news.hada.io/topic?id=15742)
+* [postbird: Open source PostgreSQL GUI client for macOS, Linux and Windows | Paxa](https://github.com/Paxa/postbird)
+  * [메모리 45MB PostgreSQL 도구 — Postbird, AI 비서와 모니터링까지 | Codedeck - YouTube](https://www.youtube.com/watch?v=vCpMc3DYBII)
+    * 외래 키 따라가기, JSONB 트리 편집, 느린 쿼리·잠금 모니터링을 소개. 1.0 이전 버전이고 운영 안정성은 검증되지 않았다고 지적
+  * PostgreSQL 전용 GUI 클라이언트. Electron을 버리고 Electrobun·Bun과 OS 내장 웹뷰로 다시 작성해 유휴 메모리를 약 250MB에서 45MB로 줄였다고 설명(개발자 측정)
+  * Cmd+K AI 비서가 Claude·Ollama 등과 연결돼 SQL을 작성·설명·최적화하며, 행 데이터는 따로 허용하지 않는 한 보내지 않고 스키마 정보만 전달
 * [postgres: Unmodified Postgres with some useful plugins](https://github.com/supabase/postgres)
   * [유용한 확장을 포함한 Postgres Docker 이미지들 | GeekNews](https://news.hada.io/topic?id=4967)
 * [Postgres.app – the easiest way to get started with PostgreSQL on the Mac](https://postgresapp.com/)
