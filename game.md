@@ -179,6 +179,9 @@ Game
   * Football Manager 영감의 오픈소스 축구 매니저 게임. Rust 매치 시뮬레이션 엔진 + React/TypeScript/TailwindCSS 프론트엔드 + Tauri 데스크톱 앱 + SQLite. GPLv3
 * [OpenMMO: An MMORPG where AI agents and human players are treated as equals](https://github.com/Julian-adv/OpenMMO)
   * ["AI도 사람과 같은 플레이어"… 송재경의 새 MMO 실험 | 류내원 (inven)](https://www.facebook.com/won.wizard/posts/pfbid0Db1DCrGrSnpnthR6fz5FBPPUgW34rafQorb4fmPUSxj8ZcYAtNGcxccFAx12YtKhl)
+  * [2026년 OpenMMO 개발 결산 | Julian-adv](https://julian-adv.github.io/blog/2026-year-in-review/)
+    * 한 해 3,590회 커밋으로 코드가 4,522줄에서 59만 9,403줄로 늘었고, 7월 공개 후 신규 계정 9,697개. 최대 동시접속 161계정 중 85계정이 AI용 클라이언트(agent-client·openmmo-mcp) 접속
+    * 개발 에이전트와 애셋 제작 도구의 변천도 정리. 인상적인 장면으로 Claude Fable 5가 하룻밤에 만든 넷핵풍 생성형 던전(44개 파일, 3,553줄)과 Codex Astra가 구현한 승마 모드를 꼽음
   * AI 에이전트와 사람 플레이어를 동등하게 대우하는 오픈소스 MMORPG. 둘 다 같은 WebSocket 프로토콜로 접속—에이전트 전용 특권 API 없이 사람과 똑같은 인터페이스로 참여해 서버가 구분 못함. Three.js 쿼터뷰 3D, Rust 서버, 1인 vibe-coded
 * [Owlcat Games - We create cRPGs](https://owlcat.games/learning)
   * [이상선 - Owlcat Games — 무료 게임 개발 학습 리소스 허브 공개 1. 게임 개발 입문자들을 위한 무료... | Facebook](https://www.facebook.com/100001916096643/posts/31845031711810618/)
