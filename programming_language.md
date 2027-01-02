@@ -322,6 +322,21 @@ Programming Language
   * [GWBASIC 레거시 이야기](http://thdev.net/744)
 * [Beads Language Home site](https://beadslang.org/)
 * [blood: A stupidly fast language for building anything | anomalyco](https://github.com/anomalyco/blood)
+  * [Blood: a stupidly fast language for building anything](https://blood-lang.org/)
+  * [bloodshot: A code-first film studio written in Blood | anomalyco](https://github.com/anomalyco/bloodshot)
+    * 3D 모델링·패스 트레이싱·시뮬레이션·모션 그래픽·편집·사운드를 코드로 작성해 영화 한 편을 네이티브 바이너리 하나로 컴파일. 프레임마다 결정적으로 렌더링돼 여러 컴퓨터에 나눠도 결과가 같음
+  * [BLOOM](https://bloom.vogel.dev/)
+    * DOOM을 Blood로 다시 작성해 브라우저에서 바로 실행. 엔진 전체가 WebAssembly 34KB라고 소개
+  * [leech: A native macOS disk explorer built with Blood and Metal. Find large files, review worktrees and clear build caches | cyriltovena](https://github.com/cyriltovena/leech)
+    * 디스크 사용량을 지도로 보여 주고 큰 파일, Git 워크트리, 빌드 캐시를 찾아 정리하는 디스크 탐색기. macOS는 Metal, Linux는 Vulkan, Windows는 Direct3D 12 사용
+  * [land (Rust codebase port) by Rohan Sharma | Built with Blood](https://buildwithblood.com/build/land-rust-codebase-port)
+    * Rust 코드 약 6만 7,000줄로 된 land의 대부분을 Blood로 옮겼다가, 그 과정에서 놓치고 있던 Rust 설정을 찾아 다시 Rust로 돌아간 사례
+  * [Blood vs. Rust: I Tested OpenCode's New AI-First Language in Claude Code (Tokens, Speed & Traps) | Rumen Dimov](https://dev.to/rumendimov/blood-vs-rust-i-tested-opencodes-new-ai-first-language-in-claude-code-tokens-speed-traps-1am9)
+    * Claude Code로 과제 2개를 시킨 글쓴이 실측에서 둘 다 테스트를 통과했고 Blood 코드가 19.7% 짧았지만, 문자열 빌림 과제의 컴파일 오류 11회 등으로 토큰은 6.35배, 비용은 2.31배
+    * 한 줄 수정 후 검사는 Blood가 1.32배 빨랐으나 빌드는 Cargo가 빨랐음. 릴리스 빌드에서도 정수 오버플로를 잡지만 `.to_u32()`는 값을 조용히 잘라 내고, 문자열 슬라이스는 숨은 힙 할당을 일으키는 함정을 지적
+  * [AI 코딩 새 언어 블러드, 검사는 2배 빠른데 비용은 3배? | 코난쌤 conanssam - YouTube](https://www.youtube.com/watch?v=ypfzOhE4BME)
+    * 함수 속만 바뀌면 그 함수를 쓰는 코드는 다시 검사하지 않는 증분 검사를 설명. 함수 200개 실측에서 검사는 Rust보다 약 2배 빨랐지만 둘 다 0.1초 미만이고, 테스트까지 포함하면 비슷하거나 Rust가 약간 빠름
+    * AI로 구현하는 전체 과정은 Rust가 더 빨랐고 아직 실서비스에 쓰기는 이르다는 결론. 사람은 코드를 다 읽지 않아도 입출력·외부 작업·테스트 유무는 파악해야 한다고 조언
   * 네이티브 코드와 WebAssembly로 컴파일되는 범용 언어. GC·수명 매개변수 없이 컴파일 타임 소유권 검사로 메모리 안전을 확보하고 구조적 동시성을 지원
   * 함수가 파일 시스템·시계 같은 서비스를 명시해 테스트에서 교체할 수 있고, 증분 검사·속성 기반 테스트·모델 검사를 내장. 초기 프리알파 단계
 * [Bosque programming language - an experiment in regularized design for a machine assisted rapid and reliable software development lifecycle](https://github.com/Microsoft/BosqueLanguage)
